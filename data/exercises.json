@@ -316,6 +316,242 @@
     }
   },
   {
+    "id": "c05",
+    "slug": "barbell-bench-press",
+    "name": "Barbell Bench Press",
+    "primaryMuscle": "chest",
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "region": "upper",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "shoulder",
+      "wrist"
+    ],
+    "gear": [
+      "equipment.barbell",
+      "equipment.bench",
+      "equipment.plates"
+    ],
+    "cues": [
+      "Plant feet firmly and keep shoulder blades pinched to the bench",
+      "Lower the bar under control to the mid-chest",
+      "Press up smoothly without bouncing off the chest"
+    ],
+    "translations": {
+      "de": {
+        "name": "Langhantel-Bankdrücken",
+        "cues": [
+          "Füße fest aufstellen und Schulterblätter an die Bank ziehen",
+          "Stange kontrolliert bis zur Brustmitte absenken",
+          "Gleichmäßig nach oben drücken, ohne von der Brust abzufedern"
+        ]
+      },
+      "es": {
+        "name": "Press de banca con barra",
+        "cues": [
+          "Apoya bien los pies y mantén los omóplatos pegados al banco",
+          "Baja la barra con control hasta el centro del pecho",
+          "Empuja hacia arriba sin rebotar en el pecho"
+        ]
+      },
+      "fr": {
+        "name": "Développé couché à la barre",
+        "cues": [
+          "Ancrez les pieds au sol et serrez les omoplates sur le banc",
+          "Descendez la barre sous contrôle jusqu'au milieu de la poitrine",
+          "Poussez de façon fluide sans rebondir sur la poitrine"
+        ]
+      },
+      "it": {
+        "name": "Panca piana con bilanciere",
+        "cues": [
+          "Pianta bene i piedi e tieni le scapole addotte sulla panca",
+          "Abbassa il bilanciere con controllo fino al centro del petto",
+          "Spingi verso l'alto in modo fluido senza rimbalzare"
+        ]
+      },
+      "ja": {
+        "name": "バーベルベンチプレス",
+        "cues": [
+          "足を床にしっかりつけ、肩甲骨をベンチに固定する",
+          "コントロールしながらバーを胸の中央まで下ろす",
+          "胸でバウンドさせず、滑らかに押し上げる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/barbell-bench-press.mp4",
+      "bytes": 413322,
+      "sha256": "2f0a6b3de577c7dddebfd961cc5adc0830e0075139e1d9712baedfb837cb137d",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5.7
+    }
+  },
+  {
+    "id": "c06",
+    "slug": "push-up",
+    "name": "Push-Up",
+    "primaryMuscle": "chest",
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders",
+      "abs"
+    ],
+    "region": "upper",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "shoulder",
+      "wrist"
+    ],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Keep a straight line from head to heels with core braced",
+      "Lower the chest until elbows reach about 45 degrees from the torso",
+      "Push through the palms to full arm extension"
+    ],
+    "translations": {
+      "de": {
+        "name": "Liegestütz",
+        "cues": [
+          "Körper von Kopf bis Ferse gerade halten und Rumpf anspannen",
+          "Brust absenken, Ellbogen etwa 45 Grad vom Körper abgewinkelt",
+          "Über die Handflächen bis zur vollen Streckung hochdrücken"
+        ]
+      },
+      "es": {
+        "name": "Flexiones",
+        "cues": [
+          "Mantén una línea recta de cabeza a talones con el core firme",
+          "Baja el pecho con los codos a unos 45 grados del torso",
+          "Empuja con las palmas hasta extender los brazos por completo"
+        ]
+      },
+      "fr": {
+        "name": "Pompes",
+        "cues": [
+          "Gardez le corps aligné de la tête aux talons, tronc gainé",
+          "Descendez la poitrine avec les coudes à environ 45 degrés du buste",
+          "Poussez dans les paumes jusqu'à l'extension complète des bras"
+        ]
+      },
+      "it": {
+        "name": "Piegamenti sulle braccia",
+        "cues": [
+          "Mantieni il corpo in linea retta dalla testa ai talloni con il core attivo",
+          "Abbassa il petto tenendo i gomiti a circa 45 gradi dal busto",
+          "Spingi sui palmi fino a distendere completamente le braccia"
+        ]
+      },
+      "ja": {
+        "name": "プッシュアップ（腕立て伏せ）",
+        "cues": [
+          "体幹を締め、頭からかかとまで一直線を保つ",
+          "肘を体から約45度に保ちながら胸を下ろす",
+          "手のひらで押し切り、腕を完全に伸ばす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/push-up.mp4",
+      "bytes": 454253,
+      "sha256": "ca962fe49ade5e3da1bcb4753c1cc477eecedec94acfad5fd20b8bab0f8d23a7",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.7
+    }
+  },
+  {
+    "id": "c07",
+    "slug": "pec-dec",
+    "name": "Pec Deck Fly",
+    "primaryMuscle": "chest",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "region": "upper",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "accessory.gloves"
+    ],
+    "cues": [
+      "Adjust the seat so handles align with mid-chest",
+      "Keep a slight bend in the elbows as you bring the arms together",
+      "Squeeze the chest for a beat, then open back under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Butterfly-Maschine",
+        "cues": [
+          "Sitz so einstellen, dass die Griffe auf Brustmitte liegen",
+          "Ellbogen leicht gebeugt halten, während die Arme zusammenführen",
+          "Brust kurz anspannen und kontrolliert wieder öffnen"
+        ]
+      },
+      "es": {
+        "name": "Aperturas en máquina Pec Deck",
+        "cues": [
+          "Ajusta el asiento para alinear los agarres con el centro del pecho",
+          "Mantén una ligera flexión en los codos al juntar los brazos",
+          "Aprieta el pecho un segundo y vuelve a abrir con control"
+        ]
+      },
+      "fr": {
+        "name": "Écarté à la machine Pec Deck",
+        "cues": [
+          "Réglez le siège pour aligner les poignées avec le milieu de la poitrine",
+          "Gardez les coudes légèrement fléchis en rapprochant les bras",
+          "Contractez la poitrine une seconde puis ouvrez sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Pec Deck Fly",
+        "cues": [
+          "Regola il sedile per allineare le impugnature al centro del petto",
+          "Mantieni i gomiti leggermente flessi mentre unisci le braccia",
+          "Contrai il petto un istante, poi riapri con controllo"
+        ]
+      },
+      "ja": {
+        "name": "ペックデックフライ",
+        "cues": [
+          "ハンドルが胸の中央にくるようシートの高さを調整する",
+          "肘を軽く曲げたまま両腕を前で閉じる",
+          "胸を1秒収縮させ、コントロールしながら戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/pec-dec.mp4",
+      "bytes": 443061,
+      "sha256": "eab821cb993f91877c6c13b720b0caac3277483c32e827dd0a2f75119f705537",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.3
+    }
+  },
+  {
     "id": "s01",
     "slug": "military-press",
     "name": "Overhead Press",
@@ -543,6 +779,684 @@
       "width": 1280,
       "height": 720,
       "durationSec": 8
+    }
+  },
+  {
+    "id": "s04",
+    "slug": "seated-arnold-press",
+    "name": "Seated Arnold Press",
+    "primaryMuscle": "shoulders",
+    "secondaryMuscles": [
+      "triceps",
+      "traps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Start with dumbbells at shoulder height, palms facing you",
+      "Rotate palms forward smoothly as you press overhead",
+      "Reverse the rotation slowly as you lower back to the start"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sitzendes Arnold-Drücken",
+        "cues": [
+          "Kurzhanteln auf Schulterhöhe starten, Handflächen zeigen zu dir",
+          "Handflächen beim Hochdrücken fließend nach vorn drehen",
+          "Beim langsamen Absenken die Drehung umkehren"
+        ]
+      },
+      "es": {
+        "name": "Press Arnold sentado",
+        "cues": [
+          "Empieza con las mancuernas a la altura de los hombros, palmas hacia ti",
+          "Gira las palmas hacia adelante con fluidez al empujar hacia arriba",
+          "Invierte la rotación lentamente al bajar al inicio"
+        ]
+      },
+      "fr": {
+        "name": "Développé Arnold assis",
+        "cues": [
+          "Démarrez haltères à hauteur d'épaules, paumes vers vous",
+          "Tournez les paumes vers l'avant en poussant au-dessus de la tête",
+          "Inversez lentement la rotation en redescendant"
+        ]
+      },
+      "it": {
+        "name": "Arnold Press da seduto",
+        "cues": [
+          "Parti con i manubri all'altezza delle spalle, palmi rivolti verso di te",
+          "Ruota i palmi in avanti in modo fluido mentre spingi in alto",
+          "Inverti lentamente la rotazione tornando alla posizione iniziale"
+        ]
+      },
+      "ja": {
+        "name": "シーテッドアーノルドプレス",
+        "cues": [
+          "手のひらを自分に向け、肩の高さでダンベルを構える",
+          "頭上へ押し上げながら滑らかに手のひらを前へ回す",
+          "ゆっくり逆回転させながら開始位置へ下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/seated-arnold-press.mp4",
+      "bytes": 467885,
+      "sha256": "f4db3ae0da627ecf7130e4fdb026d04464b2981456ac366c498f3fa73eeb0006",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
+    "id": "s05",
+    "slug": "cable-face-pull",
+    "name": "Cable Face Pull",
+    "primaryMuscle": "shoulders",
+    "secondaryMuscles": [
+      "upperBack",
+      "traps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Take a split stance with arms extended and an overhand grip on the rope",
+      "Pull the rope toward your face while keeping elbows high",
+      "Pause with shoulder blades squeezed, then return slowly under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Face Pull am Kabelzug",
+        "cues": [
+          "Im Ausfallstand stehen, Arme gestreckt und Seil im Obergriff fassen",
+          "Seil mit hohen Ellbogen Richtung Gesicht ziehen",
+          "Schulterblätter kurz zusammendrücken und kontrolliert zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Face Pull en polea",
+        "cues": [
+          "Adopta una postura escalonada con brazos estirados y agarre prono en la cuerda",
+          "Tira de la cuerda hacia la cara manteniendo los codos altos",
+          "Pausa apretando los omóplatos y regresa lentamente con control"
+        ]
+      },
+      "fr": {
+        "name": "Face Pull à la poulie",
+        "cues": [
+          "Adoptez une posture décalée, bras tendus et corde en prise pronation",
+          "Tirez la corde vers le visage en gardant les coudes hauts",
+          "Marquez une pause en serrant les omoplates puis revenez lentement"
+        ]
+      },
+      "it": {
+        "name": "Face Pull ai cavi",
+        "cues": [
+          "Assumi una posizione sfalsata con braccia distese e presa prona sulla corda",
+          "Tira la corda verso il viso mantenendo i gomiti alti",
+          "Fermati stringendo le scapole, poi ritorna lentamente con controllo"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルフェイスプル",
+        "cues": [
+          "足を前後に開いて立ち、腕を伸ばしてロープを順手で握る",
+          "肘を高く保ったままロープを顔の方向へ引き寄せる",
+          "肩甲骨を寄せて一瞬止め、コントロールしながらゆっくり戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-face-pull.mp4",
+      "bytes": 615686,
+      "sha256": "de7c3b05146ac0042ea0d6786bea7aff06215c1580a82dfb64fc887e9b0948a0",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
+    "id": "s06",
+    "slug": "dumbbell-front-raise",
+    "name": "Dumbbell Front Raise",
+    "primaryMuscle": "shoulders",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Stand tall with dumbbells resting in front of the thighs",
+      "Raise the arms to shoulder height with a soft bend in the elbows",
+      "Lower slowly without swinging the torso"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kurzhantel-Frontheben",
+        "cues": [
+          "Aufrecht stehen, Kurzhanteln vor den Oberschenkeln halten",
+          "Arme mit leicht gebeugten Ellbogen bis auf Schulterhöhe heben",
+          "Langsam absenken, ohne mit dem Oberkörper zu schwingen"
+        ]
+      },
+      "es": {
+        "name": "Elevación frontal con mancuernas",
+        "cues": [
+          "Ponte erguido con las mancuernas delante de los muslos",
+          "Sube los brazos hasta la altura de los hombros con codos ligeramente flexionados",
+          "Baja despacio sin balancear el torso"
+        ]
+      },
+      "fr": {
+        "name": "Élévation frontale aux haltères",
+        "cues": [
+          "Tenez-vous droit, haltères devant les cuisses",
+          "Levez les bras à hauteur d'épaules, coudes légèrement fléchis",
+          "Redescendez lentement sans balancer le buste"
+        ]
+      },
+      "it": {
+        "name": "Alzate frontali con manubri",
+        "cues": [
+          "Stai dritto con i manubri davanti alle cosce",
+          "Solleva le braccia fino all'altezza delle spalle con gomiti morbidi",
+          "Abbassa lentamente senza oscillare con il busto"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルフロントレイズ",
+        "cues": [
+          "背筋を伸ばして立ち、太ももの前でダンベルを持つ",
+          "肘を軽く曲げたまま肩の高さまで腕を上げる",
+          "体を揺らさずゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-front-raise.mp4",
+      "bytes": 226708,
+      "sha256": "a2be213665391bac98160f393eeb22001e630615106b1d64707c4a817f1de26b",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.3
+    }
+  },
+  {
+    "id": "rd01",
+    "slug": "machine-reverse-fly",
+    "name": "Machine Reverse Fly",
+    "primaryMuscle": "rearDelts",
+    "secondaryMuscles": [
+      "upperBack",
+      "traps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Sit facing the pad with handles set at shoulder height",
+      "Sweep arms wide in an arc with a soft bend in the elbows",
+      "Pause with rear delts squeezed, then return slowly under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Reverse Butterfly an der Maschine",
+        "cues": [
+          "Mit der Brust am Polster sitzen, Griffe auf Schulterhöhe einstellen",
+          "Arme mit leicht gebeugten Ellbogen im weiten Bogen nach hinten führen",
+          "Hintere Schultern kurz anspannen und kontrolliert zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Pájaros en máquina",
+        "cues": [
+          "Siéntate frente al apoyo con los agarres a la altura de los hombros",
+          "Abre los brazos en arco amplio con una ligera flexión de codos",
+          "Pausa apretando el deltoides posterior y regresa con control"
+        ]
+      },
+      "fr": {
+        "name": "Oiseau à la machine",
+        "cues": [
+          "Asseyez-vous face au dossier, poignées réglées à hauteur d'épaules",
+          "Ouvrez les bras en arc large avec les coudes légèrement fléchis",
+          "Marquez une pause en contractant l'arrière d'épaule puis revenez lentement"
+        ]
+      },
+      "it": {
+        "name": "Alzate posteriori alla macchina",
+        "cues": [
+          "Siediti di fronte al cuscino con le impugnature all'altezza delle spalle",
+          "Apri le braccia ad arco ampio mantenendo i gomiti leggermente flessi",
+          "Fermati contraendo i deltoidi posteriori, poi torna con controllo"
+        ]
+      },
+      "ja": {
+        "name": "マシンリバースフライ",
+        "cues": [
+          "パッドに胸をつけて座り、ハンドルを肩の高さに合わせる",
+          "肘を軽く曲げたまま大きな弧を描くように両腕を後ろへ開く",
+          "リアデルトを収縮させて一瞬止め、コントロールして戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/machine-reverse-fly.mp4",
+      "bytes": 526678,
+      "sha256": "096573d56c66719f43959edf49d1bd4f341938824ca9ebd16ffa9d9f0608f4d0",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 7.7
+    }
+  },
+  {
+    "id": "rd02",
+    "slug": "bent-over-dumbbell-reverse-fly",
+    "name": "Bent-Over Dumbbell Reverse Fly",
+    "primaryMuscle": "rearDelts",
+    "secondaryMuscles": [
+      "upperBack"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Hinge forward at the hips with a flat back and soft knees",
+      "Raise the dumbbells out to the sides leading with the elbows",
+      "Lower slowly without swinging the torso"
+    ],
+    "translations": {
+      "de": {
+        "name": "Vorgebeugtes Kurzhantel-Seitheben",
+        "cues": [
+          "Mit geradem Rücken und leicht gebeugten Knien aus der Hüfte vorbeugen",
+          "Kurzhanteln seitlich anheben, die Ellbogen führen die Bewegung",
+          "Langsam absenken, ohne mit dem Oberkörper zu schwingen"
+        ]
+      },
+      "es": {
+        "name": "Pájaros inclinados con mancuernas",
+        "cues": [
+          "Inclínate desde la cadera con espalda recta y rodillas suaves",
+          "Eleva las mancuernas hacia los lados guiando con los codos",
+          "Baja lentamente sin balancear el torso"
+        ]
+      },
+      "fr": {
+        "name": "Oiseau buste penché aux haltères",
+        "cues": [
+          "Penchez-vous depuis les hanches, dos plat et genoux souples",
+          "Levez les haltères sur les côtés en guidant avec les coudes",
+          "Redescendez lentement sans balancer le buste"
+        ]
+      },
+      "it": {
+        "name": "Alzate a 90 gradi con manubri",
+        "cues": [
+          "Piegati dalle anche con schiena piatta e ginocchia morbide",
+          "Solleva i manubri lateralmente guidando il movimento con i gomiti",
+          "Abbassa lentamente senza slanciare il busto"
+        ]
+      },
+      "ja": {
+        "name": "ベントオーバー・ダンベルリバースフライ",
+        "cues": [
+          "膝を軽く緩め、背中を真っ直ぐ保ったまま股関節から前傾する",
+          "肘でリードするようにダンベルを真横へ開く",
+          "上体を揺らさずゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bent-over-dumbbell-reverse-fly.mp4",
+      "bytes": 326201,
+      "sha256": "aff2bd08d4cb687f3e4f1918c8196b983d72cac1c8b33abe46c7d6ab0dc06b32",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "rd03",
+    "slug": "dumbbell-reverse-fly-on-incline-bench",
+    "name": "Incline Dumbbell Reverse Fly",
+    "primaryMuscle": "rearDelts",
+    "secondaryMuscles": [
+      "upperBack",
+      "traps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Lie chest-down on a 30 to 45 degree incline bench with arms hanging",
+      "Sweep the dumbbells wide to shoulder line while keeping chest on the pad",
+      "Pause briefly at the top, then lower under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Schrägbank-Reverse-Fly mit Kurzhanteln",
+        "cues": [
+          "Bäuchlings auf eine 30 bis 45 Grad Schrägbank legen, Arme hängen",
+          "Kurzhanteln weit bis auf Schulterhöhe heben, Brust bleibt am Polster",
+          "Oben kurz halten und kontrolliert absenken"
+        ]
+      },
+      "es": {
+        "name": "Pájaros en banco inclinado con mancuernas",
+        "cues": [
+          "Apoya el pecho en un banco inclinado a 30-45 grados con brazos colgando",
+          "Abre las mancuernas hasta la línea de los hombros sin despegar el pecho",
+          "Pausa brevemente arriba y baja con control"
+        ]
+      },
+      "fr": {
+        "name": "Oiseau sur banc incliné aux haltères",
+        "cues": [
+          "Allongez la poitrine sur un banc incliné à 30-45 degrés, bras pendants",
+          "Écartez les haltères jusqu'à la ligne d'épaules en gardant le buste collé",
+          "Marquez une courte pause en haut puis redescendez sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Alzate posteriori su panca inclinata",
+        "cues": [
+          "Appoggia il petto su una panca inclinata a 30-45 gradi con braccia giù",
+          "Apri i manubri fino alla linea delle spalle tenendo il petto aderente",
+          "Fermati brevemente in alto, poi abbassa con controllo"
+        ]
+      },
+      "ja": {
+        "name": "インクライン・ダンベルリバースフライ",
+        "cues": [
+          "30〜45度のインクラインベンチに胸をつけ、両腕を真下に垂らす",
+          "胸をパッドにつけたまま肩のラインまでダンベルを横に開く",
+          "トップで一瞬止め、コントロールしながら下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-reverse-fly-on-incline-bench.mp4",
+      "bytes": 257009,
+      "sha256": "3d71456f0c94b9ce46eb9b8b9074cd957f4afbd3482db66bb83ef55e13b5bd68",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.8
+    }
+  },
+  {
+    "id": "rc01",
+    "slug": "cable-external-rotation",
+    "name": "Cable External Rotation",
+    "primaryMuscle": "rotatorCuff",
+    "secondaryMuscles": [
+      "rearDelts"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Set the pulley at elbow height and pin the working elbow to your side",
+      "Rotate the forearm outward smoothly away from the belly",
+      "Control the return slowly without letting the shoulder roll forward"
+    ],
+    "translations": {
+      "de": {
+        "name": "Außenrotation am Kabelzug",
+        "cues": [
+          "Rolle auf Ellbogenhöhe einstellen und Arbeitsellbogen eng am Körper halten",
+          "Unterarm ruhig vom Bauch nach außen drehen",
+          "Langsam zurückführen, ohne die Schulter nach vorn fallen zu lassen"
+        ]
+      },
+      "es": {
+        "name": "Rotación externa en polea",
+        "cues": [
+          "Coloca la polea a la altura del codo y pega el codo al costado",
+          "Gira el antebrazo hacia afuera con fluidez alejándolo del abdomen",
+          "Controla el regreso sin dejar que el hombro se adelante"
+        ]
+      },
+      "fr": {
+        "name": "Rotation externe à la poulie",
+        "cues": [
+          "Réglez la poulie à hauteur du coude et collez le coude au flanc",
+          "Faites pivoter l'avant-bras vers l'extérieur avec fluidité",
+          "Contrôlez le retour sans laisser l'épaule s'enrouler vers l'avant"
+        ]
+      },
+      "it": {
+        "name": "Extrarotazione ai cavi",
+        "cues": [
+          "Imposta la carrucola all'altezza del gomito e tienilo aderente al fianco",
+          "Ruota l'avambraccio verso l'esterno in modo fluido",
+          "Controlla il ritorno senza far ruotare la spalla in avanti"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルエクスターナルローテーション",
+        "cues": [
+          "プーリーを肘の高さに合わせ、肘を脇腹にしっかり固定する",
+          "お腹の前から外側へ滑らかに前腕を開く",
+          "肩が前に丸まらないようゆっくり元の位置へ戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-external-rotation.mp4",
+      "bytes": 574595,
+      "sha256": "7fc7e0f6e93ac0522c5640c1891ad34b1e85f34040f187ad539f853532095af1",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 8
+    }
+  },
+  {
+    "id": "rc02",
+    "slug": "cable-internal-rotation",
+    "name": "Cable Internal Rotation",
+    "primaryMuscle": "rotatorCuff",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Stand sideways with the working arm closest to the pulley, elbow bent 90 degrees",
+      "Keep the elbow tucked to your ribs and rotate the hand across your stomach",
+      "Return smoothly under control to the starting angle"
+    ],
+    "translations": {
+      "de": {
+        "name": "Innenrotation am Kabelzug",
+        "cues": [
+          "Seitlich zum Kabelzug stehen, Arbeitsarm nah an der Rolle, Ellbogen 90 Grad",
+          "Ellbogen eng an den Rippen halten und Hand vor den Bauch drehen",
+          "Kontrolliert zurück in die Ausgangsposition führen"
+        ]
+      },
+      "es": {
+        "name": "Rotación interna en polea",
+        "cues": [
+          "Colócate de lado con el brazo de trabajo cerca de la polea, codo a 90 grados",
+          "Mantén el codo pegado a las costillas y gira la mano hacia el abdomen",
+          "Regresa con control hasta el ángulo inicial"
+        ]
+      },
+      "fr": {
+        "name": "Rotation interne à la poulie",
+        "cues": [
+          "De profil, bras de travail côté poulie, coude fléchi à 90 degrés",
+          "Gardez le coude collé aux côtes et ramenez la main devant le ventre",
+          "Revenez lentement sous contrôle à l'angle de départ"
+        ]
+      },
+      "it": {
+        "name": "Intrarotazione ai cavi",
+        "cues": [
+          "Mettiti di fianco con il braccio di lavoro vicino al cavo, gomito a 90 gradi",
+          "Tieni il gomito aderente alle costole e porta la mano verso l'addome",
+          "Torna lentamente con controllo alla posizione iniziale"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルインターナルローテーション",
+        "cues": [
+          "鍛える腕をプーリー側にして横向きに立ち、肘を90度に曲げる",
+          "肘を脇腹に固定したまま手をお腹の前へ引き寄せる",
+          "コントロールしながら開始角度まで滑らかに戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-internal-rotation.mp4",
+      "bytes": 326222,
+      "sha256": "a75fe76d627a2ce2e58f384a44e18884ce3f4d24fc093a57ae526ab5fe2454b4",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "rc03",
+    "slug": "bench-supported-dumbbell-external-rotation",
+    "name": "Bench-Supported Dumbbell External Rotation",
+    "primaryMuscle": "rotatorCuff",
+    "secondaryMuscles": [
+      "rearDelts"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Stand behind an upright bench and rest your elbow on top of the pad",
+      "Start with the forearm parallel to the body and rotate up until nearly vertical",
+      "Lower the dumbbell slowly back down under strict control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kurzhantel-Außenrotation auf der Bank",
+        "cues": [
+          "Hinter einer aufrechten Bank stehen und den Ellbogen oben auf dem Polster ablegen",
+          "Unterarm parallel zum Körper starten und bis fast senkrecht nach oben drehen",
+          "Kurzhantel langsam und streng kontrolliert wieder absenken"
+        ]
+      },
+      "es": {
+        "name": "Rotación externa con mancuerna apoyado en banco",
+        "cues": [
+          "Ponte de pie detrás de un banco vertical y apoya el codo sobre el respaldo",
+          "Empieza con el antebrazo paralelo al cuerpo y rota hacia arriba hasta casi vertical",
+          "Baja la mancuerna lentamente bajo estricto control"
+        ]
+      },
+      "fr": {
+        "name": "Rotation externe haltère sur banc",
+        "cues": [
+          "Debout derrière un banc vertical, posez le coude sur le haut du dossier",
+          "Partez avant-bras parallèle au corps puis pivotez vers le haut presque à la verticale",
+          "Redescendez l'haltère lentement sous contrôle strict"
+        ]
+      },
+      "it": {
+        "name": "Extrarotazione con manubrio su panca",
+        "cues": [
+          "Stai in piedi dietro una panca verticale appoggiando il gomito sullo schienale",
+          "Parti con l'avambraccio parallelo al corpo e ruota verso l'alto fino a quasi verticale",
+          "Abbassa lentamente il manubrio con controllo rigoroso"
+        ]
+      },
+      "ja": {
+        "name": "ベンチサポート・ダンベルエクスターナルローテーション",
+        "cues": [
+          "垂直に立てたベンチの後ろに立ち、背もたれの上に肘を乗せる",
+          "前腕を体と平行にした位置からほぼ垂直になるまで外旋させる",
+          "厳格にコントロールしながらゆっくりダンベルを下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bench-supported-dumbbell-external-rotation.mp4",
+      "bytes": 443139,
+      "sha256": "276045046ad8ef47db0582562ec1f4293dcf759f582f59ef8c36d83db48a916f",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.8
     }
   },
   {
@@ -778,6 +1692,231 @@
     }
   },
   {
+    "id": "t04",
+    "slug": "cable-tricep-extension-with-v-bar",
+    "name": "V-Bar Tricep Pushdown",
+    "primaryMuscle": "triceps",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Pin the elbows close to your ribs and lean slightly forward at the hips",
+      "Press the V-bar down until the elbows are almost locked out",
+      "Control the return smoothly back to the starting angle"
+    ],
+    "translations": {
+      "de": {
+        "name": "Trizepsdrücken am Kabel mit V-Griff",
+        "cues": [
+          "Ellbogen eng am Oberkörper halten und leicht aus der Hüfte vorbeugen",
+          "V-Griff nach unten drücken, bis die Ellbogen fast gestreckt sind",
+          "Kontrolliert und ruhig in die Ausgangsposition zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Extensión de tríceps en polea con barra en V",
+        "cues": [
+          "Pega los codos a las costillas e inclínate ligeramente desde la cadera",
+          "Empuja la barra en V hacia abajo hasta casi extender por completo los codos",
+          "Controla el regreso suavemente hasta el ángulo inicial"
+        ]
+      },
+      "fr": {
+        "name": "Extension triceps à la poulie barre en V",
+        "cues": [
+          "Collez les coudes aux côtes et penchez légèrement le buste depuis les hanches",
+          "Poussez la barre en V vers le bas jusqu'à presque verrouiller les coudes",
+          "Contrôlez la remontée avec fluidité vers la position de départ"
+        ]
+      },
+      "it": {
+        "name": "Pushdown tricipiti ai cavi con barra a V",
+        "cues": [
+          "Tieni i gomiti aderenti ai fianchi e inclinati leggermente dalle anche",
+          "Spingi la barra a V verso il basso fino a quasi estendere i gomiti",
+          "Controlla la risalita in modo fluido fino all'angolo iniziale"
+        ]
+      },
+      "ja": {
+        "name": "Vバー・ケーブルトライセプスプッシュダウン",
+        "cues": [
+          "肘を脇腹に固定し、股関節からわずかに前傾する",
+          "肘が伸び切る直前までVバーを押し下げる",
+          "開始位置まで滑らかにコントロールしながら戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-tricep-extension-with-v-bar.mp4",
+      "bytes": 494811,
+      "sha256": "a7a3a90900cd982de26ca8fd1d2c149128800100ee501665909da4be922a2ebc",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 7.7
+    }
+  },
+  {
+    "id": "t05",
+    "slug": "two-arm-dumbbell-extension",
+    "name": "Seated Overhead Dumbbell Extension",
+    "primaryMuscle": "triceps",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Cup the top plate of one dumbbell overhead with both hands",
+      "Keep upper arms vertical and elbows pointing forward",
+      "Lower behind the head for a full stretch, then extend cleanly"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sitzendes Überkopf-Trizepsdrücken mit Kurzhantel",
+        "cues": [
+          "Obere Scheibe einer Kurzhantel über dem Kopf mit beiden Händen umfassen",
+          "Oberarme senkrecht und Ellbogen nach vorn gerichtet halten",
+          "Hinter dem Kopf tief absenken und sauber nach oben strecken"
+        ]
+      },
+      "es": {
+        "name": "Extensión de tríceps sobre la cabeza con mancuerna",
+        "cues": [
+          "Sujeta el disco superior de una mancuerna sobre la cabeza con ambas manos",
+          "Mantén los brazos verticales y los codos apuntando al frente",
+          "Baja detrás de la cabeza para estirar bien y extiende con control"
+        ]
+      },
+      "fr": {
+        "name": "Extension triceps au-dessus de la tête assis",
+        "cues": [
+          "Saisissez le disque supérieur d'un haltère à deux mains au-dessus de la tête",
+          "Gardez les bras verticaux et les coudes orientés vers l'avant",
+          "Descendez derrière la tête pour bien étirer puis tendez proprement"
+        ]
+      },
+      "it": {
+        "name": "Estensione tricipiti sopra la testa con manubrio",
+        "cues": [
+          "Afferra con entrambe le mani il disco superiore di un manubrio sopra la testa",
+          "Mantieni le braccia verticali e i gomiti rivolti in avanti",
+          "Scendi dietro la testa in pieno allungamento, poi distendi"
+        ]
+      },
+      "ja": {
+        "name": "シーテッドオーバーヘッド・ダンベルエクステンション",
+        "cues": [
+          "1つのダンベルの上端を両手で包み頭上に構える",
+          "上腕を垂直に保ち、肘を前に向ける",
+          "頭の後ろへしっかり下ろしてストレッチし、きれいに伸ばす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/two-arm-dumbbell-extension.mp4",
+      "bytes": 301915,
+      "sha256": "e520632ae9f6ed6e3955badf6a4f4d125b33da962ce137a2080889546a9f82d4",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.3
+    }
+  },
+  {
+    "id": "t06",
+    "slug": "tricep-bench-dip",
+    "name": "Bench Dip",
+    "primaryMuscle": "triceps",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "region": "upper",
+    "equipment": [
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "shoulder",
+      "wrist"
+    ],
+    "gear": [
+      "equipment.bench"
+    ],
+    "cues": [
+      "Place hands shoulder-width on the bench edge with heels elevated and back close",
+      "Lower slowly until elbows reach shoulder height without shrugging",
+      "Press back up squeezing the triceps without locking out the elbows hard"
+    ],
+    "translations": {
+      "de": {
+        "name": "Bank-Dips",
+        "cues": [
+          "Hände schulterbreit an der Bankkante, Fersen erhöht und Rücken nah an der Bank",
+          "Langsam absenken bis Ellbogen auf Schulterhöhe sind, Schultern nicht hochziehen",
+          "Über den Trizeps hochdrücken, ohne die Ellbogen oben hart durchzustrecken"
+        ]
+      },
+      "es": {
+        "name": "Fondos en banco",
+        "cues": [
+          "Apoya manos al ancho de hombros en el borde con talones elevados y espalda cerca",
+          "Baja despacio hasta alinear codos y hombros sin encogerlos",
+          "Sube apretando los tríceps sin bloquear los codos arriba"
+        ]
+      },
+      "fr": {
+        "name": "Dips sur banc",
+        "cues": [
+          "Mains largeur d'épaules sur le bord, talons surélevés et dos proche du banc",
+          "Descendez lentement jusqu'à hauteur d'épaules sans hausser les épaules",
+          "Remontez en contractant les triceps sans verrouiller brutalement les coudes"
+        ]
+      },
+      "it": {
+        "name": "Dip su panca",
+        "cues": [
+          "Mani larghezza spalle sul bordo, talloni sollevati e schiena vicina alla panca",
+          "Scendi lentamente fino ad allineare gomiti e spalle senza alzarle",
+          "Risali contraendo i tricipiti senza bloccare del tutto i gomiti"
+        ]
+      },
+      "ja": {
+        "name": "ベンチディップス",
+        "cues": [
+          "ベンチの端に肩幅で手を置き、かかとを乗せて背中をベンチに近づける",
+          "肩をすくめず、肘が肩の高さになるまでゆっくり体を下ろす",
+          "肘をロックし切らず、上腕三頭筋を締めながら押し上げる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/tricep-bench-dip.mp4",
+      "bytes": 180688,
+      "sha256": "2bc5138d43ab168e6376f3b67678be615a945f58083d923cdef6b0d8b298db8a",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.3
+    }
+  },
+  {
     "id": "b01",
     "slug": "standing-barbell-curl",
     "name": "Standing Barbell Curl",
@@ -1001,6 +2140,232 @@
       "width": 1280,
       "height": 720,
       "durationSec": 7.7
+    }
+  },
+  {
+    "id": "b04",
+    "slug": "standing-hammer-curl",
+    "name": "Standing Hammer Curl",
+    "primaryMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearm"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Hold dumbbells with a neutral grip, palms facing each other",
+      "Keep elbows tucked at your sides as you curl up",
+      "Lower under control to full arm extension"
+    ],
+    "translations": {
+      "de": {
+        "name": "Stehende Hammercurls",
+        "cues": [
+          "Kurzhanteln im Neutralgriff halten, Handflächen zueinander",
+          "Ellbogen beim Beugen eng am Körper lassen",
+          "Kontrolliert bis zur vollen Streckung absenken"
+        ]
+      },
+      "es": {
+        "name": "Curl martillo de pie",
+        "cues": [
+          "Sujeta las mancuernas con agarre neutro, palmas enfrentadas",
+          "Mantén los codos pegados a los costados al subir",
+          "Baja con control hasta estirar los brazos por completo"
+        ]
+      },
+      "fr": {
+        "name": "Curl marteau debout",
+        "cues": [
+          "Tenez les haltères en prise neutre, paumes face à face",
+          "Gardez les coudes collés aux flancs pendant la montée",
+          "Redescendez sous contrôle jusqu'à l'extension complète"
+        ]
+      },
+      "it": {
+        "name": "Hammer Curl in piedi",
+        "cues": [
+          "Impugna i manubri con presa neutra, palmi uno verso l'altro",
+          "Tieni i gomiti aderenti ai fianchi mentre fletti le braccia",
+          "Abbassa con controllo fino a completa estensione"
+        ]
+      },
+      "ja": {
+        "name": "スタンディングハンマーカール",
+        "cues": [
+          "手のひらを向かい合わせたニュートラルグリップでダンベルを持つ",
+          "肘を体の横に固定したまま巻き上げる",
+          "コントロールしながら腕を完全に伸ばすまで下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/standing-hammer-curl.mp4",
+      "bytes": 268462,
+      "sha256": "f90a9a3afe400bb1a303244763a9ad49a933848c07ebb2f44303a4762594a97d",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5
+    }
+  },
+  {
+    "id": "b05",
+    "slug": "ez-bar-preacher-curl",
+    "name": "EZ Bar Preacher Curl",
+    "primaryMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearm"
+    ],
+    "region": "upper",
+    "equipment": [
+      "ezBar",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "wrist"
+    ],
+    "gear": [
+      "equipment.ez-bar",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Rest upper arms flat against the preacher pad, armpits snug at the top",
+      "Curl the bar smoothly and squeeze the biceps near the top",
+      "Lower slowly without snapping the elbows at the bottom"
+    ],
+    "translations": {
+      "de": {
+        "name": "SZ-Stangen-Scottcurl",
+        "cues": [
+          "Oberarme flach auf das Polster legen, Achseln eng an der Kante",
+          "Stange ruhig nach oben curlen und Bizeps anspannen",
+          "Langsam absenken, ohne die Ellbogen unten durchzuschlagen"
+        ]
+      },
+      "es": {
+        "name": "Curl predicador con barra Z",
+        "cues": [
+          "Apoya los brazos planos sobre el banco predicador, axilas ajustadas",
+          "Sube la barra con fluidez y aprieta los bíceps arriba",
+          "Baja lentamente sin bloquear bruscamente los codos"
+        ]
+      },
+      "fr": {
+        "name": "Curl pupitre à la barre EZ",
+        "cues": [
+          "Posez les bras à plat sur le pupitre, aisselles bien calées",
+          "Montez la barre avec fluidité et contractez les biceps en haut",
+          "Redescendez lentement sans verrouiller brutalement les coudes"
+        ]
+      },
+      "it": {
+        "name": "Preacher Curl con bilanciere EZ",
+        "cues": [
+          "Appoggia bene le braccia sul cuscino, ascelle aderenti al bordo",
+          "Solleva il bilanciere in modo fluido e contrai i bicipiti in alto",
+          "Scendi lentamente senza iperestendere i gomiti in basso"
+        ]
+      },
+      "ja": {
+        "name": "EZバー・プリーチャーカール",
+        "cues": [
+          "脇をパッドの上端に密着させ、上腕をぴったり乗せる",
+          "滑らかにバーを巻き上げ、トップで上腕二頭筋を収縮させる",
+          "ボトムで肘を弾ませず、ゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/ez-bar-preacher-curl.mp4",
+      "bytes": 255007,
+      "sha256": "b6dd7b2640f636abd69620c67ff98852e3ed8ac368b29151914578f6d498d662",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "b06",
+    "slug": "cable-curl",
+    "name": "Standing Cable Curl",
+    "primaryMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearm"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Stand facing the low pulley with feet shoulder-width apart",
+      "Keep elbows tucked at your sides and curl smoothly toward the shoulders",
+      "Squeeze the biceps at the top, then lower slowly under constant tension"
+    ],
+    "translations": {
+      "de": {
+        "name": "Stehender Kabelzug-Bizepscurl",
+        "cues": [
+          "Schulterbreit mit Blick zum tiefen Kabelzug stehen",
+          "Ellbogen eng an den Seiten halten und ruhig Richtung Schultern beugen",
+          "Bizeps oben anspannen und unter ständiger Spannung langsam absenken"
+        ]
+      },
+      "es": {
+        "name": "Curl de bíceps en polea baja",
+        "cues": [
+          "Ponte de frente a la polea baja con los pies al ancho de los hombros",
+          "Mantén los codos pegados a los costados y sube con fluidez hacia los hombros",
+          "Aprieta los bíceps arriba y baja lentamente con tensión constante"
+        ]
+      },
+      "fr": {
+        "name": "Curl biceps à la poulie basse",
+        "cues": [
+          "Placez-vous face à la poulie basse, pieds largeur d'épaules",
+          "Gardez les coudes collés aux flancs et montez avec fluidité vers les épaules",
+          "Contractez les biceps en haut puis redescendez sous tension constante"
+        ]
+      },
+      "it": {
+        "name": "Curl ai cavi bassi",
+        "cues": [
+          "Mettiti di fronte al cavo basso con i piedi larghezza spalle",
+          "Tieni i gomiti aderenti ai fianchi e solleva in modo fluido verso le spalle",
+          "Contrai i bicipiti in alto, poi abbassa lentamente con tensione costante"
+        ]
+      },
+      "ja": {
+        "name": "スタンディングケーブルカール",
+        "cues": [
+          "足を肩幅に開いてロープーリーに向かって立つ",
+          "肘を体の横に固定したまま肩の方向へ滑らかに巻き上げる",
+          "トップで上腕二頭筋を収縮させ、負荷を保ったままゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-curl.mp4",
+      "bytes": 208406,
+      "sha256": "784f3bc1c6a2f1f3c95f0cc32dac382bcb29885a0d4659f22e383e6eb17d130f",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.2
     }
   },
   {
@@ -1230,6 +2595,234 @@
     }
   },
   {
+    "id": "f04",
+    "slug": "farmers-walk",
+    "name": "Dumbbell Farmer's Carry",
+    "primaryMuscle": "forearm",
+    "secondaryMuscles": [
+      "traps",
+      "abs"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "accessory.chalk"
+    ],
+    "cues": [
+      "Grip heavy dumbbells tightly at your sides with shoulders packed down",
+      "Walk tall with quick, controlled steps and a braced core",
+      "Keep the dumbbells from swinging or bumping your legs"
+    ],
+    "translations": {
+      "de": {
+        "name": "Farmer's Walk mit Kurzhanteln",
+        "cues": [
+          "Schwere Kurzhanteln fest an den Seiten greifen, Schultern nach unten ziehen",
+          "Aufrecht mit zügigen, kontrollierten Schritten und festem Rumpf gehen",
+          "Hanteln ruhig halten, ohne gegen die Beine zu schlagen"
+        ]
+      },
+      "es": {
+        "name": "Paseo del granjero con mancuernas",
+        "cues": [
+          "Agarra firme las mancuernas a los lados con los hombros abajo y atrás",
+          "Camina erguido con pasos cortos y controlados, core firme",
+          "Evita que las mancuernas se balanceen o golpeen las piernas"
+        ]
+      },
+      "fr": {
+        "name": "Marche du fermier aux haltères",
+        "cues": [
+          "Serrez fort les haltères sur les côtés, épaules basses",
+          "Marchez droit à petits pas rapides et contrôlés, tronc gainé",
+          "Empêchez les haltères de se balancer contre les jambes"
+        ]
+      },
+      "it": {
+        "name": "Farmer's Walk con manubri",
+        "cues": [
+          "Afferra saldamente i manubri lungo i fianchi con spalle basse",
+          "Cammina dritto a passi rapidi e controllati, core contratto",
+          "Evita che i manubri oscillino o urtino le gambe"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルファーマーズキャリー",
+        "cues": [
+          "肩を下げて体の横でダンベルをしっかり握る",
+          "体幹を締め、背筋を伸ばして小刻みにコントロールして歩く",
+          "ダンベルが揺れたり脚に当たったりしないよう保つ"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/farmers-walk.mp4",
+      "bytes": 727110,
+      "sha256": "469d4731aac5046ee4d9c3a9a71b6338f1f1065139e55519b5cdd54b10bda976",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
+    "id": "f05",
+    "slug": "reverse-barbell-wrist-curl",
+    "name": "Reverse Barbell Wrist Curl",
+    "primaryMuscle": "forearm",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "wrist"
+    ],
+    "gear": [
+      "equipment.barbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Rest forearms on the thighs with palms facing down",
+      "Extend the wrists upward as high as comfortable",
+      "Lower the bar slowly back to full flexion"
+    ],
+    "translations": {
+      "de": {
+        "name": "Umgekehrte Langhantel-Handgelenkcurls",
+        "cues": [
+          "Unterarme auf den Oberschenkeln ablegen, Handflächen nach unten",
+          "Handgelenke so weit wie angenehm nach oben strecken",
+          "Stange langsam wieder absenken"
+        ]
+      },
+      "es": {
+        "name": "Curl de muñeca inverso con barra",
+        "cues": [
+          "Apoya los antebrazos sobre los muslos con las palmas hacia abajo",
+          "Extiende las muñecas hacia arriba todo lo que resulte cómodo",
+          "Baja la barra lentamente de vuelta a la flexión completa"
+        ]
+      },
+      "fr": {
+        "name": "Curl poignets inversé à la barre",
+        "cues": [
+          "Posez les avant-bras sur les cuisses, paumes vers le bas",
+          "Relevez les poignets vers le haut avec contrôle",
+          "Redescendez lentement la barre en flexion complète"
+        ]
+      },
+      "it": {
+        "name": "Wrist Curl inverso con bilanciere",
+        "cues": [
+          "Appoggia gli avambracci sulle cosce con i palmi verso il basso",
+          "Estendi i polsi verso l'alto in modo controllato",
+          "Abbassa lentamente il bilanciere fino a flessione completa"
+        ]
+      },
+      "ja": {
+        "name": "リバースバーベルリストカール",
+        "cues": [
+          "手のひらを下に向け、前腕を太ももの上に乗せる",
+          "無理のない範囲で手首をできるだけ上へ反らす",
+          "ゆっくりとバーを元の位置へ下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/reverse-barbell-wrist-curl.mp4",
+      "bytes": 215872,
+      "sha256": "ee93c170f76cda9752dfc64ecb41c9b7b2ca3c0f2503ae45cff508d6187e2314",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4
+    }
+  },
+  {
+    "id": "f06",
+    "slug": "dumbbell-wrist-curl",
+    "name": "Seated Dumbbell Wrist Curl",
+    "primaryMuscle": "forearm",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "wrist"
+    ],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Rest forearms on the thighs with palms facing up and wrists past the knees",
+      "Let the dumbbells lower toward the fingertips under control",
+      "Curl the wrists up smoothly and squeeze the forearms"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sitzende Kurzhantel-Handgelenkcurls",
+        "cues": [
+          "Unterarme auf den Oberschenkeln ablegen, Handflächen nach oben",
+          "Kurzhanteln kontrolliert Richtung Fingerspitzen absenken",
+          "Handgelenke ruhig nach oben curlen und Unterarme anspannen"
+        ]
+      },
+      "es": {
+        "name": "Curl de muñeca sentado con mancuernas",
+        "cues": [
+          "Apoya los antebrazos en los muslos con palmas arriba y muñecas libres",
+          "Deja bajar las mancuernas hacia los dedos con control",
+          "Flexiona las muñecas hacia arriba y aprieta los antebrazos"
+        ]
+      },
+      "fr": {
+        "name": "Curl poignets assis aux haltères",
+        "cues": [
+          "Posez les avant-bras sur les cuisses, paumes vers le haut",
+          "Laissez descendre les haltères vers le bout des doigts sous contrôle",
+          "Fléchissez les poignets vers le haut en contractant les avant-bras"
+        ]
+      },
+      "it": {
+        "name": "Wrist Curl da seduto con manubri",
+        "cues": [
+          "Appoggia gli avambracci sulle cosce con palmi in alto e polsi oltre le ginocchia",
+          "Lascia scendere i manubri verso le dita con controllo",
+          "Fletti i polsi verso l'alto contraendo gli avambracci"
+        ]
+      },
+      "ja": {
+        "name": "シーテッドダンベルリストカール",
+        "cues": [
+          "手のひらを上に向け、手首が膝より前に出るよう前腕を太ももに乗せる",
+          "コントロールしながら指先側へダンベルを下ろす",
+          "滑らかに手首を巻き上げ、前腕を収縮させる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-wrist-curl.mp4",
+      "bytes": 339711,
+      "sha256": "4951f1e3b61583802c2a867af1d0114a0792bf92b4f56c4f3b338a2fc00ac02d",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.8
+    }
+  },
+  {
     "id": "r01",
     "slug": "barbell-shrug",
     "name": "Barbell Shrug",
@@ -1450,6 +3043,228 @@
       "width": 1280,
       "height": 720,
       "durationSec": 4.3
+    }
+  },
+  {
+    "id": "r04",
+    "slug": "cable-shrug",
+    "name": "Cable Shrug",
+    "primaryMuscle": "traps",
+    "secondaryMuscles": [
+      "upperBack"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment",
+      "accessory.straps"
+    ],
+    "cues": [
+      "Stand tall holding a low-pulley handle in each hand with arms straight",
+      "Shrug shoulders straight up toward the ears without bending the elbows",
+      "Squeeze hard at the top, then lower slowly to a full stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kabelzug-Shrugs",
+        "cues": [
+          "Aufrecht stehen mit je einem tiefen Kabelgriff in jeder Hand, Arme gestreckt",
+          "Schultern gerade zu den Ohren ziehen, Ellbogen bleiben gestreckt",
+          "Oben kräftig anspannen und langsam in die volle Dehnung absenken"
+        ]
+      },
+      "es": {
+        "name": "Encogimientos en polea",
+        "cues": [
+          "Ponte erguido sujetando un agarre de polea baja en cada mano, brazos rectos",
+          "Eleva los hombros recto hacia las orejas sin doblar los codos",
+          "Aprieta fuerte arriba y baja lentamente hasta estirar por completo"
+        ]
+      },
+      "fr": {
+        "name": "Shrug à la poulie",
+        "cues": [
+          "Tenez-vous droit avec une poignée de poulie basse dans chaque main, bras tendus",
+          "Haussez les épaules droit vers les oreilles sans fléchir les coudes",
+          "Contractez fort en haut puis relâchez lentement en étirement complet"
+        ]
+      },
+      "it": {
+        "name": "Scrollate ai cavi",
+        "cues": [
+          "Stai dritto impugnando una maniglia del cavo basso per mano, braccia distese",
+          "Solleva le spalle verso le orecchie senza piegare i gomiti",
+          "Contrai forte in alto, poi scendi lentamente in pieno allungamento"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルシュラッグ",
+        "cues": [
+          "両手にロープーリーのハンドルを持ち、腕を真っ直ぐ伸ばして立つ",
+          "肘を曲げずに肩を耳に向かって真上へすくめる",
+          "トップでしっかり収縮させ、完全に伸びるまでゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-shrug.mp4",
+      "bytes": 332890,
+      "sha256": "ec4f3203f1129311c1103ea657b306710be47f3105aeff896aaf1d6fc5ea83a0",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "r05",
+    "slug": "machine-shrug",
+    "name": "Machine Shrug",
+    "primaryMuscle": "traps",
+    "secondaryMuscles": [
+      "upperBack"
+    ],
+    "region": "upper",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.straps"
+    ],
+    "cues": [
+      "Stand upright with a firm neutral grip on the machine handles",
+      "Elevate the shoulders straight up without rolling them",
+      "Pause at the top and lower slowly to a complete stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Maschinen-Shrugs",
+        "cues": [
+          "Aufrecht stehen und die Griffe fest im Neutralgriff fassen",
+          "Schultern gerade nach oben heben, nicht kreisen",
+          "Oben kurz pausieren und langsam in die volle Dehnung senken"
+        ]
+      },
+      "es": {
+        "name": "Encogimientos en máquina",
+        "cues": [
+          "Ponte erguido sujetando con firmeza los agarres neutros",
+          "Eleva los hombros en línea recta hacia arriba sin rotarlos",
+          "Pausa arriba y baja lentamente hasta estirar del todo"
+        ]
+      },
+      "fr": {
+        "name": "Shrug à la machine",
+        "cues": [
+          "Tenez-vous droit avec une prise neutre ferme sur les poignées",
+          "Montez les épaules droit vers le haut sans les rouler",
+          "Marquez une pause en haut puis redescendez lentement"
+        ]
+      },
+      "it": {
+        "name": "Scrollate alla macchina",
+        "cues": [
+          "Stai eretto con una presa neutra salda sulle impugnature",
+          "Solleva le spalle dritto verso l'alto senza ruotarle",
+          "Fermati un istante in alto e scendi lentamente in allungamento"
+        ]
+      },
+      "ja": {
+        "name": "マシンシュラッグ",
+        "cues": [
+          "背筋を伸ばして立ち、ハンドルをニュートラルグリップでしっかり握る",
+          "肩を回さず真上へ持ち上げる",
+          "トップで一瞬止め、完全に伸びるまでゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/machine-shrug.mp4",
+      "bytes": 310469,
+      "sha256": "025015ce37753fd1480eb316be1d84f21e4121fd58ca9340dab1b229cb540b05",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "r06",
+    "slug": "behind-the-back-barbell-shrug",
+    "name": "Behind-the-Back Barbell Shrug",
+    "primaryMuscle": "traps",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "barbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.barbell",
+      "accessory.straps"
+    ],
+    "cues": [
+      "Hold the barbell behind your glutes with hands shoulder-width apart",
+      "Lift the shoulders straight up while keeping arms straight",
+      "Hold one second at the top and lower under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Langhantel-Shrugs hinter dem Rücken",
+        "cues": [
+          "Langhantel schulterbreit hinter dem Gesäß halten",
+          "Schultern mit gestreckten Armen gerade nach oben ziehen",
+          "Oben eine Sekunde halten und kontrolliert absenken"
+        ]
+      },
+      "es": {
+        "name": "Encogimientos con barra tras la espalda",
+        "cues": [
+          "Sujeta la barra detrás de los glúteos al ancho de los hombros",
+          "Eleva los hombros recto hacia arriba manteniendo los brazos estirados",
+          "Sostén un segundo arriba y baja con control"
+        ]
+      },
+      "fr": {
+        "name": "Shrug barre derrière le dos",
+        "cues": [
+          "Tenez la barre derrière les fessiers, mains largeur d'épaules",
+          "Haussez les épaules droit vers le haut en gardant les bras tendus",
+          "Maintenez une seconde en haut et redescendez sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Scrollate con bilanciere dietro la schiena",
+        "cues": [
+          "Tieni il bilanciere dietro i glutei con presa larghezza spalle",
+          "Solleva le spalle verso l'alto mantenendo le braccia distese",
+          "Tieni un secondo in alto e abbassa con controllo"
+        ]
+      },
+      "ja": {
+        "name": "ビハインドザバック・バーベルシュラッグ",
+        "cues": [
+          "臀部の後ろでバーベルを肩幅に握って立つ",
+          "腕を伸ばしたまま肩を真上へすくめる",
+          "トップで1秒キープし、コントロールしながら下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/behind-the-back-barbell-shrug.mp4",
+      "bytes": 292361,
+      "sha256": "e1fb9dcb14fcf7eb95230ed86c09fbe2d15c516b0776ccd8caa6a8e78876a767",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.8
     }
   },
   {
@@ -1683,6 +3498,464 @@
     }
   },
   {
+    "id": "u04",
+    "slug": "chest-supported-dumbbell-row",
+    "name": "Chest-Supported Dumbbell Row",
+    "primaryMuscle": "upperBack",
+    "secondaryMuscles": [
+      "lats",
+      "biceps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Lie chest-down on an incline bench with arms hanging straight",
+      "Row the dumbbells toward the hips, driving elbows back",
+      "Squeeze the shoulder blades together, then lower slowly"
+    ],
+    "translations": {
+      "de": {
+        "name": "Brustgestütztes Kurzhantelrudern",
+        "cues": [
+          "Mit der Brust auf eine Schrägbank legen, Arme hängen gestreckt",
+          "Kurzhanteln Richtung Hüfte rudern und Ellbogen zurückziehen",
+          "Schulterblätter zusammenziehen und langsam absenken"
+        ]
+      },
+      "es": {
+        "name": "Remo con mancuernas con apoyo en pecho",
+        "cues": [
+          "Apoya el pecho en un banco inclinado con los brazos colgando",
+          "Rema las mancuernas hacia las caderas llevando los codos atrás",
+          "Junta los omóplatos arriba y baja lentamente"
+        ]
+      },
+      "fr": {
+        "name": "Rowing haltères poitrine appuyée",
+        "cues": [
+          "Allongez le buste sur un banc incliné, bras tendus vers le bas",
+          "Tirez les haltères vers les hanches en reculant les coudes",
+          "Serrez les omoplates en haut puis redescendez lentement"
+        ]
+      },
+      "it": {
+        "name": "Rematore con manubri su panca inclinata",
+        "cues": [
+          "Appoggia il petto su una panca inclinata con le braccia distese",
+          "Tira i manubri verso i fianchi portando indietro i gomiti",
+          "Stringi le scapole in alto, poi abbassa lentamente"
+        ]
+      },
+      "ja": {
+        "name": "チェストサポート・ダンベルロウ",
+        "cues": [
+          "インクラインベンチに胸をつけ、両腕を真下に垂らす",
+          "肘を後ろへ引きながらダンベルを腰の方向へ引く",
+          "肩甲骨を寄せてからゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/chest-supported-dumbbell-row.mp4",
+      "bytes": 369461,
+      "sha256": "4e6df37eb4caad810ec4594e75193c00ee6f3e7bcd1549f3962b30cd9bc4f8a6",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5.7
+    }
+  },
+  {
+    "id": "u05",
+    "slug": "high-inverted-row",
+    "name": "Inverted Row",
+    "primaryMuscle": "upperBack",
+    "secondaryMuscles": [
+      "lats",
+      "biceps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "barbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [
+      "equipment.barbell"
+    ],
+    "cues": [
+      "Hang underneath a racked bar with body straight from shoulders to heels",
+      "Pull the chest up to touch the bar while squeezing the upper back",
+      "Lower under control without letting the hips sag"
+    ],
+    "translations": {
+      "de": {
+        "name": "Umgekehrtes Rudern",
+        "cues": [
+          "Unter einer fixierten Stange hängen, Körper von Schulter bis Ferse gerade",
+          "Brust zur Stange ziehen und oberen Rücken anspannen",
+          "Kontrolliert absenken, ohne die Hüfte durchhängen zu lassen"
+        ]
+      },
+      "es": {
+        "name": "Remo invertido",
+        "cues": [
+          "Cuélgate bajo una barra fija manteniendo el cuerpo recto",
+          "Lleva el pecho hasta la barra apretando la espalda alta",
+          "Baja con control sin dejar caer las caderas"
+        ]
+      },
+      "fr": {
+        "name": "Rowing inversé",
+        "cues": [
+          "Suspendez-vous sous une barre fixe, corps bien aligné",
+          "Tirez la poitrine jusqu'à la barre en serrant le haut du dos",
+          "Redescendez sous contrôle sans laisser tomber les hanches"
+        ]
+      },
+      "it": {
+        "name": "Rematore inverso",
+        "cues": [
+          "Appenditi sotto un bilanciere fisso mantenendo il corpo in linea",
+          "Tira il petto verso la barra contraendo la parte alta della schiena",
+          "Scendi con controllo senza far cedere i fianchi"
+        ]
+      },
+      "ja": {
+        "name": "インバーテッドロウ（斜め懸垂）",
+        "cues": [
+          "固定したバーの下にぶら下がり、肩からかかとまで一直線を保つ",
+          "上背部を締めながら胸をバーに近づける",
+          "腰を落とさずコントロールしながら下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/high-inverted-row.mp4",
+      "bytes": 308009,
+      "sha256": "eb079422e93040573ab88b391741e758006fc682bc9412c7345709146a0b6e90",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.8
+    }
+  },
+  {
+    "id": "u06",
+    "slug": "pendlay-row",
+    "name": "Pendlay Row",
+    "primaryMuscle": "upperBack",
+    "secondaryMuscles": [
+      "lats",
+      "lowerBack"
+    ],
+    "region": "upper",
+    "equipment": [
+      "barbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.barbell",
+      "equipment.plates",
+      "accessory.belt"
+    ],
+    "cues": [
+      "Hinge until the torso is nearly parallel to the floor with a flat back",
+      "Pull the bar explosively from the floor to the belly button",
+      "Return the bar to a dead stop on the floor before every rep"
+    ],
+    "translations": {
+      "de": {
+        "name": "Pendlay-Rudern",
+        "cues": [
+          "Oberkörper mit geradem Rücken fast parallel zum Boden vorbeugen",
+          "Stange explosiv vom Boden zum Bauchnabel ziehen",
+          "Stange vor jeder Wiederholung komplett am Boden absetzen"
+        ]
+      },
+      "es": {
+        "name": "Remo Pendlay",
+        "cues": [
+          "Inclina el torso casi paralelo al suelo con la espalda recta",
+          "Tira de la barra con explosividad desde el suelo hacia el ombligo",
+          "Apoya la barra completamente en el suelo antes de cada repetición"
+        ]
+      },
+      "fr": {
+        "name": "Rowing Pendlay",
+        "cues": [
+          "Penchez le buste presque parallèle au sol, dos plat",
+          "Tirez la barre de façon explosive du sol vers le nombril",
+          "Reposez complètement la barre au sol avant chaque répétition"
+        ]
+      },
+      "it": {
+        "name": "Pendlay Row",
+        "cues": [
+          "Inclina il busto quasi parallelo al pavimento con schiena piatta",
+          "Tira il bilanciere in modo esplosivo da terra verso l'ombelico",
+          "Riappoggia completamente il bilanciere a terra prima di ogni ripetizione"
+        ]
+      },
+      "ja": {
+        "name": "ペンドレイロウ",
+        "cues": [
+          "背中を真っ直ぐ保ち、上体を床とほぼ平行になるまで前傾する",
+          "床からおへその方向へ爆発的にバーを引き上げる",
+          "1レップごとにバーを床に完全に置いてから次を引く"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/pendlay-row.mp4",
+      "bytes": 381558,
+      "sha256": "c9411897cf43581ea0f216534d223a085361e481bd367a67a9e331b53ffa0c41",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "mb01",
+    "slug": "bent-over-dumbbell-row",
+    "name": "Bent-Over Dumbbell Row",
+    "primaryMuscle": "middleBack",
+    "secondaryMuscles": [
+      "lats",
+      "biceps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Hinge forward at the hips with a flat back and dumbbells hanging below shoulders",
+      "Row both dumbbells toward the hips while squeezing the mid-back",
+      "Lower under control without losing your hip hinge"
+    ],
+    "translations": {
+      "de": {
+        "name": "Vorgebeugtes Kurzhantelrudern",
+        "cues": [
+          "Mit geradem Rücken vorbeugen, Kurzhanteln unter den Schultern halten",
+          "Beide Hanteln zur Hüfte ziehen und den mittleren Rücken anspannen",
+          "Kontrolliert absenken, ohne die Rumpfspannung zu verlieren"
+        ]
+      },
+      "es": {
+        "name": "Remo inclinado con mancuernas",
+        "cues": [
+          "Inclínate desde la cadera con espalda plana y mancuernas bajo los hombros",
+          "Rema ambas mancuernas hacia las caderas apretando la espalda media",
+          "Baja con control sin perder la inclinación de cadera"
+        ]
+      },
+      "fr": {
+        "name": "Rowing buste penché aux haltères",
+        "cues": [
+          "Penchez-vous depuis les hanches, dos plat, haltères sous les épaules",
+          "Tirez les haltères vers les hanches en serrant le milieu du dos",
+          "Redescendez sous contrôle sans perdre l'inclinaison du buste"
+        ]
+      },
+      "it": {
+        "name": "Rematore a busto flesso con manubri",
+        "cues": [
+          "Piegati dalle anche con schiena piatta e manubri sotto le spalle",
+          "Tira entrambi i manubri verso i fianchi contraendo il centro schiena",
+          "Scendi con controllo senza perdere la posizione del busto"
+        ]
+      },
+      "ja": {
+        "name": "ベントオーバー・ダンベルロウ",
+        "cues": [
+          "背中を真っ直ぐ保って前傾し、肩の下にダンベルを下げる",
+          "背中の中央を締めながら両ダンベルを腰の方向へ引く",
+          "前傾姿勢を崩さずコントロールして下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bent-over-dumbbell-row.mp4",
+      "bytes": 353855,
+      "sha256": "aa8bfae7fa0cd62065d6ebe61b766738bf4633f5cfa803b5c69f781cdc27d1c3",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6
+    }
+  },
+  {
+    "id": "mb02",
+    "slug": "machine-row",
+    "name": "Seated Machine Row",
+    "primaryMuscle": "middleBack",
+    "secondaryMuscles": [
+      "lats",
+      "biceps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Adjust the seat so the chest pad supports the sternum comfortably",
+      "Pull the handles back by driving elbows past the ribs",
+      "Squeeze the shoulder blades together, then return smoothly to full reach"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sitzendes Rudern an der Maschine",
+        "cues": [
+          "Sitz so einstellen, dass das Brustpolster bequem am Brustbein liegt",
+          "Griffe zurückziehen und Ellbogen an den Rippen vorbeiführen",
+          "Schulterblätter zusammenziehen und ruhig in die Streckung zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Remo sentado en máquina",
+        "cues": [
+          "Ajusta el asiento para que el apoyo del pecho quede cómodo en el esternón",
+          "Tira de los agarres llevando los codos más atrás de las costillas",
+          "Junta los omóplatos y regresa suavemente hasta extender los brazos"
+        ]
+      },
+      "fr": {
+        "name": "Rowing assis à la machine",
+        "cues": [
+          "Réglez le siège pour appuyer confortablement le sternum sur le coussin",
+          "Tirez les poignées en reculant les coudes au-delà des côtes",
+          "Serrez les omoplates puis revenez doucement bras tendus"
+        ]
+      },
+      "it": {
+        "name": "Rematore seduto alla macchina",
+        "cues": [
+          "Regola il sedile in modo che il cuscino sostenga bene lo sterno",
+          "Tira le impugnature portando i gomiti oltre le costole",
+          "Stringi le scapole, poi torna con fluidità a braccia distese"
+        ]
+      },
+      "ja": {
+        "name": "シーテッドマシンロウ",
+        "cues": [
+          "胸パッドが胸骨に無理なく当たるようシートの高さを調整する",
+          "肘を脇腹より後ろへ引くようにハンドルを引き寄せる",
+          "肩甲骨を寄せてから滑らかに腕を伸ばして戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/machine-row.mp4",
+      "bytes": 447916,
+      "sha256": "e460b295ca61837a8ce2644cb7907b3d9d8eb1d873063be17f567258dc151e98",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 9.3
+    }
+  },
+  {
+    "id": "mb03",
+    "slug": "seated-high-cable-row",
+    "name": "Seated High Cable Row",
+    "primaryMuscle": "middleBack",
+    "secondaryMuscles": [
+      "upperBack",
+      "rearDelts"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Sit upright on a bench facing a low pulley holding the rope with a neutral grip",
+      "Pull the rope up and back toward your upper chest",
+      "Pause briefly at the top, then extend the arms back under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Hohes Kabelrudern im Sitzen",
+        "cues": [
+          "Aufrecht auf einer Bank vor dem tiefen Kabelzug sitzen, Seil im Neutralgriff fassen",
+          "Seil kontrolliert nach oben Richtung obere Brust ziehen",
+          "Oben kurz pausieren und die Arme langsam wieder strecken"
+        ]
+      },
+      "es": {
+        "name": "Remo alto sentado en polea",
+        "cues": [
+          "Siéntate erguido en un banco frente a la polea baja sujetando la cuerda con agarre neutro",
+          "Tira de la cuerda hacia arriba y atrás rumbo al pecho alto",
+          "Pausa brevemente arriba y vuelve a extender los brazos con control"
+        ]
+      },
+      "fr": {
+        "name": "Tirage haut assis à la poulie",
+        "cues": [
+          "Asseyez-vous droit sur un banc face à la poulie basse, corde en prise neutre",
+          "Tirez la corde vers le haut et l'arrière en direction du haut de la poitrine",
+          "Marquez une courte pause puis tendez de nouveau les bras sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Rematore alto seduto ai cavi",
+        "cues": [
+          "Siediti dritto su una panca davanti al cavo basso impugnando la corda a presa neutra",
+          "Tira la corda verso l'alto e indietro in direzione del petto alto",
+          "Fermati brevemente in alto, poi distendi di nuovo le braccia con controllo"
+        ]
+      },
+      "ja": {
+        "name": "シーテッドハイケーブルロウ",
+        "cues": [
+          "ロープーリーに向かってベンチに背筋を伸ばして座り、ロープをニュートラルで握る",
+          "胸の上部へ向かってロープを斜め上・後方へ引き上げる",
+          "トップで一瞬止め、コントロールしながら腕を戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/seated-high-cable-row.mp4",
+      "bytes": 388234,
+      "sha256": "135900b5a20255a21cc0fe94160a764213af7ad3e97c26187d6d1d9786a6f74e",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.8
+    }
+  },
+  {
     "id": "l01",
     "slug": "lat-pull-down",
     "name": "Lat Pulldown",
@@ -1909,6 +4182,234 @@
     }
   },
   {
+    "id": "l04",
+    "slug": "chin-up",
+    "name": "Chin-Up",
+    "primaryMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "upperBack"
+    ],
+    "region": "upper",
+    "equipment": [
+      "pullupBar"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.pullup-bar",
+      "accessory.chalk"
+    ],
+    "cues": [
+      "Grip the bar shoulder-width with palms facing you",
+      "Pull elbows down to bring your chin clearly over the bar",
+      "Lower all the way back to a controlled dead hang"
+    ],
+    "translations": {
+      "de": {
+        "name": "Klimmzug im Untergriff",
+        "cues": [
+          "Stange schulterbreit im Untergriff fassen",
+          "Ellbogen nach unten ziehen, bis das Kinn deutlich über der Stange ist",
+          "Kontrolliert bis in den vollen Hang absenken"
+        ]
+      },
+      "es": {
+        "name": "Dominadas supinas",
+        "cues": [
+          "Agarra la barra al ancho de los hombros con las palmas hacia ti",
+          "Lleva los codos hacia abajo hasta pasar la barbilla por encima",
+          "Baja por completo hasta quedar colgado con control"
+        ]
+      },
+      "fr": {
+        "name": "Tractions supination",
+        "cues": [
+          "Saisissez la barre largeur d'épaules, paumes vers vous",
+          "Tirez les coudes vers le bas pour passer le menton au-dessus",
+          "Redescendez entièrement en suspension contrôlée"
+        ]
+      },
+      "it": {
+        "name": "Trazioni a presa supina",
+        "cues": [
+          "Afferra la sbarra larghezza spalle con i palmi rivolti verso di te",
+          "Tira i gomiti verso il basso portando il mento oltre la sbarra",
+          "Scendi completamente fino alla distensione controllata"
+        ]
+      },
+      "ja": {
+        "name": "チンアップ（逆手懸垂）",
+        "cues": [
+          "手のひらを自分に向けて肩幅でバーを握る",
+          "肘を下に引き、あごがバーを越えるまで引き上げる",
+          "コントロールしながら腕が伸び切るまで下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/chin-up.mp4",
+      "bytes": 356268,
+      "sha256": "7621aa71a20fcf499fce6ea76aad0c85aca0a949321450c27a510e635d3515d2",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.7
+    }
+  },
+  {
+    "id": "l05",
+    "slug": "v-bar-pull-down",
+    "name": "V-Bar Lat Pulldown",
+    "primaryMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "upperBack"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Grip the neutral V-bar handle and lean back slightly",
+      "Pull the handle to the upper chest while driving elbows down",
+      "Extend arms fully at the top for a complete lat stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Latzug mit V-Griff",
+        "cues": [
+          "Neutralen V-Griff fassen und Oberkörper leicht zurücklehnen",
+          "Griff zur oberen Brust ziehen, Ellbogen nach unten führen",
+          "Arme oben vollständig strecken für eine volle Dehnung"
+        ]
+      },
+      "es": {
+        "name": "Jalón al pecho con agarre en V",
+        "cues": [
+          "Sujeta el agarre neutro en V e inclínate ligeramente hacia atrás",
+          "Tira del agarre hacia el pecho alto llevando los codos abajo",
+          "Extiende los brazos arriba para estirar bien los dorsales"
+        ]
+      },
+      "fr": {
+        "name": "Tirage vertical poignée en V",
+        "cues": [
+          "Saisissez la poignée neutre en V en inclinant légèrement le buste",
+          "Tirez vers le haut de la poitrine en abaissant les coudes",
+          "Tendez complètement les bras en haut pour bien étirer les dorsaux"
+        ]
+      },
+      "it": {
+        "name": "Lat Machine con presa a V",
+        "cues": [
+          "Afferra la maniglia neutra a V e inclinati leggermente indietro",
+          "Tira verso la parte alta del petto spingendo i gomiti in basso",
+          "Distendi completamente le braccia in alto per allungare i dorsali"
+        ]
+      },
+      "ja": {
+        "name": "Vバー・ラットプルダウン",
+        "cues": [
+          "Vバーをニュートラルで握り、上体をわずかに後傾させる",
+          "肘を下に引きながらハンドルを胸の上部へ引く",
+          "トップで腕を伸ばし切り、広背筋をしっかりストレッチする"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/v-bar-pull-down.mp4",
+      "bytes": 382119,
+      "sha256": "2bc902645780234d5010a37019fff90194e88ce7f3660a742676afd08f69ec13",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
+    "id": "l06",
+    "slug": "reverse-grip-lat-pull-down",
+    "name": "Underhand Lat Pulldown",
+    "primaryMuscle": "lats",
+    "secondaryMuscles": [
+      "biceps",
+      "upperBack"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Take a shoulder-width underhand grip with chest lifted",
+      "Pull the bar down to the upper chest, keeping elbows close",
+      "Control the bar back up to full shoulder extension"
+    ],
+    "translations": {
+      "de": {
+        "name": "Latzug im Untergriff",
+        "cues": [
+          "Schulterbreiter Untergriff, Brust stolz aufrichten",
+          "Stange zur oberen Brust ziehen, Ellbogen eng am Körper",
+          "Stange kontrolliert bis in die volle Streckung zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Jalón al pecho con agarre supino",
+        "cues": [
+          "Toma un agarre supino al ancho de los hombros con el pecho alto",
+          "Tira de la barra hacia el pecho alto manteniendo los codos cerca",
+          "Controla la subida hasta la extensión completa de los hombros"
+        ]
+      },
+      "fr": {
+        "name": "Tirage vertical en supination",
+        "cues": [
+          "Prenez une prise supination largeur d'épaules, poitrine haute",
+          "Tirez la barre vers le haut de la poitrine, coudes près du corps",
+          "Contrôlez la remontée jusqu'à l'extension complète"
+        ]
+      },
+      "it": {
+        "name": "Lat Machine presa supina",
+        "cues": [
+          "Usa una presa supina larghezza spalle con petto aperto",
+          "Tira la barra verso il petto alto tenendo i gomiti vicini",
+          "Controlla la risalita fino alla completa estensione"
+        ]
+      },
+      "ja": {
+        "name": "アンダーハンド・ラットプルダウン",
+        "cues": [
+          "胸を張り、肩幅の逆手でバーを握る",
+          "肘を体に近づけたままバーを胸の上部へ引き下ろす",
+          "腕が伸び切るまでコントロールして戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/reverse-grip-lat-pull-down.mp4",
+      "bytes": 430172,
+      "sha256": "b16904195b0a8e7c9a05fb86b56ed5c2a33b843af102e2fbb09ef887a28f4201",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
     "id": "k01",
     "slug": "superman",
     "name": "Superman",
@@ -1980,6 +4481,233 @@
       "width": 1280,
       "height": 720,
       "durationSec": 8
+    }
+  },
+  {
+    "id": "k02",
+    "slug": "smith-machine-deadlift",
+    "name": "Smith Machine Deadlift",
+    "primaryMuscle": "lowerBack",
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "region": "core",
+    "equipment": [
+      "machine"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "accessory.belt",
+      "accessory.straps"
+    ],
+    "cues": [
+      "Stand close to the bar with feet hip-width and spine neutral",
+      "Drive through the floor and extend hips and knees together",
+      "Hinge back under control, keeping the bar close to the legs"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kreuzheben an der Multipresse",
+        "cues": [
+          "Nah an der Stange stehen, Füße hüftbreit, Rücken gerade",
+          "Über die Füße drücken und Hüfte sowie Knie gleichzeitig strecken",
+          "Kontrolliert aus der Hüfte beugen, Stange nah an den Beinen"
+        ]
+      },
+      "es": {
+        "name": "Peso muerto en máquina Smith",
+        "cues": [
+          "Colócate cerca de la barra con pies al ancho de caderas y espalda neutra",
+          "Empuja el suelo extendiendo caderas y rodillas al mismo tiempo",
+          "Baja con bisagra de cadera controlada manteniendo la barra cerca"
+        ]
+      },
+      "fr": {
+        "name": "Soulevé de terre à la Smith Machine",
+        "cues": [
+          "Placez-vous près de la barre, pieds largeur de hanches, dos neutre",
+          "Poussez dans le sol en tendant hanches et genoux ensemble",
+          "Redescendez en charnière de hanches sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Stacco alla Smith Machine",
+        "cues": [
+          "Posizionati vicino al bilanciere, piedi larghezza fianchi e schiena neutra",
+          "Spingi sul pavimento estendendo insieme anche e ginocchia",
+          "Scendi con un piegamento d'anca controllato tenendo la barra vicina"
+        ]
+      },
+      "ja": {
+        "name": "スミスマシン・デッドリフト",
+        "cues": [
+          "足を腰幅にしてバーに近づき、背骨をニュートラルに保つ",
+          "床を踏み込み、股関節と膝を同時に伸ばして立ち上がる",
+          "バーを脚に近づけたままコントロールしてヒップヒンジで下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/smith-machine-deadlift.mp4",
+      "bytes": 718510,
+      "sha256": "775b74105d2ec70ce36d017b209058d20e3df56156dda94bac17de228b3275a2",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 7.7
+    }
+  },
+  {
+    "id": "k03",
+    "slug": "90-90-hip-crossover",
+    "name": "90/90 Hip Crossover",
+    "primaryMuscle": "lowerBack",
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "region": "core",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "jointStress": [],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Lie on your back with arms wide and knees bent at 90 degrees",
+      "Rotate both knees together slowly to one side while keeping shoulders down",
+      "Pause briefly, then sweep smoothly across to the other side"
+    ],
+    "translations": {
+      "de": {
+        "name": "90/90-Hüftrotation im Liegen",
+        "cues": [
+          "Auf den Rücken legen, Arme breit, Knie im 90-Grad-Winkel gebeugt",
+          "Beide Knie langsam zur Seite drehen, Schultern bleiben am Boden",
+          "Kurz halten und ruhig zur anderen Seite wechseln"
+        ]
+      },
+      "es": {
+        "name": "Rotación de cadera 90/90 en el suelo",
+        "cues": [
+          "Acuéstate boca arriba con brazos abiertos y rodillas a 90 grados",
+          "Gira ambas rodillas juntas hacia un lado manteniendo los hombros apoyados",
+          "Pausa un momento y cambia con suavidad al otro lado"
+        ]
+      },
+      "fr": {
+        "name": "Rotation de hanches 90/90 au sol",
+        "cues": [
+          "Allongez-vous sur le dos, bras écartés, genoux fléchis à 90 degrés",
+          "Basculez les deux genoux d'un côté en gardant les épaules au sol",
+          "Faites une courte pause puis passez doucement de l'autre côté"
+        ]
+      },
+      "it": {
+        "name": "Rotazione anche 90/90 a terra",
+        "cues": [
+          "Sdraiati supino con braccia aperte e ginocchia piegate a 90 gradi",
+          "Ruota entrambe le ginocchia da un lato tenendo le spalle a terra",
+          "Fermati un attimo e passa con fluidità all'altro lato"
+        ]
+      },
+      "ja": {
+        "name": "90/90ヒップクロスオーバー",
+        "cues": [
+          "仰向けで両腕を広げ、膝を90度に曲げて持ち上げる",
+          "両肩を床につけたまま、揃えた両膝をゆっくり片側へ倒す",
+          "一瞬止めてから滑らかに反対側へ切り替える"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/90-90-hip-crossover.mp4",
+      "bytes": 349763,
+      "sha256": "fa10251364c4b513314afababd053ac070008a2973b601fec2e1689a5ed8d4c8",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "k04",
+    "slug": "rollover-into-v-sits",
+    "name": "Rollover Into V-Sit",
+    "primaryMuscle": "lowerBack",
+    "secondaryMuscles": [
+      "abs",
+      "hamstrings"
+    ],
+    "region": "core",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "jointStress": [],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Roll smoothly onto your upper back, reaching legs overhead with control",
+      "Roll forward into a wide V-sit and reach hands between your legs",
+      "Move with steady rhythm without jerking the neck or lower back"
+    ],
+    "translations": {
+      "de": {
+        "name": "Abrollen in den V-Sitz",
+        "cues": [
+          "Kontrolliert auf den oberen Rücken rollen und Beine über den Kopf führen",
+          "Nach vorn in den weiten V-Sitz rollen und zwischen die Beine greifen",
+          "Ruhig und fließend bewegen, ohne Nacken oder Rücken zu rucken"
+        ]
+      },
+      "es": {
+        "name": "Rodada hacia sentado en V",
+        "cues": [
+          "Rueda con control sobre la espalda alta llevando las piernas atrás",
+          "Rueda hacia adelante a una posición en V y estira los brazos al centro",
+          "Mantén un ritmo suave sin tirones en el cuello ni la zona lumbar"
+        ]
+      },
+      "fr": {
+        "name": "Roulade en V assis",
+        "cues": [
+          "Roulez avec contrôle sur le haut du dos, jambes vers l'arrière",
+          "Revenez en V assis jambes écartées en tendant les bras devant vous",
+          "Gardez un mouvement fluide sans à-coups sur la nuque ou les lombaires"
+        ]
+      },
+      "it": {
+        "name": "Rollover in V-Sit",
+        "cues": [
+          "Rotola con controllo sulla parte alta della schiena portando le gambe indietro",
+          "Torna seduto a gambe divaricate a V allungando le braccia in avanti",
+          "Muoviti con ritmo fluido senza strappi su collo o zona lombare"
+        ]
+      },
+      "ja": {
+        "name": "ロールオーバー・トゥ・Vシット",
+        "cues": [
+          "コントロールしながら背中上部へ転がり、両脚を頭上へ伸ばす",
+          "前へ戻って開脚Vシットになり、両手を脚の間へ伸ばす",
+          "首や腰に反動をつけず、一定のリズムで滑らかに動く"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/rollover-into-v-sits.mp4",
+      "bytes": 621886,
+      "sha256": "f9305eb3fd9691eb36509e11fe7e50e413f15bbdd98ba18082b00f63393804c1",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.8
     }
   },
   {
@@ -2206,6 +4934,233 @@
     }
   },
   {
+    "id": "a04",
+    "slug": "cable-crunch",
+    "name": "Kneeling Cable Crunch",
+    "primaryMuscle": "abs",
+    "secondaryMuscles": [],
+    "region": "core",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Kneel below a high pulley holding the rope beside your head",
+      "Keep hips still and curl your ribs down toward your pelvis",
+      "Exhale hard at the bottom, then return slowly with tension"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kniende Kabelzug-Crunches",
+        "cues": [
+          "Unter dem hohen Kabelzug knien und das Seil neben dem Kopf halten",
+          "Hüfte ruhig halten und Rippen Richtung Becken einrollen",
+          "Unten kräftig ausatmen und unter Spannung langsam zurückkehren"
+        ]
+      },
+      "es": {
+        "name": "Crunch de rodillas en polea",
+        "cues": [
+          "Arrodíllate bajo la polea alta sujetando la cuerda junto a la cabeza",
+          "Mantén las caderas quietas y flexiona las costillas hacia la pelvis",
+          "Exhala con fuerza abajo y vuelve despacio manteniendo la tensión"
+        ]
+      },
+      "fr": {
+        "name": "Crunch à genoux à la poulie",
+        "cues": [
+          "À genoux sous la poulie haute, tenez la corde près de la tête",
+          "Gardez les hanches fixes et enroulez les côtes vers le bassin",
+          "Expirez fort en bas puis remontez lentement sous tension"
+        ]
+      },
+      "it": {
+        "name": "Crunch in ginocchio ai cavi",
+        "cues": [
+          "Inginocchiati sotto il cavo alto tenendo la corda vicino alla testa",
+          "Tieni i fianchi fermi e arriccia le costole verso il bacino",
+          "Espira forte in basso, poi risali lentamente mantenendo tensione"
+        ]
+      },
+      "ja": {
+        "name": "ニーリングケーブルクランチ",
+        "cues": [
+          "ハイプーリーの下で膝立ちになり、頭の横でロープを構える",
+          "腰を動かさず、肋骨を骨盤へ近づけるように丸める",
+          "ボトムでしっかり息を吐き、負荷を保ったままゆっくり戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-crunch.mp4",
+      "bytes": 313121,
+      "sha256": "7374e778a3152726db2b3c0d8f9022bbeb4652ec502fc36991c26cb884dcaa6f",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.7
+    }
+  },
+  {
+    "id": "a05",
+    "slug": "abdominal-barbell-rollouts",
+    "name": "Barbell Ab Rollout",
+    "primaryMuscle": "abs",
+    "secondaryMuscles": [
+      "shoulders",
+      "lats"
+    ],
+    "region": "core",
+    "equipment": [
+      "barbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "lowBack",
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.barbell",
+      "equipment.plates",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Kneel behind a loaded barbell and brace your abs and glutes",
+      "Roll the bar forward smoothly without letting the lower back arch",
+      "Pull back with your core and lats to the starting position"
+    ],
+    "translations": {
+      "de": {
+        "name": "Langhantel-Ab-Rollout",
+        "cues": [
+          "Hinter der beladenen Langhantel knien, Bauch und Gesäß anspannen",
+          "Stange ruhig nach vorn rollen, ohne ins Hohlkreuz zu fallen",
+          "Mit Rumpf und Lat kontrolliert zurück in die Ausgangslage ziehen"
+        ]
+      },
+      "es": {
+        "name": "Rueda abdominal con barra",
+        "cues": [
+          "Arrodíllate detrás de una barra cargada activando abdomen y glúteos",
+          "Rueda la barra hacia adelante sin arquear la espalda baja",
+          "Regresa a la posición inicial tirando con el core y los dorsales"
+        ]
+      },
+      "fr": {
+        "name": "Ab Rollout à la barre",
+        "cues": [
+          "À genoux derrière une barre chargée, gainez abdos et fessiers",
+          "Faites rouler la barre vers l'avant sans creuser le bas du dos",
+          "Revenez au départ en tirant avec le tronc et les dorsaux"
+        ]
+      },
+      "it": {
+        "name": "Ab Rollout con bilanciere",
+        "cues": [
+          "Inginocchiati dietro al bilanciere contraendo addome e glutei",
+          "Fai scorrere la barra in avanti senza inarcare la zona lombare",
+          "Torna alla posizione iniziale tirando con core e dorsali"
+        ]
+      },
+      "ja": {
+        "name": "バーベルアブロールアウト",
+        "cues": [
+          "プレートをつけたバーベルの後ろで膝立ちになり、腹筋と臀部を締める",
+          "腰を反らさず滑らかにバーを前へ転がす",
+          "体幹と広背筋を使って開始位置へ引き戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/abdominal-barbell-rollouts.mp4",
+      "bytes": 519049,
+      "sha256": "69dc3b52cfe51a0b028502897a0011a1727d557a975dd943b467bc6a6cd3bfff",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 8
+    }
+  },
+  {
+    "id": "a06",
+    "slug": "dead-bug",
+    "name": "Dead Bug",
+    "primaryMuscle": "abs",
+    "secondaryMuscles": [
+      "hipFlexors"
+    ],
+    "region": "core",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Lie on your back with lower back pressed flat into the floor",
+      "Extend opposite arm and leg slowly while exhaling",
+      "Return to center with control and alternate sides"
+    ],
+    "translations": {
+      "de": {
+        "name": "Dead Bug",
+        "cues": [
+          "Auf den Rücken legen und unteren Rücken flach in den Boden drücken",
+          "Gegenüberliegenden Arm und Bein beim Ausatmen langsam strecken",
+          "Kontrolliert zurückführen und die Seite wechseln"
+        ]
+      },
+      "es": {
+        "name": "Bicho muerto (Dead Bug)",
+        "cues": [
+          "Acuéstate boca arriba presionando la zona lumbar contra el suelo",
+          "Extiende brazo y pierna contrarios lentamente mientras exhalas",
+          "Vuelve al centro con control y alterna los lados"
+        ]
+      },
+      "fr": {
+        "name": "Dead Bug",
+        "cues": [
+          "Allongez-vous sur le dos en plaquant les lombaires au sol",
+          "Tendez lentement le bras et la jambe opposés en expirant",
+          "Revenez au centre sous contrôle et alternez de côté"
+        ]
+      },
+      "it": {
+        "name": "Dead Bug",
+        "cues": [
+          "Sdraiati supino schiacciando bene la zona lombare a terra",
+          "Estendi lentamente braccio e gamba opposti mentre espiri",
+          "Torna al centro con controllo e alterna i lati"
+        ]
+      },
+      "ja": {
+        "name": "デッドバグ",
+        "cues": [
+          "仰向けになり、腰を床にぴったり押しつける",
+          "息を吐きながら対角の手足をゆっくり伸ばす",
+          "コントロールして中央に戻し、左右交互に行う"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dead-bug.mp4",
+      "bytes": 353641,
+      "sha256": "27b74c4a755772f519b1a8a2ddf9539680f64a2ae781c8c4afc1a42d8738eb10",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.7
+    }
+  },
+  {
     "id": "o01",
     "slug": "tall-kneeling-cable-lift",
     "name": "Kneeling Cable Lift",
@@ -2427,6 +5382,236 @@
       "width": 1280,
       "height": 720,
       "durationSec": 8
+    }
+  },
+  {
+    "id": "o04",
+    "slug": "side-plank-with-hip-dip",
+    "name": "Side Plank with Hip Dip",
+    "primaryMuscle": "obliques",
+    "secondaryMuscles": [
+      "abs",
+      "shoulders"
+    ],
+    "region": "core",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Stack elbow directly under the shoulder in a straight side plank",
+      "Lower the bottom hip gently toward the floor under control",
+      "Lift the hip back up and squeeze the side of the waist"
+    ],
+    "translations": {
+      "de": {
+        "name": "Seitstütz mit Hüftsenken",
+        "cues": [
+          "Ellbogen genau unter der Schulter in geradem Seitstütz platzieren",
+          "Untere Hüfte kontrolliert Richtung Boden absenken",
+          "Hüfte wieder anheben und die seitliche Bauchmuskulatur anspannen"
+        ]
+      },
+      "es": {
+        "name": "Plancha lateral con descenso de cadera",
+        "cues": [
+          "Coloca el codo justo debajo del hombro en plancha lateral recta",
+          "Baja suavemente la cadera inferior hacia el suelo con control",
+          "Vuelve a elevar la cadera apretando el costado de la cintura"
+        ]
+      },
+      "fr": {
+        "name": "Planche latérale avec descente de hanche",
+        "cues": [
+          "Alignez le coude sous l'épaule en planche latérale bien droite",
+          "Abaissez doucement la hanche inférieure vers le sol sous contrôle",
+          "Remontez la hanche en contractant la taille"
+        ]
+      },
+      "it": {
+        "name": "Plank laterale con discesa d'anca",
+        "cues": [
+          "Allinea il gomito sotto la spalla in un plank laterale dritto",
+          "Abbassa lentamente il fianco inferiore verso il pavimento",
+          "Risolleva il fianco contraendo bene gli obliqui"
+        ]
+      },
+      "ja": {
+        "name": "サイドプランク・ヒップディップ",
+        "cues": [
+          "肩の真下に肘を置き、真っ直ぐなサイドプランクを作る",
+          "コントロールしながら下側の腰を床に近づける",
+          "脇腹を締めながら腰を元の高さへ引き上げる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/side-plank-with-hip-dip.mp4",
+      "bytes": 188361,
+      "sha256": "e4ad2da691c03a946c35188c4d04391ed3d98df93b86f501d1575d94fbed743a",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4
+    }
+  },
+  {
+    "id": "o05",
+    "slug": "dumbbell-side-bends",
+    "name": "Dumbbell Side Bend",
+    "primaryMuscle": "obliques",
+    "secondaryMuscles": [
+      "lowerBack"
+    ],
+    "region": "core",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Stand tall with feet shoulder-width apart, holding dumbbells at your sides",
+      "Bend straight sideways at the waist toward one knee without twisting",
+      "Contract the opposite oblique to pull back upright"
+    ],
+    "translations": {
+      "de": {
+        "name": "Seitbeugen mit Kurzhantel",
+        "cues": [
+          "Aufrecht schulterbreit stehen und Kurzhanteln seitlich am Körper halten",
+          "Aus der Taille gerade zur Seite Richtung Knie neigen, ohne zu drehen",
+          "Mit der gegenüberliegenden Taille wieder aufrichten"
+        ]
+      },
+      "es": {
+        "name": "Flexión lateral con mancuerna",
+        "cues": [
+          "Ponte erguido con pies al ancho de hombros y mancuernas a los lados",
+          "Inclínate recto de lado desde la cintura hacia la rodilla sin girar",
+          "Contrae el oblicuo contrario para volver a erguirte"
+        ]
+      },
+      "fr": {
+        "name": "Flexion latérale avec haltère",
+        "cues": [
+          "Tenez-vous droit, pieds largeur d'épaules, haltères le long du corps",
+          "Inclinez le buste strictement sur le côté vers le genou sans pivoter",
+          "Contractez l'oblique opposé pour revenir droit"
+        ]
+      },
+      "it": {
+        "name": "Flessione laterale con manubrio",
+        "cues": [
+          "Stai dritto con piedi larghezza spalle e manubri lungo i fianchi",
+          "Piegati lateralmente dalla vita verso il ginocchio senza ruotare",
+          "Contrai l'obliquo opposto per tornare eretto"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルサイドベンド",
+        "cues": [
+          "足を肩幅に開いて背筋を伸ばし、体の横にダンベルを持って立つ",
+          "体をひねらず腰から真横の膝の方向へ倒す",
+          "反対側の腹斜筋を収縮させて真っ直ぐ起き上がる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-side-bends.mp4",
+      "bytes": 218988,
+      "sha256": "2d6bb219329c4b3dfe038215069a9d55bd269b37e78ac72ae05a84cf7dfc9617",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "o06",
+    "slug": "low-wood-chop",
+    "name": "Low Cable Wood Chop",
+    "primaryMuscle": "obliques",
+    "secondaryMuscles": [
+      "abs",
+      "shoulders"
+    ],
+    "region": "core",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Stand sideways to a low pulley and grip the handle with both hands",
+      "Rotate through the hips and torso to pull diagonally up across the body",
+      "Control the return back down toward the pulley"
+    ],
+    "translations": {
+      "de": {
+        "name": "Tiefer Kabelzug-Holzhacker",
+        "cues": [
+          "Seitlich zum tiefen Kabelzug stehen, Griff mit beiden Händen fassen",
+          "Aus Hüfte und Rumpf diagonal nach oben über den Körper ziehen",
+          "Kontrolliert zurück in Richtung Kabelzug führen"
+        ]
+      },
+      "es": {
+        "name": "Leñador en polea baja",
+        "cues": [
+          "Colócate de lado a la polea baja sujetando el agarre con ambas manos",
+          "Rota desde caderas y torso tirando en diagonal hacia arriba",
+          "Controla el regreso hacia abajo rumbo a la polea"
+        ]
+      },
+      "fr": {
+        "name": "Wood Chop poulie basse",
+        "cues": [
+          "Placez-vous de profil à la poulie basse, poignée à deux mains",
+          "Pivotez hanches et buste en tirant en diagonale vers le haut",
+          "Contrôlez le retour vers la poulie basse"
+        ]
+      },
+      "it": {
+        "name": "Wood Chop ai cavi bassi",
+        "cues": [
+          "Mettiti di fianco al cavo basso impugnando la maniglia a due mani",
+          "Ruota anche e busto tirando in diagonale verso l'alto",
+          "Controlla il ritorno verso il basso fino alla carrucola"
+        ]
+      },
+      "ja": {
+        "name": "ローケーブル・ウッドチョップ",
+        "cues": [
+          "ロープーリーに対して横向きに立ち、両手でハンドルを握る",
+          "股関節と体幹を回旋させながら斜め上へ引き上げる",
+          "コントロールしながらプーリー側へ戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/low-wood-chop.mp4",
+      "bytes": 313853,
+      "sha256": "e9c1a4cb43d322eb6a6f64c6e950cdf2993cecaca03af498acecb05319367033",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
     }
   },
   {
@@ -2657,6 +5842,232 @@
       "width": 1280,
       "height": 720,
       "durationSec": 8
+    }
+  },
+  {
+    "id": "g04",
+    "slug": "bodyweight-glute-bridge",
+    "name": "Glute Bridge",
+    "primaryMuscle": "glutes",
+    "secondaryMuscles": [
+      "hamstrings",
+      "abs"
+    ],
+    "region": "lower",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Lie on your back with knees bent and heels close to the glutes",
+      "Drive through the heels to lift hips into a straight line from knees to shoulders",
+      "Squeeze the glutes hard at the top without overarching the lower back"
+    ],
+    "translations": {
+      "de": {
+        "name": "Glute Bridge",
+        "cues": [
+          "Auf den Rücken legen, Knie gebeugt, Fersen nah am Gesäß",
+          "Über die Fersen drücken, bis Knie, Hüfte und Schultern eine Linie bilden",
+          "Gesäß oben fest anspannen, ohne ins Hohlkreuz zu gehen"
+        ]
+      },
+      "es": {
+        "name": "Puente de glúteos",
+        "cues": [
+          "Acuéstate boca arriba con rodillas flexionadas y talones cerca de glúteos",
+          "Empuja con los talones hasta alinear rodillas, caderas y hombros",
+          "Aprieta fuerte los glúteos arriba sin arquear la espalda baja"
+        ]
+      },
+      "fr": {
+        "name": "Pont fessier",
+        "cues": [
+          "Allongez-vous sur le dos, genoux fléchis, talons proches des fessiers",
+          "Poussez dans les talons pour aligner genoux, hanches et épaules",
+          "Serrez fort les fessiers en haut sans creuser le bas du dos"
+        ]
+      },
+      "it": {
+        "name": "Ponte glutei",
+        "cues": [
+          "Sdraiati supino con ginocchia piegate e talloni vicini ai glutei",
+          "Spingi sui talloni fino ad allineare ginocchia, anche e spalle",
+          "Contrai forte i glutei in alto senza inarcare la zona lombare"
+        ]
+      },
+      "ja": {
+        "name": "グルートブリッジ",
+        "cues": [
+          "仰向けで膝を立て、かかとを臀部に近づける",
+          "かかとで床を押し、膝から肩まで一直線になるよう腰を上げる",
+          "腰を反らさずトップで臀部をしっかり締める"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bodyweight-glute-bridge.mp4",
+      "bytes": 430006,
+      "sha256": "2ba2116b8447ab7f59cc92d0792673ed8fcf00e5472b177cf95de28f12bd8cbe",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
+    "id": "g05",
+    "slug": "curtsy-lunge",
+    "name": "Curtsy Lunge",
+    "primaryMuscle": "glutes",
+    "secondaryMuscles": [
+      "quads",
+      "abductors"
+    ],
+    "region": "lower",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Step one foot back and diagonally across behind the front leg",
+      "Lower until the front thigh is nearly parallel to the floor",
+      "Push through the front heel to stand tall and switch sides"
+    ],
+    "translations": {
+      "de": {
+        "name": "Curtsy-Ausfallschritt",
+        "cues": [
+          "Einen Fuß schräg nach hinten hinter das Standbein setzen",
+          "Absenken, bis der vordere Oberschenkel fast parallel zum Boden ist",
+          "Über die vordere Ferse hochdrücken und die Seite wechseln"
+        ]
+      },
+      "es": {
+        "name": "Zancada cruzada",
+        "cues": [
+          "Da un paso atrás y en diagonal detrás de la pierna delantera",
+          "Baja hasta que el muslo delantero quede casi paralelo al suelo",
+          "Empuja con el talón delantero para subir y cambia de lado"
+        ]
+      },
+      "fr": {
+        "name": "Fente croisée",
+        "cues": [
+          "Reculez un pied en diagonale derrière la jambe d'appui",
+          "Descendez jusqu'à ce que la cuisse avant soit presque parallèle au sol",
+          "Poussez dans le talon avant pour remonter et changez de côté"
+        ]
+      },
+      "it": {
+        "name": "Affondo incrociato (Curtsy Lunge)",
+        "cues": [
+          "Porta un piede indietro e in diagonale dietro la gamba d'appoggio",
+          "Scendi finché la coscia anteriore è quasi parallela al pavimento",
+          "Spingi sul tallone anteriore per risalire e cambia lato"
+        ]
+      },
+      "ja": {
+        "name": "カーツィランジ",
+        "cues": [
+          "片脚を前脚の斜め後ろへクロスさせて踏み出す",
+          "前の太ももが床とほぼ平行になるまで腰を下ろす",
+          "前脚のかかとで押し上げて立ち、左右を切り替える"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/curtsy-lunge.mp4",
+      "bytes": 404049,
+      "sha256": "025f18c28b29605cc0702d4bfa92298dcd4e9f5a51d6a5f9971ecb7341503b1e",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5.7
+    }
+  },
+  {
+    "id": "g06",
+    "slug": "glute-kick-back",
+    "name": "Quadruped Glute Kickback",
+    "primaryMuscle": "glutes",
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "region": "lower",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Start on hands and knees with core braced and back flat",
+      "Drive one heel back and up while keeping the knee bent",
+      "Squeeze the glute at the top without twisting the hips"
+    ],
+    "translations": {
+      "de": {
+        "name": "Glute Kickback im Vierfüßlerstand",
+        "cues": [
+          "Im Vierfüßlerstand starten, Rumpf fest und Rücken gerade",
+          "Eine Ferse mit gebeugtem Knie nach hinten oben schieben",
+          "Gesäß oben anspannen, ohne die Hüfte aufzudrehen"
+        ]
+      },
+      "es": {
+        "name": "Patada de glúteo en cuadrupedia",
+        "cues": [
+          "Colócate a cuatro patas con el core firme y la espalda plana",
+          "Empuja un talón hacia atrás y arriba manteniendo la rodilla flexionada",
+          "Aprieta el glúteo arriba sin rotar las caderas"
+        ]
+      },
+      "fr": {
+        "name": "Kickback fessier à quatre pattes",
+        "cues": [
+          "Démarrez à quatre pattes, tronc gainé et dos plat",
+          "Poussez un talon vers l'arrière et le haut, genou fléchi",
+          "Contractez le fessier en haut sans faire pivoter le bassin"
+        ]
+      },
+      "it": {
+        "name": "Slanci glutei in quadrupedia",
+        "cues": [
+          "Parti in quadrupedia con core attivo e schiena piatta",
+          "Spingi un tallone indietro e verso l'alto mantenendo il ginocchio piegato",
+          "Contrai il gluteo in alto senza ruotare il bacino"
+        ]
+      },
+      "ja": {
+        "name": "グルートキックバック",
+        "cues": [
+          "体幹を締めて背中を真っ直ぐ保ち、四つん這いになる",
+          "膝を曲げたまま片方のかかとを後方・上方へ押し出す",
+          "骨盤をひねらずトップで臀部を収縮させる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/glute-kick-back.mp4",
+      "bytes": 297297,
+      "sha256": "361cfb0129fc902b2e6cfd7c55e0801501ceb48971c47042a952def48f7958ee",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
     }
   },
   {
@@ -2969,6 +6380,236 @@
     }
   },
   {
+    "id": "q05",
+    "slug": "front-squat",
+    "name": "Barbell Front Squat",
+    "primaryMuscle": "quads",
+    "secondaryMuscles": [
+      "glutes",
+      "abs"
+    ],
+    "region": "lower",
+    "equipment": [
+      "barbell"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "knee",
+      "wrist",
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.barbell",
+      "equipment.plates",
+      "apparel.lifting-shoes"
+    ],
+    "cues": [
+      "Rest the bar across the front shoulders with elbows driven high",
+      "Squat straight down with torso upright until thighs pass parallel",
+      "Drive up through the full foot while keeping elbows lifted"
+    ],
+    "translations": {
+      "de": {
+        "name": "Langhantel-Frontkniebeuge",
+        "cues": [
+          "Stange auf den vorderen Schultern ablegen, Ellbogen hoch halten",
+          "Mit aufrechtem Oberkörper tief beugen, Oberschenkel unter parallel",
+          "Über den ganzen Fuß hochdrücken und Ellbogen oben lassen"
+        ]
+      },
+      "es": {
+        "name": "Sentadilla frontal con barra",
+        "cues": [
+          "Apoya la barra sobre los hombros delanteros con los codos altos",
+          "Baja con el torso erguido hasta pasar la paralela con los muslos",
+          "Empuja con todo el pie manteniendo los codos elevados"
+        ]
+      },
+      "fr": {
+        "name": "Front Squat à la barre",
+        "cues": [
+          "Posez la barre sur l'avant des épaules, coudes bien hauts",
+          "Descendez buste droit jusqu'à passer la parallèle",
+          "Poussez sur tout le pied en gardant les coudes levés"
+        ]
+      },
+      "it": {
+        "name": "Front Squat con bilanciere",
+        "cues": [
+          "Appoggia il bilanciere sulle spalle anteriori con i gomiti alti",
+          "Scendi con il busto eretto fino a superare la parallela",
+          "Spingi con tutta la pianta del piede tenendo alti i gomiti"
+        ]
+      },
+      "ja": {
+        "name": "バーベルフロントスクワット",
+        "cues": [
+          "肘を高く上げ、肩の前側にバーをしっかり乗せる",
+          "上体を立てたまま太ももが平行より下になるまでしゃがむ",
+          "肘を下げずに足裏全体で床を押して立ち上がる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/front-squat.mp4",
+      "bytes": 585415,
+      "sha256": "803dc28e89b7708b14872c257f9b0f1773dfbcd216f1c9567aafd61c1704c92d",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.8
+    }
+  },
+  {
+    "id": "q06",
+    "slug": "leg-extension",
+    "name": "Leg Extension",
+    "primaryMuscle": "quads",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [],
+    "cues": [
+      "Align the knee joint with the machine pivot and pad above the ankles",
+      "Extend the legs smoothly and squeeze the quads at the top",
+      "Lower slowly without letting the weight stack slam"
+    ],
+    "translations": {
+      "de": {
+        "name": "Beinstrecker",
+        "cues": [
+          "Kniegelenk an der Drehachse ausrichten, Polster über den Knöcheln",
+          "Beine ruhig strecken und Oberschenkel oben anspannen",
+          "Langsam absenken, ohne die Gewichte aufschlagen zu lassen"
+        ]
+      },
+      "es": {
+        "name": "Extensión de cuádriceps",
+        "cues": [
+          "Alinea las rodillas con el eje de la máquina y el rodillo sobre los tobillos",
+          "Extiende las piernas con fluidez y aprieta los cuádriceps arriba",
+          "Baja lentamente sin dejar golpear las placas"
+        ]
+      },
+      "fr": {
+        "name": "Leg Extension",
+        "cues": [
+          "Alignez les genoux avec l'axe de la machine, boudin au-dessus des chevilles",
+          "Tendez les jambes avec fluidité et contractez les quadriceps en haut",
+          "Redescendez lentement sans faire claquer les plaques"
+        ]
+      },
+      "it": {
+        "name": "Leg Extension",
+        "cues": [
+          "Allinea le ginocchia al perno della macchina e il cuscino sopra le caviglie",
+          "Estendi le gambe in modo fluido contraendo i quadricipiti in alto",
+          "Scendi lentamente senza far sbattere i pesi"
+        ]
+      },
+      "ja": {
+        "name": "レッグエクステンション",
+        "cues": [
+          "膝関節をマシンの回転軸に合わせ、足首の上にパッドを当てる",
+          "滑らかに脚を伸ばし、トップで大腿四頭筋を収縮させる",
+          "ウェイトをぶつけないようゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/leg-extension.mp4",
+      "bytes": 406584,
+      "sha256": "837dc42bc25d63d57acd710e34bbd370fabc480043c808496547c33cd49b6c5e",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5
+    }
+  },
+  {
+    "id": "q07",
+    "slug": "dumbbell-goblet-squat",
+    "name": "Dumbbell Goblet Squat",
+    "primaryMuscle": "quads",
+    "secondaryMuscles": [
+      "glutes",
+      "abs"
+    ],
+    "region": "lower",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Hold one dumbbell vertically against the chest with elbows tucked",
+      "Sit down between the hips with chest tall and knees tracking toes",
+      "Drive through the heels to stand back up smoothly"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kurzhantel-Goblet-Kniebeuge",
+        "cues": [
+          "Kurzhantel senkrecht vor der Brust halten, Ellbogen eng",
+          "Zwischen die Hüften absenken, Brust hoch, Knie in Fußrichtung",
+          "Über die Fersen kontrolliert wieder aufstehen"
+        ]
+      },
+      "es": {
+        "name": "Sentadilla goblet con mancuerna",
+        "cues": [
+          "Sujeta una mancuerna vertical contra el pecho con los codos pegados",
+          "Baja entre las caderas con pecho alto y rodillas hacia las puntas",
+          "Empuja con los talones para volver a ponerte de pie"
+        ]
+      },
+      "fr": {
+        "name": "Goblet Squat avec haltère",
+        "cues": [
+          "Tenez un haltère vertical contre la poitrine, coudes serrés",
+          "Descendez entre les hanches, buste droit et genoux dans l'axe des pieds",
+          "Poussez dans les talons pour remonter avec fluidité"
+        ]
+      },
+      "it": {
+        "name": "Goblet Squat con manubrio",
+        "cues": [
+          "Tieni un manubrio verticale al petto con i gomiti stretti",
+          "Scendi tra le anche con petto alto e ginocchia in linea con le punte",
+          "Spingi sui talloni per risalire in modo fluido"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルゴブレットスクワット",
+        "cues": [
+          "肘を閉じてダンベルを縦に胸の前で構える",
+          "胸を張り、つま先と同じ方向へ膝を開きながら深くしゃがむ",
+          "かかとで押し上げて滑らかに立ち上がる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-goblet-squat.mp4",
+      "bytes": 306857,
+      "sha256": "39c0a81cbc21d9fc99ceb5e25abafb519eb50e7b88c89e82c4a2a461e1e09cd8",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.2
+    }
+  },
+  {
     "id": "h01",
     "slug": "stiff-leg-deadlift",
     "name": "Stiff-Leg Deadlift",
@@ -3267,80 +6908,90 @@
     }
   },
   {
-    "id": "v01",
-    "slug": "standing-machine-calf-raise",
-    "name": "Standing Calf Raise",
-    "primaryMuscle": "calves",
-    "secondaryMuscles": [],
+    "id": "h05",
+    "slug": "deadlifts",
+    "name": "Barbell Deadlift",
+    "primaryMuscle": "hamstrings",
+    "secondaryMuscles": [
+      "glutes",
+      "lowerBack"
+    ],
     "region": "lower",
     "equipment": [
-      "machine"
+      "barbell"
     ],
-    "level": "beginner",
-    "type": "isolation",
-    "jointStress": [],
-    "gear": [],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.barbell",
+      "equipment.plates",
+      "accessory.belt",
+      "accessory.chalk"
+    ],
     "cues": [
-      "Balls of the feet on the edge",
-      "Rise as high as possible",
-      "Lower into a full stretch"
+      "Set feet hip-width with the bar over mid-foot and spine braced",
+      "Push the floor away while keeping the bar close to the shins",
+      "Lock out hips and knees together, then hinge back down under control"
     ],
     "translations": {
       "de": {
-        "name": "Wadenheben im Stehen",
+        "name": "Langhantel-Kreuzheben",
         "cues": [
-          "Fußballen auf der Kante",
-          "So hoch wie möglich hochdrücken",
-          "Bis zur vollen Dehnung absenken"
+          "Füße hüftbreit, Stange über der Fußmitte, Rumpf fest anspannen",
+          "Boden wegdrücken und Stange eng an den Schienbeinen führen",
+          "Hüfte und Knie gemeinsam strecken, dann kontrolliert absenken"
         ]
       },
       "es": {
-        "name": "Elevación de talones de pie",
+        "name": "Peso muerto con barra",
         "cues": [
-          "Parte delantera de los pies en el borde",
-          "Sube lo más alto posible",
-          "Baja hasta un estiramiento completo"
+          "Pies al ancho de caderas, barra sobre el mediopié y espalda firme",
+          "Empuja el suelo manteniendo la barra pegada a las espinillas",
+          "Extiende caderas y rodillas juntas y baja con bisagra controlada"
         ]
       },
       "fr": {
-        "name": "Mollets debout à la machine",
+        "name": "Soulevé de terre à la barre",
         "cues": [
-          "Avant-pieds sur le rebord",
-          "Montez le plus haut possible",
-          "Descendez jusqu'à l'étirement complet"
+          "Pieds largeur de hanches, barre au-dessus du milieu du pied, dos gainé",
+          "Poussez le sol en gardant la barre collée aux tibias",
+          "Verrouillez hanches et genoux ensemble puis redescendez sous contrôle"
         ]
       },
       "it": {
-        "name": "Calf in piedi",
+        "name": "Stacco da terra con bilanciere",
         "cues": [
-          "Avampiedi sul bordo",
-          "Sali il più in alto possibile",
-          "Scendi fino al massimo allungamento"
+          "Piedi larghezza fianchi, bilanciere sopra il mesopiede e schiena compatta",
+          "Spingi via il pavimento tenendo la barra vicina alle tibie",
+          "Distendi insieme anche e ginocchia, poi scendi con controllo"
         ]
       },
       "ja": {
-        "name": "スタンディング・カーフレイズ",
+        "name": "バーベルデッドリフト",
         "cues": [
-          "つま先の付け根を台の端に乗せる",
-          "できるだけ高くかかとを上げる",
-          "しっかり伸びるところまで下ろす"
+          "足を腰幅にして足の中央にバーを置き、体幹を固める",
+          "バーをすねに沿わせたまま床を踏み込んで引き上げる",
+          "股関節と膝を同時に伸ばし切り、コントロールして下ろす"
         ]
       }
     },
     "video": {
-      "path": "media/video/standing-machine-calf-raise.mp4",
-      "bytes": 457605,
-      "sha256": "722bcb2ff5d63b6a295d950bdd8b9013d961c289611946f1c207106deefc9844",
+      "path": "media/video/deadlifts.mp4",
+      "bytes": 683545,
+      "sha256": "20e2f6fd753ad81b4d4e55a03104afafd457cdda586e97c8cb843343c1c93c88",
       "width": 1280,
       "height": 720,
-      "durationSec": 8
+      "durationSec": 10.2
     }
   },
   {
-    "id": "v02",
-    "slug": "seated-calf-raise",
-    "name": "Seated Calf Raise",
-    "primaryMuscle": "calves",
+    "id": "h06",
+    "slug": "leg-curl",
+    "name": "Lying Leg Curl",
+    "primaryMuscle": "hamstrings",
     "secondaryMuscles": [],
     "region": "lower",
     "equipment": [
@@ -3348,132 +6999,139 @@
     ],
     "level": "beginner",
     "type": "isolation",
-    "jointStress": [],
+    "jointStress": [
+      "knee"
+    ],
     "gear": [],
     "cues": [
-      "Pad snug above the knees",
-      "Press up through the big toe",
-      "Pause in the stretch"
+      "Lie face down with hips pressed into the pad and roller just above the heels",
+      "Curl the heels toward the glutes by squeezing the hamstrings",
+      "Lower slowly to full knee extension without lifting the hips"
     ],
     "translations": {
       "de": {
-        "name": "Wadenheben im Sitzen",
+        "name": "Liegender Beinbeuger",
         "cues": [
-          "Polster eng über den Knien",
-          "Über den großen Zeh hochdrücken",
-          "In der Dehnung kurz halten"
+          "Bäuchlings liegen, Hüfte ins Polster drücken, Rolle über den Fersen",
+          "Fersen durch Anspannen der Beinrückseite zum Gesäß ziehen",
+          "Langsam strecken, ohne die Hüfte vom Polster abzuheben"
         ]
       },
       "es": {
-        "name": "Elevación de talones sentado",
+        "name": "Curl femoral tumbado",
         "cues": [
-          "Cojín bien ajustado sobre las rodillas",
-          "Empuja a través del dedo gordo",
-          "Haz una pausa en el estiramiento"
+          "Acuéstate boca abajo con caderas pegadas al banco y rodillo sobre talones",
+          "Lleva los talones hacia los glúteos contrayendo los isquiotibiales",
+          "Baja despacio hasta extender las piernas sin despegar la cadera"
         ]
       },
       "fr": {
-        "name": "Mollets assis",
+        "name": "Leg Curl allongé",
         "cues": [
-          "Coussin calé juste au-dessus des genoux",
-          "Poussez dans le gros orteil",
-          "Marquez une pause dans l'étirement"
+          "Allongé sur le ventre, hanches collées au banc, boudin au-dessus des talons",
+          "Ramenez les talons vers les fessiers en contractant les ischios",
+          "Redescendez lentement sans décoller les hanches"
         ]
       },
       "it": {
-        "name": "Calf da seduto",
+        "name": "Leg Curl sdraiato",
         "cues": [
-          "Cuscino aderente sopra le ginocchia",
-          "Spingi attraverso l'alluce",
-          "Fai una pausa nell'allungamento"
+          "Sdraiati prono con le anche aderenti al cuscino e il rullo sopra i talloni",
+          "Porta i talloni verso i glutei contraendo i femorali",
+          "Abbassa lentamente fino a distensione senza sollevare i fianchi"
         ]
       },
       "ja": {
-        "name": "シーテッド・カーフレイズ",
+        "name": "ライイングレッグカール",
         "cues": [
-          "パッドを膝のすぐ上に密着させる",
-          "親指の付け根で押し上げる",
-          "伸びたところで一瞬止める"
+          "うつ伏せで腰をパッドに押しつけ、かかとの上にローラーを当てる",
+          "ハムストリングスを収縮させてかかとを臀部へ引き寄せる",
+          "腰を浮かさず膝が伸び切るまでゆっくり下ろす"
         ]
       }
     },
     "video": {
-      "path": "media/video/seated-calf-raise.mp4",
-      "bytes": 557530,
-      "sha256": "85c92922dd116ca5011688c9862b4bedad61095535dec1dd22dcd262a17682cd",
+      "path": "media/video/leg-curl.mp4",
+      "bytes": 605437,
+      "sha256": "f2c552258d97140b0e0b7265f29c97747389994f2f196737dc97b28859c5fbe8",
       "width": 1280,
       "height": 720,
-      "durationSec": 5.5
+      "durationSec": 7.3
     }
   },
   {
-    "id": "v03",
-    "slug": "45-degree-leg-press-calf-raise",
-    "name": "Leg Press Calf Raise",
-    "primaryMuscle": "calves",
-    "secondaryMuscles": [],
+    "id": "h07",
+    "slug": "glute-ham-raise",
+    "name": "Glute-Ham Raise",
+    "primaryMuscle": "hamstrings",
+    "secondaryMuscles": [
+      "glutes",
+      "calves"
+    ],
     "region": "lower",
     "equipment": [
       "machine"
     ],
-    "level": "beginner",
-    "type": "isolation",
-    "jointStress": [],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "knee"
+    ],
     "gear": [],
     "cues": [
-      "Only the balls of the feet on the platform",
-      "Knees straight but not locked",
-      "Full range, slow tempo"
+      "Lock ankles securely and keep a straight line from knees to head",
+      "Lower the torso forward under control until parallel to the floor",
+      "Drive toes into the plate and curl back up using hamstrings and glutes"
     ],
     "translations": {
       "de": {
-        "name": "Wadenheben an der Beinpresse",
+        "name": "Glute-Ham-Raise",
         "cues": [
-          "Nur die Fußballen auf der Platte",
-          "Knie gestreckt, aber nicht durchgedrückt",
-          "Voller Bewegungsumfang, langsames Tempo"
+          "Knöchel sicher fixieren, Körper von Knie bis Kopf gerade halten",
+          "Oberkörper kontrolliert nach vorn bis parallel zum Boden senken",
+          "Zehen in die Platte drücken und über Beinbeuger und Gesäß hochziehen"
         ]
       },
       "es": {
-        "name": "Elevación de talones en prensa",
+        "name": "Elevación glúteo-femoral (GHR)",
         "cues": [
-          "Solo la parte delantera de los pies en la plataforma",
-          "Rodillas rectas pero sin bloquear",
-          "Rango completo y ritmo lento"
+          "Asegura los tobillos y mantén una línea recta de rodillas a cabeza",
+          "Baja el torso al frente con control hasta quedar paralelo al suelo",
+          "Empuja con las puntas en la placa y sube con femorales y glúteos"
         ]
       },
       "fr": {
-        "name": "Mollets à la presse à cuisses",
+        "name": "Glute-Ham Raise",
         "cues": [
-          "Seulement l'avant des pieds sur la plateforme",
-          "Genoux tendus mais non verrouillés",
-          "Amplitude complète, tempo lent"
+          "Calez bien les chevilles et gardez le corps aligné des genoux à la tête",
+          "Descendez le buste sous contrôle jusqu'à l'horizontale",
+          "Poussez les orteils contre la plaque et remontez avec ischios et fessiers"
         ]
       },
       "it": {
-        "name": "Calf alla leg press",
+        "name": "Glute-Ham Raise",
         "cues": [
-          "Solo gli avampiedi sulla pedana",
-          "Ginocchia tese ma non bloccate",
-          "Escursione completa, ritmo lento"
+          "Blocca bene le caviglie e tieni il corpo in linea dalle ginocchia alla testa",
+          "Abbassa il busto con controllo fino alla parallela al pavimento",
+          "Spingi le punte sulla pedana e risali con femorali e glutei"
         ]
       },
       "ja": {
-        "name": "レッグプレス・カーフレイズ",
+        "name": "グルートハムレイズ",
         "cues": [
-          "プレートには足の前部だけを乗せる",
-          "膝は伸ばすがロックしない",
-          "可動域をフルに使い、ゆっくり行う"
+          "足首をしっかり固定し、膝から頭まで一直線を保つ",
+          "コントロールしながら床と平行になるまで上体を倒す",
+          "つま先でプレートを押し、ハムストリングスと臀部で起き上がる"
         ]
       }
     },
     "video": {
-      "path": "media/video/45-degree-leg-press-calf-raise.mp4",
-      "bytes": 757410,
-      "sha256": "4b986a6c86916f7044c3381e2577024524eb2b305994a466606b2cce1b76f38d",
+      "path": "media/video/glute-ham-raise.mp4",
+      "bytes": 462694,
+      "sha256": "5d7c3eb7500ad686e98324ab006a02a0139adefeb6970825b14fbca453b56726",
       "width": 1280,
       "height": 720,
-      "durationSec": 8
+      "durationSec": 6.5
     }
   },
   {
@@ -3698,6 +7356,229 @@
     }
   },
   {
+    "id": "d04",
+    "slug": "cable-hip-adduction",
+    "name": "Cable Hip Adduction",
+    "primaryMuscle": "adductors",
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "region": "lower",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Attach an ankle strap to the low pulley and stand sideways holding the frame",
+      "Sweep the working leg smoothly across the front of the standing leg",
+      "Control the return back out to the side without leaning the torso"
+    ],
+    "translations": {
+      "de": {
+        "name": "Hüftadduktion am Kabelzug",
+        "cues": [
+          "Fußschlaufe am tiefen Block anlegen, seitlich am Turm festhalten",
+          "Arbeitsbein kontrolliert vor dem Standbein vorbeiführen",
+          "Langsam zur Seite zurückführen, ohne den Oberkörper zu kippen"
+        ]
+      },
+      "es": {
+        "name": "Aducción de cadera en polea",
+        "cues": [
+          "Coloca una tobillera en la polea baja y sujétate de lado al soporte",
+          "Cruza la pierna de trabajo suavemente por delante de la de apoyo",
+          "Controla el regreso hacia afuera sin inclinar el torso"
+        ]
+      },
+      "fr": {
+        "name": "Adduction de hanche à la poulie",
+        "cues": [
+          "Fixez une sangle cheville à la poulie basse et tenez le montant de profil",
+          "Croisez la jambe de travail devant la jambe d'appui avec fluidité",
+          "Contrôlez le retour sur le côté sans pencher le buste"
+        ]
+      },
+      "it": {
+        "name": "Adduzione d'anca ai cavi",
+        "cues": [
+          "Aggancia la cavigliera al cavo basso e tieniti di lato al telaio",
+          "Porta la gamba di lavoro davanti alla gamba d'appoggio con fluidità",
+          "Controlla il ritorno verso l'esterno senza inclinare il busto"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルヒップアダクション",
+        "cues": [
+          "ロープーリーにアンクルストラップをつけ、横向きに立って支柱を持つ",
+          "軸脚の前へ内側の脚を滑らかに引き寄せる",
+          "上体を傾けず、コントロールしながら外側へ戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-hip-adduction.mp4",
+      "bytes": 240830,
+      "sha256": "7200b1665c9ee59823099000c7918981b0fd108c47c5495405df68b8a0976a54",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.8
+    }
+  },
+  {
+    "id": "d05",
+    "slug": "rocking-frog-stretch",
+    "name": "Rocking Frog Stretch",
+    "primaryMuscle": "adductors",
+    "secondaryMuscles": [
+      "hipFlexors"
+    ],
+    "region": "lower",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Start on hands and knees with knees spread wide and toes tucked",
+      "Push through your hands to rock the hips backward while keeping chest tall",
+      "Ease back to the start once you reach a comfortable groin stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Wippender Frosch-Stretch",
+        "cues": [
+          "Im Vierfüßlerstand auf Händen und Knien starten, Knie weit öffnen, Zehen aufstellen",
+          "Über die Hände die Hüfte nach hinten schieben und die Brust aufrecht halten",
+          "Bei angenehmer Dehnung der Leiste ruhig wieder nach vorn kommen"
+        ]
+      },
+      "es": {
+        "name": "Estiramiento de rana con balanceo",
+        "cues": [
+          "Empieza a cuatro patas con manos bajo los hombros, rodillas abiertas y puntas apoyadas",
+          "Empuja con las manos para llevar las caderas atrás manteniendo el pecho alto",
+          "Vuelve suavemente al inicio al alcanzar un estiramiento cómodo en la ingle"
+        ]
+      },
+      "fr": {
+        "name": "Étirement de la grenouille dynamique",
+        "cues": [
+          "À quatre pattes mains sous les épaules, genoux bien écartés et orteils ancrés",
+          "Poussez dans les mains pour reculer les hanches en gardant la poitrine haute",
+          "Revenez doucement au départ une fois l'étirement des adducteurs atteint"
+        ]
+      },
+      "it": {
+        "name": "Frog Stretch dinamico",
+        "cues": [
+          "Parti in quadrupedia con mani sotto le spalle, ginocchia aperte e punte puntate",
+          "Spingi con le mani per portare indietro i fianchi tenendo il petto alto",
+          "Torna dolcemente avanti una volta raggiunto un buon allungamento dell'inguine"
+        ]
+      },
+      "ja": {
+        "name": "ロッキングフロッグストレッチ",
+        "cues": [
+          "四つん這いで両膝を大きく広げ、つま先を立てる",
+          "胸を張ったまま手で床を押し、お尻を後ろへ引く",
+          "内ももの心地よい伸びを感じたら滑らかに元の位置へ戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/rocking-frog-stretch.mp4",
+      "bytes": 350385,
+      "sha256": "4cbb82dab9c22c01dc37b088cc13567071ef1a85fa86183361659d713a520f59",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
+    "id": "d06",
+    "slug": "adductor-foam-rolling",
+    "name": "Adductor Foam Rolling",
+    "primaryMuscle": "adductors",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "roller"
+    ],
+    "level": "beginner",
+    "type": "recovery",
+    "jointStress": [],
+    "gear": [
+      "recovery.foam-roller",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Lie face down on forearms with one thigh draped sideways over the roller",
+      "Roll slowly from just above the inner knee toward the groin",
+      "Pause and breathe over tight spots for 20 to 30 seconds"
+    ],
+    "translations": {
+      "de": {
+        "name": "Adduktoren-Faszienrolle",
+        "cues": [
+          "Bäuchlings auf den Unterarmen, ein Oberschenkel seitlich auf der Rolle",
+          "Langsam von knapp über dem Innenknie Richtung Leiste rollen",
+          "Auf verspannten Stellen 20 bis 30 Sekunden ruhig weiteratmen"
+        ]
+      },
+      "es": {
+        "name": "Rodillo de espuma para aductores",
+        "cues": [
+          "Apoya los antebrazos boca abajo con un muslo de lado sobre el rodillo",
+          "Rueda despacio desde justo encima de la rodilla interna hacia la ingle",
+          "Haz pausa respirando 20 a 30 segundos en los puntos tensos"
+        ]
+      },
+      "fr": {
+        "name": "Auto-massage des adducteurs au rouleau",
+        "cues": [
+          "Sur le ventre en appui avant-bras, une cuisse posée de côté sur le rouleau",
+          "Roulez lentement du dessus du genou interne vers l'aine",
+          "Arrêtez-vous 20 à 30 secondes en respirant sur les zones tendues"
+        ]
+      },
+      "it": {
+        "name": "Foam Rolling adduttori",
+        "cues": [
+          "Prono sugli avambracci con una coscia appoggiata di lato sul rullo",
+          "Scorri lentamente da appena sopra il ginocchio interno verso l'inguine",
+          "Fermati 20-30 secondi respirando sui punti più tesi"
+        ]
+      },
+      "ja": {
+        "name": "内転筋フォームローリング",
+        "cues": [
+          "うつ伏せで前腕をつき、片側の内ももをローラーの上に乗せる",
+          "膝の内側の少し上から脚の付け根へ向かってゆっくり転がす",
+          "張りの強い箇所で20〜30秒ほど止めて呼吸する"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/adductor-foam-rolling.mp4",
+      "bytes": 451735,
+      "sha256": "0d8ad90c996138bdd7b6ff2f89c95f981c21465f086165ce64f9785198336b79",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5.7
+    }
+  },
+  {
     "id": "e02",
     "slug": "cable-hip-abduction",
     "name": "Cable Hip Abduction",
@@ -3769,6 +7650,724 @@
       "width": 1280,
       "height": 720,
       "durationSec": 8
+    }
+  },
+  {
+    "id": "e03",
+    "slug": "hip-abduction-machine",
+    "name": "Hip Abduction Machine",
+    "primaryMuscle": "abductors",
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "region": "lower",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Sit upright with back against the pad and outer thighs against the cushions",
+      "Push the legs apart smoothly using the outer hips and glutes",
+      "Hold briefly at the widest point, then return slowly under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Abduktorenmaschine",
+        "cues": [
+          "Aufrecht sitzen, Rücken am Polster, Außenseiten der Oberschenkel an den Kissen",
+          "Beine ruhig über Hüfte und Gesäß nach außen drücken",
+          "Am weitesten Punkt kurz halten und kontrolliert schließen"
+        ]
+      },
+      "es": {
+        "name": "Máquina de abducción de cadera",
+        "cues": [
+          "Siéntate erguido con la espalda apoyada y los muslos contra las almohadillas",
+          "Abre las piernas con fluidez usando la cadera externa y glúteos",
+          "Pausa brevemente en la apertura máxima y cierra con control"
+        ]
+      },
+      "fr": {
+        "name": "Machine d'abduction des hanches",
+        "cues": [
+          "Asseyez-vous droit, dos contre le dossier, cuisses contre les coussins",
+          "Écartez les jambes avec fluidité grâce aux hanches et fessiers",
+          "Marquez une courte pause ouvert puis refermez lentement"
+        ]
+      },
+      "it": {
+        "name": "Macchina per abduzione delle anche",
+        "cues": [
+          "Siediti dritto con schiena appoggiata e cosce esterne contro i cuscini",
+          "Apri le gambe in modo fluido attivando glutei e abduttori",
+          "Fermati brevemente alla massima apertura e chiudi con controllo"
+        ]
+      },
+      "ja": {
+        "name": "ヒップアブダクションマシン",
+        "cues": [
+          "背もたれに背中をつけて座り、太ももの外側をパッドに当てる",
+          "お尻と外ももを使って滑らかに両脚を開く",
+          "最大に開いた位置で一瞬止め、コントロールしながら閉じる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/hip-abduction-machine.mp4",
+      "bytes": 404468,
+      "sha256": "8efc7033d7c6e8cc1b0f568ff3674a86ae0f522920537b6ee27040df4e10b7c2",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5.7
+    }
+  },
+  {
+    "id": "v01",
+    "slug": "standing-machine-calf-raise",
+    "name": "Standing Calf Raise",
+    "primaryMuscle": "calves",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Balls of the feet on the edge",
+      "Rise as high as possible",
+      "Lower into a full stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Wadenheben im Stehen",
+        "cues": [
+          "Fußballen auf der Kante",
+          "So hoch wie möglich hochdrücken",
+          "Bis zur vollen Dehnung absenken"
+        ]
+      },
+      "es": {
+        "name": "Elevación de talones de pie",
+        "cues": [
+          "Parte delantera de los pies en el borde",
+          "Sube lo más alto posible",
+          "Baja hasta un estiramiento completo"
+        ]
+      },
+      "fr": {
+        "name": "Mollets debout à la machine",
+        "cues": [
+          "Avant-pieds sur le rebord",
+          "Montez le plus haut possible",
+          "Descendez jusqu'à l'étirement complet"
+        ]
+      },
+      "it": {
+        "name": "Calf in piedi",
+        "cues": [
+          "Avampiedi sul bordo",
+          "Sali il più in alto possibile",
+          "Scendi fino al massimo allungamento"
+        ]
+      },
+      "ja": {
+        "name": "スタンディング・カーフレイズ",
+        "cues": [
+          "つま先の付け根を台の端に乗せる",
+          "できるだけ高くかかとを上げる",
+          "しっかり伸びるところまで下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/standing-machine-calf-raise.mp4",
+      "bytes": 457605,
+      "sha256": "722bcb2ff5d63b6a295d950bdd8b9013d961c289611946f1c207106deefc9844",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 8
+    }
+  },
+  {
+    "id": "v02",
+    "slug": "seated-calf-raise",
+    "name": "Seated Calf Raise",
+    "primaryMuscle": "calves",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Pad snug above the knees",
+      "Press up through the big toe",
+      "Pause in the stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Wadenheben im Sitzen",
+        "cues": [
+          "Polster eng über den Knien",
+          "Über den großen Zeh hochdrücken",
+          "In der Dehnung kurz halten"
+        ]
+      },
+      "es": {
+        "name": "Elevación de talones sentado",
+        "cues": [
+          "Cojín bien ajustado sobre las rodillas",
+          "Empuja a través del dedo gordo",
+          "Haz una pausa en el estiramiento"
+        ]
+      },
+      "fr": {
+        "name": "Mollets assis",
+        "cues": [
+          "Coussin calé juste au-dessus des genoux",
+          "Poussez dans le gros orteil",
+          "Marquez une pause dans l'étirement"
+        ]
+      },
+      "it": {
+        "name": "Calf da seduto",
+        "cues": [
+          "Cuscino aderente sopra le ginocchia",
+          "Spingi attraverso l'alluce",
+          "Fai una pausa nell'allungamento"
+        ]
+      },
+      "ja": {
+        "name": "シーテッド・カーフレイズ",
+        "cues": [
+          "パッドを膝のすぐ上に密着させる",
+          "親指の付け根で押し上げる",
+          "伸びたところで一瞬止める"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/seated-calf-raise.mp4",
+      "bytes": 557530,
+      "sha256": "85c92922dd116ca5011688c9862b4bedad61095535dec1dd22dcd262a17682cd",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5.5
+    }
+  },
+  {
+    "id": "v03",
+    "slug": "45-degree-leg-press-calf-raise",
+    "name": "Leg Press Calf Raise",
+    "primaryMuscle": "calves",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Only the balls of the feet on the platform",
+      "Knees straight but not locked",
+      "Full range, slow tempo"
+    ],
+    "translations": {
+      "de": {
+        "name": "Wadenheben an der Beinpresse",
+        "cues": [
+          "Nur die Fußballen auf der Platte",
+          "Knie gestreckt, aber nicht durchgedrückt",
+          "Voller Bewegungsumfang, langsames Tempo"
+        ]
+      },
+      "es": {
+        "name": "Elevación de talones en prensa",
+        "cues": [
+          "Solo la parte delantera de los pies en la plataforma",
+          "Rodillas rectas pero sin bloquear",
+          "Rango completo y ritmo lento"
+        ]
+      },
+      "fr": {
+        "name": "Mollets à la presse à cuisses",
+        "cues": [
+          "Seulement l'avant des pieds sur la plateforme",
+          "Genoux tendus mais non verrouillés",
+          "Amplitude complète, tempo lent"
+        ]
+      },
+      "it": {
+        "name": "Calf alla leg press",
+        "cues": [
+          "Solo gli avampiedi sulla pedana",
+          "Ginocchia tese ma non bloccate",
+          "Escursione completa, ritmo lento"
+        ]
+      },
+      "ja": {
+        "name": "レッグプレス・カーフレイズ",
+        "cues": [
+          "プレートには足の前部だけを乗せる",
+          "膝は伸ばすがロックしない",
+          "可動域をフルに使い、ゆっくり行う"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/45-degree-leg-press-calf-raise.mp4",
+      "bytes": 757410,
+      "sha256": "4b986a6c86916f7044c3381e2577024524eb2b305994a466606b2cce1b76f38d",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 8
+    }
+  },
+  {
+    "id": "v04",
+    "slug": "bodyweight-standing-calf-raise",
+    "name": "Bodyweight Standing Calf Raise",
+    "primaryMuscle": "calves",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Stand tall with balls of the feet on the floor or a step edge",
+      "Rise smoothly onto the toes and pause at peak contraction",
+      "Lower slowly until the heels reach a full stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Stehendes Wadenheben mit eigenem Körpergewicht",
+        "cues": [
+          "Aufrecht stehen, Fußballen auf dem Boden oder einer Kante",
+          "Ruhig auf die Zehenspitzen drücken und oben kurz halten",
+          "Langsam absenken bis in die volle Dehnung"
+        ]
+      },
+      "es": {
+        "name": "Elevación de talones de pie sin peso",
+        "cues": [
+          "Ponte erguido apoyando la parte delantera de los pies en el suelo o escalón",
+          "Sube con fluidez sobre las puntas y pausa arriba",
+          "Baja despacio hasta estirar por completo los gemelos"
+        ]
+      },
+      "fr": {
+        "name": "Élévation des mollets debout au poids du corps",
+        "cues": [
+          "Tenez-vous droit, avant-pieds au sol ou sur une marche",
+          "Montez sur la pointe des pieds et marquez une pause en haut",
+          "Redescendez lentement jusqu'à un étirement complet"
+        ]
+      },
+      "it": {
+        "name": "Calf Raise in piedi a corpo libero",
+        "cues": [
+          "Stai dritto con gli avampiedi a terra o sul bordo di un gradino",
+          "Sollevati sulle punte e fai una breve pausa in contrazione",
+          "Scendi lentamente fino al massimo allungamento"
+        ]
+      },
+      "ja": {
+        "name": "自重スタンディングカーフレイズ",
+        "cues": [
+          "背筋を伸ばし、母指球を床または段差の端に置いて立つ",
+          "滑らかにつま先立ちになり、トップで一瞬止める",
+          "ふくらはぎがしっかり伸びるまでゆっくりかかとを下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bodyweight-standing-calf-raise.mp4",
+      "bytes": 213477,
+      "sha256": "fea63d7dc052c0947a4e0ca11793498805ce2df7bdd038cc458f9cc548feb751",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 3
+    }
+  },
+  {
+    "id": "v05",
+    "slug": "seated-dumbbell-calf-raise",
+    "name": "Seated Dumbbell Calf Raise",
+    "primaryMuscle": "calves",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Sit tall with a dumbbell resting upright on each knee",
+      "Push through the balls of the feet to raise the heels high",
+      "Lower slowly past neutral for a deep soleus stretch"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sitzendes Kurzhantel-Wadenheben",
+        "cues": [
+          "Aufrecht sitzen, je eine Kurzhantel auf den Knien abstellen",
+          "Über die Fußballen drücken und die Fersen hoch anheben",
+          "Langsam tief absenken für eine volle Dehnung der Waden"
+        ]
+      },
+      "es": {
+        "name": "Elevación de talones sentado con mancuernas",
+        "cues": [
+          "Siéntate erguido con una mancuerna apoyada sobre cada rodilla",
+          "Empuja con la punta de los pies para elevar bien los talones",
+          "Baja lentamente para lograr un estiramiento profundo"
+        ]
+      },
+      "fr": {
+        "name": "Élévation des mollets assis aux haltères",
+        "cues": [
+          "Asseyez-vous droit avec un haltère posé sur chaque genou",
+          "Poussez sur l'avant des pieds pour lever les talons le plus haut possible",
+          "Redescendez lentement pour bien étirer le soléaire"
+        ]
+      },
+      "it": {
+        "name": "Calf Raise da seduto con manubri",
+        "cues": [
+          "Siediti dritto con un manubrio appoggiato su ciascun ginocchio",
+          "Spingi sugli avampiedi sollevando bene i talloni",
+          "Scendi lentamente per un allungamento completo del soleo"
+        ]
+      },
+      "ja": {
+        "name": "シーテッドダンベルカーフレイズ",
+        "cues": [
+          "背筋を伸ばして座り、両膝の上にダンベルを乗せる",
+          "母指球で床を押し、かかとをできるだけ高く上げる",
+          "ヒラメ筋がしっかり伸びるまでゆっくり下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/seated-dumbbell-calf-raise.mp4",
+      "bytes": 181261,
+      "sha256": "6eff413d3a431542e279a9f3d26b4c3620c569866bfb2c9471a59c196637958d",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 3.8
+    }
+  },
+  {
+    "id": "v06",
+    "slug": "donkey-calf-raise",
+    "name": "Donkey Calf Raise",
+    "primaryMuscle": "calves",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.bench"
+    ],
+    "cues": [
+      "Hinge at the hips and support your forearms on a bench, knees straight",
+      "Press up high onto the balls of the feet and squeeze the calves",
+      "Drop the heels slowly for a deep stretch at the bottom"
+    ],
+    "translations": {
+      "de": {
+        "name": "Donkey-Wadenheben",
+        "cues": [
+          "Hüfte beugen, Unterarme auf einer Bank abstützen, Knie gestreckt",
+          "Hoch auf die Fußballen drücken und die Waden anspannen",
+          "Fersen langsam tief absenken für eine volle Dehnung"
+        ]
+      },
+      "es": {
+        "name": "Elevación de talones tipo burro",
+        "cues": [
+          "Flexiona la cadera apoyando los antebrazos en un banco, rodillas rectas",
+          "Sube bien sobre la parte delantera de los pies apretando los gemelos",
+          "Baja los talones lentamente para un estiramiento profundo"
+        ]
+      },
+      "fr": {
+        "name": "Donkey Calf Raise",
+        "cues": [
+          "Penchez-vous en appui avant-bras sur un banc, jambes tendues",
+          "Montez haut sur la pointe des pieds en contractant les mollets",
+          "Abaissez lentement les talons pour un étirement profond"
+        ]
+      },
+      "it": {
+        "name": "Donkey Calf Raise",
+        "cues": [
+          "Piegati sui fianchi appoggiando gli avambracci su una panca, ginocchia tese",
+          "Spingiti in alto sugli avampiedi contraendo i polpacci",
+          "Abbassa lentamente i talloni per un allungamento profondo"
+        ]
+      },
+      "ja": {
+        "name": "ドンキーカーフレイズ",
+        "cues": [
+          "股関節から前傾して前腕をベンチにつき、膝を真っ直ぐ保つ",
+          "母指球で高く押し上げ、ふくらはぎを収縮させる",
+          "ボトムで深くストレッチするようゆっくりかかとを下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/donkey-calf-raise.mp4",
+      "bytes": 180127,
+      "sha256": "5042fb1f76c6deefaf0077242e997ed5935e632e13dad9132b2c2f52ffc58091",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.3
+    }
+  },
+  {
+    "id": "tb01",
+    "slug": "45-degree-toe-raise",
+    "name": "45-Degree Toe Raise",
+    "primaryMuscle": "tibialis",
+    "secondaryMuscles": [
+      "calves"
+    ],
+    "region": "lower",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Place heels firmly on the sled platform with toes hanging free",
+      "Pull the toes upward toward the shins as far as possible",
+      "Pause briefly at the top, then lower smoothly under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "45-Grad-Zehenheben",
+        "cues": [
+          "Fersen fest auf die Plattform setzen, Zehen frei lassen",
+          "Zehen so weit wie möglich Richtung Schienbein anziehen",
+          "Oben kurz halten und kontrolliert wieder absenken"
+        ]
+      },
+      "es": {
+        "name": "Elevación de puntas a 45 grados",
+        "cues": [
+          "Apoya los talones firmemente en la plataforma con las puntas libres",
+          "Lleva las puntas de los pies hacia las espinillas todo lo posible",
+          "Pausa un instante arriba y baja con control"
+        ]
+      },
+      "fr": {
+        "name": "Flexion dorsale à 45 degrés",
+        "cues": [
+          "Placez les talons solidement sur le plateau, orteils libres",
+          "Ramenez les pointes de pieds vers les tibias le plus haut possible",
+          "Marquez une courte pause en haut puis redescendez sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Sollevamento punte a 45 gradi",
+        "cues": [
+          "Appoggia saldamente i talloni sulla pedana con le punte libere",
+          "Tira le punte dei piedi verso le tibie il più possibile",
+          "Fermati brevemente in alto, poi abbassa con controllo"
+        ]
+      },
+      "ja": {
+        "name": "45度トウレイズ",
+        "cues": [
+          "プレートにかかとをしっかり乗せ、つま先を浮かせる",
+          "つま先をすねの方向へできるだけ大きく引き上げる",
+          "トップで一瞬止め、コントロールしながら下ろす"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/45-degree-toe-raise.mp4",
+      "bytes": 198693,
+      "sha256": "cdbfbba8fd3ab73c196e56f525dc324e42a865facd53b16445623aa4571c466c",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 3.8
+    }
+  },
+  {
+    "id": "tb02",
+    "slug": "knee-break-ankle-mobilization",
+    "name": "Knee-Break Ankle Mobilization",
+    "primaryMuscle": "tibialis",
+    "secondaryMuscles": [
+      "calves"
+    ],
+    "region": "lower",
+    "equipment": [
+      "plate"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "jointStress": [],
+    "gear": [
+      "equipment.plates",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Stand upright with a weight plate placed under the front half of your feet",
+      "Keep the torso tall and bend the knees forward to flex the ankles smoothly",
+      "Extend the knees back to standing once you reach full ankle range"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sprunggelenk-Mobilisation im Kniestand",
+        "cues": [
+          "Aufrecht stehen mit einer Hantelscheibe unter dem vorderen Teil der Füße",
+          "Oberkörper gerade halten und die Knie nach vorn beugen, um die Knöchel zu mobilisieren",
+          "Knie am Ende des Bewegungsumfangs wieder ruhig strecken"
+        ]
+      },
+      "es": {
+        "name": "Movilización de tobillo en media rodilla",
+        "cues": [
+          "Ponte de pie erguido con un disco debajo de la parte delantera de los pies",
+          "Mantén el torso recto y flexiona las rodillas hacia adelante para doblar los tobillos",
+          "Vuelve a extender las rodillas al alcanzar el rango máximo del tobillo"
+        ]
+      },
+      "fr": {
+        "name": "Mobilisation de cheville en fente basse",
+        "cues": [
+          "Tenez-vous droit avec un disque placé sous l'avant des pieds",
+          "Gardez le buste droit et fléchissez les genoux vers l'avant pour mobiliser les chevilles",
+          "Tendez de nouveau les genoux une fois l'amplitude maximale atteinte"
+        ]
+      },
+      "it": {
+        "name": "Mobilizzazione caviglia in mezzo inginocchiamento",
+        "cues": [
+          "Stai in piedi eretto con un disco sotto la parte anteriore dei piedi",
+          "Tieni il busto dritto e piega le ginocchia in avanti per flettere le caviglie",
+          "Estendi di nuovo le ginocchia una volta raggiunta la massima escursione"
+        ]
+      },
+      "ja": {
+        "name": "足首モビライゼーション（片膝立ち）",
+        "cues": [
+          "足の前半分の下にプレートを敷き、背筋を伸ばして立つ",
+          "上体を立てたまま膝を前へ曲げ、足首をしっかり屈曲させる",
+          "足首の可動域の限界に達したら膝を伸ばして元の姿勢へ戻る"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/knee-break-ankle-mobilization.mp4",
+      "bytes": 273471,
+      "sha256": "7e1644115704ce337d7676acc9933dfbe4b8ef557adb1184f2cc9501c6b38847",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5
+    }
+  },
+  {
+    "id": "tb03",
+    "slug": "foam-rolling-anterior-calf",
+    "name": "Anterior Calf Foam Rolling",
+    "primaryMuscle": "tibialis",
+    "secondaryMuscles": [],
+    "region": "lower",
+    "equipment": [
+      "roller"
+    ],
+    "level": "beginner",
+    "type": "recovery",
+    "jointStress": [],
+    "gear": [
+      "recovery.foam-roller",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Kneel over the foam roller angling slightly onto the outer muscle beside the shinbone",
+      "Roll slowly from just below the knee down toward the ankle",
+      "Stay off the sharp shinbone and pause briefly on tight spots"
+    ],
+    "translations": {
+      "de": {
+        "name": "Schienbeinmuskel-Faszienrolle",
+        "cues": [
+          "Auf der Rolle knien und leicht auf den äußeren Muskel neben dem Schienbein drehen",
+          "Langsam von knapp unter dem Knie bis zum Knöchel rollen",
+          "Direkten Druck auf den Schienbeinknochen meiden und auf festen Stellen kurz halten"
+        ]
+      },
+      "es": {
+        "name": "Rodillo de espuma para tibial anterior",
+        "cues": [
+          "Apóyate sobre el rodillo girando ligeramente hacia el músculo lateral de la espinilla",
+          "Rueda despacio desde debajo de la rodilla hacia el tobillo",
+          "Evita rodar sobre el hueso y pausa brevemente en zonas tensas"
+        ]
+      },
+      "fr": {
+        "name": "Auto-massage du tibial antérieur au rouleau",
+        "cues": [
+          "À genoux sur le rouleau, orientez légèrement l'appui sur le muscle externe du tibia",
+          "Roulez lentement du dessous du genou vers la cheville",
+          "Évitez l'arête osseuse du tibia et insistez brièvement sur les tensions"
+        ]
+      },
+      "it": {
+        "name": "Foam Rolling tibiale anteriore",
+        "cues": [
+          "Inginocchiati sul rullo ruotando leggermente sul muscolo esterno alla tibia",
+          "Scorri lentamente da sotto il ginocchio fino alla caviglia",
+          "Evita l'osso della tibia e fermati brevemente sui punti tesi"
+        ]
+      },
+      "ja": {
+        "name": "前脛骨筋フォームローリング",
+        "cues": [
+          "ローラーの上にすねを乗せ、骨の外側の筋肉に当たるよう少し傾ける",
+          "膝の少し下から足首へ向かってゆっくり転がす",
+          "すねの骨を避け、張りのある箇所で少し止める"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/foam-rolling-anterior-calf.mp4",
+      "bytes": 409065,
+      "sha256": "a4f150d59c638d88fbca7b87d014a7823bfcb98b90422a72ad9f015ba94dec91",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6
     }
   },
   {
@@ -3994,6 +8593,229 @@
     }
   },
   {
+    "id": "m04",
+    "slug": "cradle-walk-to-forward-lunge",
+    "name": "Cradle Walk to Forward Lunge",
+    "primaryMuscle": "hipFlexors",
+    "secondaryMuscles": [
+      "glutes",
+      "quads"
+    ],
+    "region": "mobility",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [],
+    "cues": [
+      "Pull one shin up toward the chest to open the hip before stepping",
+      "Step forward smoothly into a controlled lunge with chest tall",
+      "Drive up to standing and repeat on the opposite side"
+    ],
+    "translations": {
+      "de": {
+        "name": "Cradle Walk mit Ausfallschritt",
+        "cues": [
+          "Ein Schienbein zur Brust ziehen, um die Hüfte zu öffnen",
+          "Fließend nach vorn in einen kontrollierten Ausfallschritt treten",
+          "Aufrichten und auf der anderen Seite wiederholen"
+        ]
+      },
+      "es": {
+        "name": "Caminata cuna con zancada frontal",
+        "cues": [
+          "Lleva una espinilla hacia el pecho para abrir la cadera antes de avanzar",
+          "Da un paso al frente hacia una zancada controlada con pecho alto",
+          "Impúlsate para ponerte de pie y repite con el otro lado"
+        ]
+      },
+      "fr": {
+        "name": "Marche berceau vers fente avant",
+        "cues": [
+          "Tirez un tibia vers la poitrine pour ouvrir la hanche avant le pas",
+          "Avancez avec fluidité en fente contrôlée, buste bien droit",
+          "Remontez debout et répétez de l'autre côté"
+        ]
+      },
+      "it": {
+        "name": "Cradle Walk con affondo avanti",
+        "cues": [
+          "Porta una tibia verso il petto per aprire l'anca prima del passo",
+          "Fai un passo avanti in affondo controllato con petto alto",
+          "Risali in piedi e ripeti sul lato opposto"
+        ]
+      },
+      "ja": {
+        "name": "クレイドルウォーク・トゥ・ランジ",
+        "cues": [
+          "片脚のすねを胸へ引き寄せて股関節を開く",
+          "胸を張ったまま滑らかに前へ踏み出してランジする",
+          "立ち上がって反対側も同様に繰り返す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cradle-walk-to-forward-lunge.mp4",
+      "bytes": 954646,
+      "sha256": "c1be68832a93367c6086b6d2b2225f45ed021cf3750d1ee4872b5f645c3619f7",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 10.8
+    }
+  },
+  {
+    "id": "m05",
+    "slug": "foam-rolling-hip-flexor",
+    "name": "Hip Flexor Foam Rolling",
+    "primaryMuscle": "hipFlexors",
+    "secondaryMuscles": [
+      "quads"
+    ],
+    "region": "mobility",
+    "equipment": [
+      "roller"
+    ],
+    "level": "beginner",
+    "type": "recovery",
+    "jointStress": [],
+    "gear": [
+      "recovery.foam-roller",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Support yourself on forearms with the roller just below the front hip bone",
+      "Roll slowly over the upper thigh and front hip crease",
+      "Pause on tender areas and take slow, relaxed breaths"
+    ],
+    "translations": {
+      "de": {
+        "name": "Hüftbeuger-Faszienrolle",
+        "cues": [
+          "Auf den Unterarmen abstützen, Rolle knapp unter dem vorderen Hüftknochen",
+          "Langsam über den oberen Oberschenkel und die Hüftbeuge rollen",
+          "Auf empfindlichen Punkten kurz pausieren und ruhig atmen"
+        ]
+      },
+      "es": {
+        "name": "Rodillo de espuma para flexores de cadera",
+        "cues": [
+          "Apóyate en los antebrazos con el rodillo justo bajo el hueso frontal de la cadera",
+          "Rueda lentamente sobre el muslo superior y el pliegue de la cadera",
+          "Pausa en las zonas tensas respirando profundo y despacio"
+        ]
+      },
+      "fr": {
+        "name": "Auto-massage des fléchisseurs de hanche",
+        "cues": [
+          "En appui avant-bras, placez le rouleau juste sous l'os de la hanche",
+          "Roulez lentement sur le haut de la cuisse et le pli de l'aine",
+          "Marquez une pause sur les zones sensibles en respirant calmement"
+        ]
+      },
+      "it": {
+        "name": "Foam Rolling flessori dell'anca",
+        "cues": [
+          "Appoggiati sugli avambracci con il rullo appena sotto l'osso anteriore dell'anca",
+          "Scorri lentamente sulla parte alta della coscia e sulla piega dell'anca",
+          "Fermati sui punti tesi respirando lento e rilassato"
+        ]
+      },
+      "ja": {
+        "name": "股関節屈筋フォームローリング",
+        "cues": [
+          "前腕で体を支え、骨盤前側のすぐ下にローラーを当てる",
+          "太ももの付け根から股関節前側にかけてゆっくり転がす",
+          "硬い箇所で止め、リラックスしてゆっくり呼吸する"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/foam-rolling-hip-flexor.mp4",
+      "bytes": 351499,
+      "sha256": "2aa59386c74779a7d883d2878bc9a83cd4233909482a471f51000b40361e01a0",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "m06",
+    "slug": "hip-flexor-lacrosse-ball",
+    "name": "Hip Flexor Lacrosse Ball Release",
+    "primaryMuscle": "hipFlexors",
+    "secondaryMuscles": [],
+    "region": "mobility",
+    "equipment": [
+      "lacrosse"
+    ],
+    "level": "intermediate",
+    "type": "recovery",
+    "jointStress": [],
+    "gear": [
+      "recovery.massage-ball",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Place the massage ball just below the front hip crease while lying face down",
+      "Shift weight gently onto the ball without arching the lower back",
+      "Breathe slowly and make tiny circles around tight spots"
+    ],
+    "translations": {
+      "de": {
+        "name": "Hüftbeuger-Release mit Massageball",
+        "cues": [
+          "Massageball in Bauchlage knapp unter der vorderen Hüftfalte platzieren",
+          "Gewicht sanft auf den Ball verlagern, ohne ins Hohlkreuz zu gehen",
+          "Ruhig atmen und kleine Kreise um verspannte Stellen ziehen"
+        ]
+      },
+      "es": {
+        "name": "Liberación de flexor de cadera con pelota",
+        "cues": [
+          "Coloca la pelota justo debajo del pliegue frontal de la cadera boca abajo",
+          "Carga el peso suavemente sobre la pelota sin arquear la espalda baja",
+          "Respira despacio y haz pequeños círculos sobre los puntos tensos"
+        ]
+      },
+      "fr": {
+        "name": "Relâchement du psoas à la balle de massage",
+        "cues": [
+          "Placez la balle juste sous le pli de la hanche en position allongée",
+          "Transférez doucement le poids sur la balle sans creuser les lombaires",
+          "Respirez lentement en faisant de petits cercles sur les tensions"
+        ]
+      },
+      "it": {
+        "name": "Rilascio flessori dell'anca con pallina",
+        "cues": [
+          "Posiziona la pallina appena sotto la piega anteriore dell'anca da prono",
+          "Carica dolcemente il peso sulla pallina senza inarcare la zona lombare",
+          "Respira lentamente tracciando piccoli cerchi sui punti tesi"
+        ]
+      },
+      "ja": {
+        "name": "股関節屈筋マッサージボールリリース",
+        "cues": [
+          "うつ伏せになり、股関節前側の付け根の下にマッサージボールを置く",
+          "腰を反らさず、ボールにゆっくり体重をかける",
+          "深く呼吸しながら硬い箇所の周囲を小さく回す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/hip-flexor-lacrosse-ball.mp4",
+      "bytes": 457574,
+      "sha256": "daf7949b32fd5787fc3f9c1654bb5d5e02472de6749fc567873a2b166512d6d1",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 7.3
+    }
+  },
+  {
     "id": "z01",
     "slug": "it-band-foam-rolling",
     "name": "IT Band Foam Rolling",
@@ -4068,72 +8890,75 @@
     }
   },
   {
-    "id": "z02",
-    "slug": "plantar-fascia-lacrosse-ball",
-    "name": "Plantar Fascia Release",
-    "primaryMuscle": "plantar",
-    "secondaryMuscles": [],
+    "id": "z04",
+    "slug": "neck-tiger-tail",
+    "name": "Neck Release",
+    "primaryMuscle": "neck",
+    "secondaryMuscles": [
+      "traps"
+    ],
     "region": "mobility",
     "equipment": [
-      "lacrosse"
+      "roller"
     ],
     "level": "beginner",
     "type": "recovery",
     "jointStress": [],
     "gear": [
-      "recovery.massage-ball"
+      "recovery.massage-gun",
+      "recovery.foam-roller"
     ],
     "cues": [
-      "Stand and place the ball under the arch",
-      "Roll heel to toe with light pressure",
-      "Spend extra time on tender spots"
+      "Roll the stick along the side of the neck",
+      "Use gentle pressure only",
+      "Turn the head slowly while rolling"
     ],
     "translations": {
       "de": {
-        "name": "Plantarfaszie lösen",
+        "name": "Nacken lösen",
         "cues": [
-          "Aufstehen und den Ball unter das Fußgewölbe legen",
-          "Mit leichtem Druck von der Ferse zu den Zehen rollen",
-          "Auf empfindlichen Stellen länger verweilen"
+          "Den Stab seitlich am Nacken entlangrollen",
+          "Nur sanften Druck verwenden",
+          "Den Kopf beim Rollen langsam drehen"
         ]
       },
       "es": {
-        "name": "Liberación de la fascia plantar",
+        "name": "Liberación del cuello",
         "cues": [
-          "De pie, coloca la pelota bajo el arco del pie",
-          "Rueda del talón a los dedos con presión suave",
-          "Dedica más tiempo a las zonas sensibles"
+          "Pasa el rodillo por el lateral del cuello",
+          "Usa solo una presión suave",
+          "Gira la cabeza despacio mientras ruedas"
         ]
       },
       "fr": {
-        "name": "Relâchement de l'aponévrose plantaire",
+        "name": "Relâchement de la nuque",
         "cues": [
-          "Debout, placez la balle sous la voûte plantaire",
-          "Roulez du talon aux orteils avec une pression légère",
-          "Insistez sur les zones sensibles"
+          "Faites rouler le bâton sur le côté du cou",
+          "Utilisez seulement une pression douce",
+          "Tournez lentement la tête en roulant"
         ]
       },
       "it": {
-        "name": "Rilascio della fascia plantare",
+        "name": "Rilascio del collo",
         "cues": [
-          "In piedi, posiziona la palla sotto l'arco plantare",
-          "Rotola dal tallone alle dita con pressione leggera",
-          "Dedica più tempo ai punti dolenti"
+          "Fai scorrere il bastone lungo il lato del collo",
+          "Usa solo una pressione delicata",
+          "Ruota lentamente la testa mentre rotoli"
         ]
       },
       "ja": {
-        "name": "足底筋膜リリース",
+        "name": "首のリリース",
         "cues": [
-          "立ってボールを土踏まずの下に置く",
-          "軽い圧でかかとからつま先へ転がす",
-          "痛みのある部分は時間をかける"
+          "スティックを首の側面に沿って転がす",
+          "軽い圧だけを使う",
+          "転がしながらゆっくり頭を回す"
         ]
       }
     },
     "video": {
-      "path": "media/video/plantar-fascia-lacrosse-ball.mp4",
-      "bytes": 472690,
-      "sha256": "d46872c8cc73c90787012fabaea369d317a0a54999fe59cafa74c9ce895a1a6a",
+      "path": "media/video/neck-tiger-tail.mp4",
+      "bytes": 470511,
+      "sha256": "011e4718aa259242667d1a6b6edaa28e16ce8858960de932dbec150ece25d0c6",
       "width": 1280,
       "height": 720,
       "durationSec": 8
@@ -4214,12 +9039,234 @@
     }
   },
   {
-    "id": "z04",
-    "slug": "neck-tiger-tail",
-    "name": "Neck Release",
-    "primaryMuscle": "neck",
+    "id": "z02",
+    "slug": "plantar-fascia-lacrosse-ball",
+    "name": "Plantar Fascia Release",
+    "primaryMuscle": "plantar",
+    "secondaryMuscles": [],
+    "region": "mobility",
+    "equipment": [
+      "lacrosse"
+    ],
+    "level": "beginner",
+    "type": "recovery",
+    "jointStress": [],
+    "gear": [
+      "recovery.massage-ball"
+    ],
+    "cues": [
+      "Stand and place the ball under the arch",
+      "Roll heel to toe with light pressure",
+      "Spend extra time on tender spots"
+    ],
+    "translations": {
+      "de": {
+        "name": "Plantarfaszie lösen",
+        "cues": [
+          "Aufstehen und den Ball unter das Fußgewölbe legen",
+          "Mit leichtem Druck von der Ferse zu den Zehen rollen",
+          "Auf empfindlichen Stellen länger verweilen"
+        ]
+      },
+      "es": {
+        "name": "Liberación de la fascia plantar",
+        "cues": [
+          "De pie, coloca la pelota bajo el arco del pie",
+          "Rueda del talón a los dedos con presión suave",
+          "Dedica más tiempo a las zonas sensibles"
+        ]
+      },
+      "fr": {
+        "name": "Relâchement de l'aponévrose plantaire",
+        "cues": [
+          "Debout, placez la balle sous la voûte plantaire",
+          "Roulez du talon aux orteils avec une pression légère",
+          "Insistez sur les zones sensibles"
+        ]
+      },
+      "it": {
+        "name": "Rilascio della fascia plantare",
+        "cues": [
+          "In piedi, posiziona la palla sotto l'arco plantare",
+          "Rotola dal tallone alle dita con pressione leggera",
+          "Dedica più tempo ai punti dolenti"
+        ]
+      },
+      "ja": {
+        "name": "足底筋膜リリース",
+        "cues": [
+          "立ってボールを土踏まずの下に置く",
+          "軽い圧でかかとからつま先へ転がす",
+          "痛みのある部分は時間をかける"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/plantar-fascia-lacrosse-ball.mp4",
+      "bytes": 472690,
+      "sha256": "d46872c8cc73c90787012fabaea369d317a0a54999fe59cafa74c9ce895a1a6a",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 8
+    }
+  },
+  {
+    "id": "th01",
+    "slug": "bench-t-spine-mobilization",
+    "name": "Bench T-Spine Mobilization",
+    "primaryMuscle": "thoracic",
     "secondaryMuscles": [
-      "traps"
+      "lats",
+      "shoulders"
+    ],
+    "region": "mobility",
+    "equipment": [
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "jointStress": [],
+    "gear": [
+      "equipment.bench",
+      "equipment.mat"
+    ],
+    "cues": [
+      "Kneel in front of a bench and place elbows on the edge with hands behind your head",
+      "Sit the hips back and drop the chest gently toward the floor",
+      "Breathe out to deepen the upper-back extension, then ease back up"
+    ],
+    "translations": {
+      "de": {
+        "name": "Brustwirbelsäulen-Mobilisation an der Bank",
+        "cues": [
+          "Vor der Bank knien, Ellbogen auflegen und Hände hinter den Kopf führen",
+          "Hüfte nach hinten schieben und Brust sanft Richtung Boden senken",
+          "Beim Ausatmen die Streckung vertiefen und ruhig zurückkehren"
+        ]
+      },
+      "es": {
+        "name": "Movilización torácica en banco",
+        "cues": [
+          "Arrodíllate frente a un banco apoyando los codos y llevando manos detrás de la cabeza",
+          "Lleva las caderas atrás y baja suavemente el pecho hacia el suelo",
+          "Exhala para profundizar la extensión dorsal y regresa despacio"
+        ]
+      },
+      "fr": {
+        "name": "Mobilisation thoracique sur banc",
+        "cues": [
+          "À genoux devant un banc, coudes posés sur le bord, mains derrière la tête",
+          "Reculez les hanches et laissez descendre doucement la poitrine vers le sol",
+          "Expirez pour ouvrir le haut du dos puis revenez en douceur"
+        ]
+      },
+      "it": {
+        "name": "Mobilizzazione toracica su panca",
+        "cues": [
+          "Inginocchiati davanti a una panca appoggiando i gomiti con mani dietro la testa",
+          "Spingi i fianchi indietro lasciando scendere il petto verso il pavimento",
+          "Espira per approfondire l'estensione dorsale e torna su dolcemente"
+        ]
+      },
+      "ja": {
+        "name": "ベンチ・胸椎モビライゼーション",
+        "cues": [
+          "ベンチの前で膝立ちになり、肘を乗せて両手を頭の後ろへ添える",
+          "お尻を後ろへ引きながら胸をゆっくり床へ沈める",
+          "息を吐いて胸椎の伸展を深め、ゆっくり戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bench-t-spine-mobilization.mp4",
+      "bytes": 451669,
+      "sha256": "40ecaa304967d7d7955eafe86d30894f8a84fcfe76207974e6f48115cfb36819",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.3
+    }
+  },
+  {
+    "id": "th02",
+    "slug": "quadruped-extension-rotation",
+    "name": "Quadruped Thoracic Rotation",
+    "primaryMuscle": "thoracic",
+    "secondaryMuscles": [
+      "upperBack"
+    ],
+    "region": "mobility",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "mobility",
+    "jointStress": [],
+    "gear": [
+      "equipment.mat"
+    ],
+    "cues": [
+      "Start on hands and knees with hips steady and one hand behind the head",
+      "Rotate the upper back to open the elbow toward the ceiling, following with your eyes",
+      "Pause briefly at the top, then bring the elbow smoothly back toward the opposite arm"
+    ],
+    "translations": {
+      "de": {
+        "name": "Brustwirbelsäulen-Rotation im Vierfüßlerstand",
+        "cues": [
+          "Im Vierfüßlerstand starten, Hüfte stabil, eine Hand an den Hinterkopf",
+          "Oberkörper aufdrehen, Ellbogen zur Decke öffnen und Blick folgen lassen",
+          "Oben kurz pausieren und Ellbogen ruhig Richtung Gegenarm zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Rotación torácica en cuadrupedia",
+        "cues": [
+          "Colócate a cuatro patas con caderas estables y una mano detrás de la cabeza",
+          "Rota la parte alta de la espalda abriendo el codo al techo siguiendo con la mirada",
+          "Pausa arriba y vuelve el codo suavemente hacia el brazo contrario"
+        ]
+      },
+      "fr": {
+        "name": "Rotation thoracique à quatre pattes",
+        "cues": [
+          "À quatre pattes, hanches stables, placez une main derrière la tête",
+          "Pivotez le haut du dos pour ouvrir le coude vers le plafond en suivant du regard",
+          "Marquez une pause en haut puis ramenez le coude vers le bras opposé"
+        ]
+      },
+      "it": {
+        "name": "Rotazione toracica in quadrupedia",
+        "cues": [
+          "Parti in quadrupedia con fianchi stabili e una mano dietro la nuca",
+          "Ruota la parte alta della schiena aprendo il gomito al soffitto con lo sguardo",
+          "Fermati un attimo in alto e riporta il gomito verso il braccio opposto"
+        ]
+      },
+      "ja": {
+        "name": "四つん這い胸椎ローテーション",
+        "cues": [
+          "骨盤を安定させて四つん這いになり、片手を頭の後ろに添える",
+          "目線を合わせながら胸椎をひねり、肘を天井へ開く",
+          "トップで一瞬止め、反対側の腕へ向かって滑らかに戻す"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/quadruped-extension-rotation.mp4",
+      "bytes": 324675,
+      "sha256": "1be7abb60932def2c4c10a4598ce10bcc569462a83e47f6cecb3576af4a13cd5",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
+    }
+  },
+  {
+    "id": "th03",
+    "slug": "foam-rolling-thoracic-spine",
+    "name": "Thoracic Spine Foam Rolling",
+    "primaryMuscle": "thoracic",
+    "secondaryMuscles": [
+      "upperBack"
     ],
     "region": "mobility",
     "equipment": [
@@ -4229,63 +9276,295 @@
     "type": "recovery",
     "jointStress": [],
     "gear": [
-      "recovery.massage-gun",
-      "recovery.foam-roller"
+      "recovery.foam-roller",
+      "equipment.mat"
     ],
     "cues": [
-      "Roll the stick along the side of the neck",
-      "Use gentle pressure only",
-      "Turn the head slowly while rolling"
+      "Place the foam roller across the upper back and hug your shoulders or support your head",
+      "Lift the hips slightly and roll slowly between the mid-back and top of the shoulder blades",
+      "Avoid rolling directly over the lower back or neck"
     ],
     "translations": {
       "de": {
-        "name": "Nacken lösen",
+        "name": "Brustwirbelsäulen-Faszienrolle",
         "cues": [
-          "Den Stab seitlich am Nacken entlangrollen",
-          "Nur sanften Druck verwenden",
-          "Den Kopf beim Rollen langsam drehen"
+          "Rolle quer unter den oberen Rücken legen, Arme kreuzen oder Kopf stützen",
+          "Hüfte leicht anheben und langsam zwischen mittlerem Rücken und Schulterblättern rollen",
+          "Unteren Rücken und Nacken dabei aussparen"
         ]
       },
       "es": {
-        "name": "Liberación del cuello",
+        "name": "Rodillo de espuma para columna torácica",
         "cues": [
-          "Pasa el rodillo por el lateral del cuello",
-          "Usa solo una presión suave",
-          "Gira la cabeza despacio mientras ruedas"
+          "Coloca el rodillo bajo la espalda alta cruzando brazos o sujetando la cabeza",
+          "Eleva ligeramente las caderas y rueda lento entre espalda media y omóplatos",
+          "Evita rodar directamente sobre la zona lumbar o el cuello"
         ]
       },
       "fr": {
-        "name": "Relâchement de la nuque",
+        "name": "Auto-massage de la colonne thoracique",
         "cues": [
-          "Faites rouler le bâton sur le côté du cou",
-          "Utilisez seulement une pression douce",
-          "Tournez lentement la tête en roulant"
+          "Placez le rouleau sous le haut du dos, bras croisés ou mains derrière la tête",
+          "Décollez légèrement les hanches et roulez du milieu du dos aux omoplates",
+          "Évitez de rouler directement sur les lombaires ou la nuque"
         ]
       },
       "it": {
-        "name": "Rilascio del collo",
+        "name": "Foam Rolling colonna toracica",
         "cues": [
-          "Fai scorrere il bastone lungo il lato del collo",
-          "Usa solo una pressione delicata",
-          "Ruota lentamente la testa mentre rotoli"
+          "Posiziona il rullo sotto la parte alta della schiena incrociando le braccia",
+          "Solleva leggermente i fianchi e scorri tra centro schiena e scapole",
+          "Evita di passare direttamente sulla zona lombare o sul collo"
         ]
       },
       "ja": {
-        "name": "首のリリース",
+        "name": "胸椎フォームローリング",
         "cues": [
-          "スティックを首の側面に沿って転がす",
-          "軽い圧だけを使う",
-          "転がしながらゆっくり頭を回す"
+          "背中上部の下にローラーを置き、腕を胸の前で組むか頭を支える",
+          "お尻を軽く浮かせ、背中中央から肩甲骨上端までゆっくり転がす",
+          "腰や首には直接当てないようにする"
         ]
       }
     },
     "video": {
-      "path": "media/video/neck-tiger-tail.mp4",
-      "bytes": 470511,
-      "sha256": "011e4718aa259242667d1a6b6edaa28e16ce8858960de932dbec150ece25d0c6",
+      "path": "media/video/foam-rolling-thoracic-spine.mp4",
+      "bytes": 492439,
+      "sha256": "4ac3dbdccf1fbf4825675c64d239cd43ba06e3bd121d499ef6238b2862085778",
       "width": 1280,
       "height": 720,
-      "durationSec": 8
+      "durationSec": 6.8
+    }
+  },
+  {
+    "id": "cd01",
+    "slug": "concept-2-rowing-machine",
+    "name": "Rowing Machine",
+    "primaryMuscle": "cardio",
+    "secondaryMuscles": [
+      "upperBack",
+      "quads",
+      "glutes"
+    ],
+    "region": "core",
+    "equipment": [
+      "machine"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [],
+    "cues": [
+      "Drive hard with the legs first while keeping arms straight and back tall",
+      "Lean back slightly and pull the handle smoothly to the lower ribs",
+      "Recover in reverse order: arms out, hinge forward, then bend the knees"
+    ],
+    "translations": {
+      "de": {
+        "name": "Rudergerät",
+        "cues": [
+          "Zuerst kräftig mit den Beinen abdrücken, Arme gestreckt und Rücken gerade",
+          "Leicht zurücklehnen und den Griff ruhig zu den unteren Rippen ziehen",
+          "In umgekehrter Reihenfolge zurück: Arme strecken, vorbeugen, dann Knie beugen"
+        ]
+      },
+      "es": {
+        "name": "Máquina de remo",
+        "cues": [
+          "Empuja primero con las piernas manteniendo brazos estirados y espalda recta",
+          "Inclínate ligeramente atrás y tira del mango hacia las costillas bajas",
+          "Vuelve en orden inverso: extiende brazos, inclina el torso y flexiona rodillas"
+        ]
+      },
+      "fr": {
+        "name": "Rameur",
+        "cues": [
+          "Poussez d'abord fort avec les jambes, bras tendus et dos droit",
+          "Inclinez légèrement le buste et tirez la poignée vers le bas des côtes",
+          "Revenez dans l'ordre inverse : bras tendus, buste penché, puis genoux fléchis"
+        ]
+      },
+      "it": {
+        "name": "Vogatore (Rowing Machine)",
+        "cues": [
+          "Spingi prima forte con le gambe tenendo braccia distese e schiena dritta",
+          "Inclinati leggermente indietro e tira la maniglia verso le costole basse",
+          "Torna in ordine inverso: distendi braccia, inclina busto, poi piega ginocchia"
+        ]
+      },
+      "ja": {
+        "name": "ローイングマシン",
+        "cues": [
+          "腕を伸ばし背筋を保ったまま、まず脚で力強く蹴り出す",
+          "上体をわずかに後傾させ、みぞおち付近へ滑らかにハンドルを引く",
+          "戻すときは逆順に、腕を伸ばし→前傾→膝を曲げる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/concept-2-rowing-machine.mp4",
+      "bytes": 338748,
+      "sha256": "8030ca48e72cb01c7c1ba991c430ab6e19cdd4128004498e10abbd027892d501",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5
+    }
+  },
+  {
+    "id": "cd02",
+    "slug": "bodyweight-jump-squat",
+    "name": "Bodyweight Squat Jump",
+    "primaryMuscle": "cardio",
+    "secondaryMuscles": [
+      "quads",
+      "glutes",
+      "calves"
+    ],
+    "region": "core",
+    "equipment": [
+      "bodyweight"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [],
+    "cues": [
+      "Cross arms over your chest and squat down until thighs reach parallel",
+      "Explode straight upward off the balls of your feet",
+      "Land softly on the toes and flow straight into the next squat"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sprungkniebeugen",
+        "cues": [
+          "Arme vor der Brust verschränken und beugen, bis die Oberschenkel parallel sind",
+          "Explosiv über die Fußballen gerade nach oben abspringen",
+          "Weich auf den Zehenspitzen landen und direkt in die nächste Kniebeuge fließen"
+        ]
+      },
+      "es": {
+        "name": "Sentadilla con salto",
+        "cues": [
+          "Cruza los brazos sobre el pecho y baja en sentadilla hasta la paralela",
+          "Impúlsate de forma explosiva hacia arriba desde las puntas de los pies",
+          "Aterriza suave sobre las puntas enlazando de inmediato la siguiente sentadilla"
+        ]
+      },
+      "fr": {
+        "name": "Squat sauté",
+        "cues": [
+          "Croisez les bras sur la poitrine et descendez en squat jusqu'à la parallèle",
+          "Explosez droit vers le haut depuis l'avant des pieds",
+          "Réceptionnez en douceur sur les orteils et enchaînez le squat suivant"
+        ]
+      },
+      "it": {
+        "name": "Jump Squat",
+        "cues": [
+          "Incrocia le braccia sul petto e scendi in squat fino alla parallela",
+          "Esplodi dritto verso l'alto spingendo sugli avampiedi",
+          "Atterra morbido sulle punte passando subito allo squat successivo"
+        ]
+      },
+      "ja": {
+        "name": "自重スクワットジャンプ",
+        "cues": [
+          "胸の前で腕を組み、太ももが床と平行になるまでしゃがむ",
+          "母指球で床を強く蹴り、真上へ爆発的にジャンプする",
+          "つま先から柔らかく着地し、そのまま次のスクワットへ繋げる"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bodyweight-jump-squat.mp4",
+      "bytes": 256900,
+      "sha256": "52585247b1c49ff894ecfd5baea108c0572bb4ab55a1262229b2766d383b9f58",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.3
+    }
+  },
+  {
+    "id": "cd03",
+    "slug": "barbell-thruster",
+    "name": "Barbell Thruster",
+    "primaryMuscle": "cardio",
+    "secondaryMuscles": [
+      "quads",
+      "shoulders",
+      "glutes"
+    ],
+    "region": "core",
+    "equipment": [
+      "barbell"
+    ],
+    "level": "advanced",
+    "type": "compound",
+    "jointStress": [
+      "knee",
+      "shoulder",
+      "wrist"
+    ],
+    "gear": [
+      "equipment.barbell",
+      "equipment.plates",
+      "apparel.lifting-shoes"
+    ],
+    "cues": [
+      "Rack the bar on the front shoulders and squat down with elbows high",
+      "Drive explosively out of the squat and use the leg momentum to press overhead",
+      "Lower the bar back to the shoulders smoothly as you descend into the next squat"
+    ],
+    "translations": {
+      "de": {
+        "name": "Langhantel-Thruster",
+        "cues": [
+          "Stange auf den vorderen Schultern ablegen und mit hohen Ellbogen tief beugen",
+          "Explosiv aus der Kniebeuge aufstehen und den Schwung ins Überkopfdrücken mitnehmen",
+          "Stange kontrolliert zurück auf die Schultern führen und direkt neu beugen"
+        ]
+      },
+      "es": {
+        "name": "Thruster con barra",
+        "cues": [
+          "Apoya la barra en los hombros delanteros y baja en sentadilla con codos altos",
+          "Sube con explosividad y aprovecha el impulso de las piernas para empujar arriba",
+          "Baja la barra a los hombros con fluidez al iniciar la siguiente sentadilla"
+        ]
+      },
+      "fr": {
+        "name": "Thruster à la barre",
+        "cues": [
+          "Posez la barre sur l'avant des épaules et descendez en squat, coudes hauts",
+          "Remontez de façon explosive et profitez de l'élan des jambes pour pousser au-dessus",
+          "Ramenez la barre aux épaules avec fluidité en enchaînant le squat"
+        ]
+      },
+      "it": {
+        "name": "Barbell Thruster",
+        "cues": [
+          "Appoggia la barra sulle spalle anteriori e scendi in squat con gomiti alti",
+          "Risali in modo esplosivo sfruttando la spinta delle gambe per portare sopra la testa",
+          "Riporta la barra alle spalle con fluidità scendendo nello squat successivo"
+        ]
+      },
+      "ja": {
+        "name": "バーベルスラスター",
+        "cues": [
+          "肘を高く上げて肩の前側にバーを乗せ、深くしゃがむ",
+          "スクワットから爆発的に立ち上がり、脚の勢いを使って頭上へ押し上げる",
+          "バーを滑らかに肩へ戻しながら次のスクワットへ移行する"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/barbell-thruster.mp4",
+      "bytes": 311766,
+      "sha256": "831d64b31342a10d9a6875b8a79e0a6d970e10b2fa71e93aaf35ef537dddcdb3",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.3
     }
   }
 ]

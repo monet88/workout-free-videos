@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**構造化データ付きの、無料でループ再生できるジムエクササイズ動画 57 本。どんなフィットネスアプリにもそのまま組み込めます。**
+**構造化データ付きの、無料でループ再生できるジムエクササイズ動画 127 本。どんなフィットネスアプリにもそのまま組み込めます。**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-57-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-127-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**ライブデモ**](https://galaxy-fitness.com/) ·
@@ -25,11 +25,11 @@
 
 ## ✨ 特徴
 
-- **57 種目**: 筋力トレーニング、モビリティ、リカバリーを 22 の筋群にわたって収録
-- **Web 向けに最適化した動画**: 1280×720 の H.264 MP4、4〜8 秒のシームレスループ、音声なし。`faststart` 対応なのでダウンロード中から再生が始まります
+- **127 種目**: 筋力トレーニング、モビリティ、リカバリーを 28 の筋群にわたって収録
+- **Web 向けに最適化した動画**: 1280×720 の H.264 MP4、3〜11 秒のシームレスループ、音声なし。`faststart` 対応なのでダウンロード中から再生が始まります
 - **構造化データ**: JSON + CSV で、各種目の筋群、器具、レベル、関節への負担、フォームのポイント 3 つを提供
 - **6 言語対応**: 種目名とフォームのポイントは英語、ドイツ語、スペイン語、フランス語、イタリア語、日本語で収録(筋群と器具のラベルはベトナム語にも対応)
-- **軽量**: 全体で約 28 MB、SHA-256 チェックサム付き
+- **軽量**: 全体で約 54 MB、SHA-256 チェックサム付き
 - **パブリックドメイン**: 商用アプリを含め、どこでも自由に使えます。クレジット表記は不要です
 
 これらは GymPlan ワークアウトプランナーで実際に使われているクリップで、コミュニティ向けに公開しています。
@@ -126,7 +126,7 @@ index.html               閲覧用ギャラリー、ローカルで開けます
 ## 🗂 エクササイズ一覧
 
 <details>
-<summary><b>全 57 種目を表示</b></summary>
+<summary><b>全 127 種目を表示</b></summary>
 
 | Slug | 種目 | 筋群 | 器具 | レベル | 長さ |
 |---|---|---|---|---|---|
@@ -134,59 +134,129 @@ index.html               閲覧用ギャラリー、ローカルで開けます
 | [`incline-bench-press`](media/video/incline-bench-press.mp4) | インクラインベンチプレス | 胸 | バーベル、ベンチ | 中級 | 8s |
 | [`exercise-ball-dumbbell-bench-press`](media/video/exercise-ball-dumbbell-bench-press.mp4) | スタビリティボール・ダンベルプレス | 胸 | ダンベル、バランスボール | 中級 | 8s |
 | [`chest-dip`](media/video/chest-dip.mp4) | チェストディップ | 胸 | ディップバー | 中級 | 7.7s |
+| [`barbell-bench-press`](media/video/barbell-bench-press.mp4) | バーベルベンチプレス | 胸 | バーベル、ベンチ | 中級 | 5.7s |
+| [`push-up`](media/video/push-up.mp4) | プッシュアップ（腕立て伏せ） | 胸 | 自重 | 初級 | 6.7s |
+| [`pec-dec`](media/video/pec-dec.mp4) | ペックデックフライ | 胸 | マシン | 初級 | 4.3s |
 | [`military-press`](media/video/military-press.mp4) | オーバーヘッドプレス | 肩 | バーベル | 中級 | 8s |
 | [`dumbbell-lateral-raise`](media/video/dumbbell-lateral-raise.mp4) | ダンベルサイドレイズ | 肩 | ダンベル | 初級 | 6.8s |
 | [`bent-over-low-pulley-rear-delt-fly`](media/video/bent-over-low-pulley-rear-delt-fly.mp4) | ケーブルリアデルトフライ | 肩 | ケーブルマシン | 中級 | 8s |
+| [`seated-arnold-press`](media/video/seated-arnold-press.mp4) | シーテッドアーノルドプレス | 肩 | ダンベル、ベンチ | 中級 | 6.5s |
+| [`cable-face-pull`](media/video/cable-face-pull.mp4) | ケーブルフェイスプル | 肩 | ケーブルマシン | 初級 | 6.5s |
+| [`dumbbell-front-raise`](media/video/dumbbell-front-raise.mp4) | ダンベルフロントレイズ | 肩 | ダンベル | 初級 | 4.3s |
+| [`machine-reverse-fly`](media/video/machine-reverse-fly.mp4) | マシンリバースフライ | 三角筋後部 | マシン | 初級 | 7.7s |
+| [`bent-over-dumbbell-reverse-fly`](media/video/bent-over-dumbbell-reverse-fly.mp4) | ベントオーバー・ダンベルリバースフライ | 三角筋後部 | ダンベル | 初級 | 4.5s |
+| [`dumbbell-reverse-fly-on-incline-bench`](media/video/dumbbell-reverse-fly-on-incline-bench.mp4) | インクライン・ダンベルリバースフライ | 三角筋後部 | ダンベル、ベンチ | 初級 | 4.8s |
+| [`cable-external-rotation`](media/video/cable-external-rotation.mp4) | ケーブルエクスターナルローテーション | ローテーターカフ | ケーブルマシン | 初級 | 8s |
+| [`cable-internal-rotation`](media/video/cable-internal-rotation.mp4) | ケーブルインターナルローテーション | ローテーターカフ | ケーブルマシン | 初級 | 4.5s |
+| [`bench-supported-dumbbell-external-rotation`](media/video/bench-supported-dumbbell-external-rotation.mp4) | ベンチサポート・ダンベルエクスターナルローテーション | ローテーターカフ | ダンベル、ベンチ | 初級 | 6.8s |
 | [`close-grip-bench-press`](media/video/close-grip-bench-press.mp4) | クローズグリップベンチプレス | 上腕三頭筋 | バーベル、ベンチ | 中級 | 8s |
 | [`ez-bar-skullcrusher`](media/video/ez-bar-skullcrusher.mp4) | EZバー・スカルクラッシャー | 上腕三頭筋 | EZバー、ベンチ | 中級 | 7s |
 | [`weighted-tricep-dips`](media/video/weighted-tricep-dips.mp4) | ウェイテッド・トライセプスディップ | 上腕三頭筋 | ディップバー | 上級 | 4.7s |
+| [`cable-tricep-extension-with-v-bar`](media/video/cable-tricep-extension-with-v-bar.mp4) | Vバー・ケーブルトライセプスプッシュダウン | 上腕三頭筋 | ケーブルマシン | 初級 | 7.7s |
+| [`two-arm-dumbbell-extension`](media/video/two-arm-dumbbell-extension.mp4) | シーテッドオーバーヘッド・ダンベルエクステンション | 上腕三頭筋 | ダンベル、ベンチ | 初級 | 4.3s |
+| [`tricep-bench-dip`](media/video/tricep-bench-dip.mp4) | ベンチディップス | 上腕三頭筋 | ベンチ | 初級 | 4.3s |
 | [`standing-barbell-curl`](media/video/standing-barbell-curl.mp4) | スタンディング・バーベルカール | 上腕二頭筋 | バーベル | 初級 | 8s |
 | [`incline-dumbbell-curl`](media/video/incline-dumbbell-curl.mp4) | インクラインダンベルカール | 上腕二頭筋 | ダンベル、ベンチ | 中級 | 8s |
 | [`dumbbell-hammer-preacher-curl`](media/video/dumbbell-hammer-preacher-curl.mp4) | ハンマー・プリーチャーカール | 上腕二頭筋 | ダンベル、ベンチ | 中級 | 7.7s |
+| [`standing-hammer-curl`](media/video/standing-hammer-curl.mp4) | スタンディングハンマーカール | 上腕二頭筋 | ダンベル | 初級 | 5s |
+| [`ez-bar-preacher-curl`](media/video/ez-bar-preacher-curl.mp4) | EZバー・プリーチャーカール | 上腕二頭筋 | EZバー、ベンチ | 初級 | 4.5s |
+| [`cable-curl`](media/video/cable-curl.mp4) | スタンディングケーブルカール | 上腕二頭筋 | ケーブルマシン | 初級 | 4.2s |
 | [`seated-barbell-wrist-curl`](media/video/seated-barbell-wrist-curl.mp4) | シーテッド・リストカール | 前腕 | バーベル、ベンチ | 初級 | 8s |
 | [`reverse-grip-barbell-curl`](media/video/reverse-grip-barbell-curl.mp4) | リバースグリップEZカール | 前腕 | EZバー | 中級 | 8s |
 | [`plate-pinch-carry`](media/video/plate-pinch-carry.mp4) | プレート・ピンチキャリー | 前腕 | プレート | 初級 | 8s |
+| [`farmers-walk`](media/video/farmers-walk.mp4) | ダンベルファーマーズキャリー | 前腕 | ダンベル | 初級 | 6.5s |
+| [`reverse-barbell-wrist-curl`](media/video/reverse-barbell-wrist-curl.mp4) | リバースバーベルリストカール | 前腕 | バーベル、ベンチ | 初級 | 4s |
+| [`dumbbell-wrist-curl`](media/video/dumbbell-wrist-curl.mp4) | シーテッドダンベルリストカール | 前腕 | ダンベル、ベンチ | 初級 | 6.8s |
 | [`barbell-shrug`](media/video/barbell-shrug.mp4) | バーベルシュラッグ | 僧帽筋 | バーベル | 初級 | 6.3s |
 | [`dumbbell-shrug`](media/video/dumbbell-shrug.mp4) | ダンベルシュラッグ | 僧帽筋 | ダンベル | 初級 | 8s |
 | [`barbell-upright-row`](media/video/barbell-upright-row.mp4) | バーベル・アップライトロウ | 僧帽筋 | バーベル | 中級 | 4.3s |
+| [`cable-shrug`](media/video/cable-shrug.mp4) | ケーブルシュラッグ | 僧帽筋 | ケーブルマシン | 初級 | 4.5s |
+| [`machine-shrug`](media/video/machine-shrug.mp4) | マシンシュラッグ | 僧帽筋 | マシン | 初級 | 4.5s |
+| [`behind-the-back-barbell-shrug`](media/video/behind-the-back-barbell-shrug.mp4) | ビハインドザバック・バーベルシュラッグ | 僧帽筋 | バーベル | 初級 | 6.8s |
 | [`seated-cable-row`](media/video/seated-cable-row.mp4) | シーテッドケーブルロウ | 背中上部 | ケーブルマシン | 初級 | 7.3s |
 | [`machine-t-bar-row`](media/video/machine-t-bar-row.mp4) | チェストサポートTバーロウ | 背中上部 | マシン | 初級 | 7.2s |
 | [`bent-over-row`](media/video/bent-over-row.mp4) | ベントオーバーロウ | 背中上部 | バーベル | 中級 | 8s |
+| [`chest-supported-dumbbell-row`](media/video/chest-supported-dumbbell-row.mp4) | チェストサポート・ダンベルロウ | 背中上部 | ダンベル、ベンチ | 初級 | 5.7s |
+| [`high-inverted-row`](media/video/high-inverted-row.mp4) | インバーテッドロウ（斜め懸垂） | 背中上部 | バーベル | 初級 | 4.8s |
+| [`pendlay-row`](media/video/pendlay-row.mp4) | ペンドレイロウ | 背中上部 | バーベル | 中級 | 4.5s |
+| [`bent-over-dumbbell-row`](media/video/bent-over-dumbbell-row.mp4) | ベントオーバー・ダンベルロウ | 背中中部 | ダンベル | 初級 | 6s |
+| [`machine-row`](media/video/machine-row.mp4) | シーテッドマシンロウ | 背中中部 | マシン | 初級 | 9.3s |
+| [`seated-high-cable-row`](media/video/seated-high-cable-row.mp4) | シーテッドハイケーブルロウ | 背中中部 | ケーブルマシン、ベンチ | 初級 | 6.8s |
 | [`lat-pull-down`](media/video/lat-pull-down.mp4) | ラットプルダウン | 広背筋 | ケーブルマシン | 初級 | 8s |
 | [`wide-grip-pull-up`](media/video/wide-grip-pull-up.mp4) | ワイドグリップ懸垂 | 広背筋 | 懸垂バー | 中級 | 5.8s |
 | [`straight-arm-lat-pull-down`](media/video/straight-arm-lat-pull-down.mp4) | ストレートアーム・プルダウン | 広背筋 | ケーブルマシン | 中級 | 8s |
+| [`chin-up`](media/video/chin-up.mp4) | チンアップ（逆手懸垂） | 広背筋 | 懸垂バー | 初級 | 4.7s |
+| [`v-bar-pull-down`](media/video/v-bar-pull-down.mp4) | Vバー・ラットプルダウン | 広背筋 | ケーブルマシン | 初級 | 6.5s |
+| [`reverse-grip-lat-pull-down`](media/video/reverse-grip-lat-pull-down.mp4) | アンダーハンド・ラットプルダウン | 広背筋 | ケーブルマシン | 初級 | 6.5s |
 | [`superman`](media/video/superman.mp4) | スーパーマン | 腰 | 自重 | 初級 | 8s |
+| [`smith-machine-deadlift`](media/video/smith-machine-deadlift.mp4) | スミスマシン・デッドリフト | 腰 | マシン | 中級 | 7.7s |
+| [`90-90-hip-crossover`](media/video/90-90-hip-crossover.mp4) | 90/90ヒップクロスオーバー | 腰 | 自重 | 初級 | 4.5s |
+| [`rollover-into-v-sits`](media/video/rollover-into-v-sits.mp4) | ロールオーバー・トゥ・Vシット | 腰 | 自重 | 初級 | 6.8s |
 | [`sit-up`](media/video/sit-up.mp4) | シットアップ | 腹筋 | 自重 | 初級 | 5s |
 | [`lying-floor-leg-raise`](media/video/lying-floor-leg-raise.mp4) | ライイング・レッグレイズ | 腹筋 | 自重 | 初級 | 8s |
 | [`weighted-crunch`](media/video/weighted-crunch.mp4) | プレート・クランチ | 腹筋 | プレート | 中級 | 8s |
+| [`cable-crunch`](media/video/cable-crunch.mp4) | ニーリングケーブルクランチ | 腹筋 | ケーブルマシン | 初級 | 6.7s |
+| [`abdominal-barbell-rollouts`](media/video/abdominal-barbell-rollouts.mp4) | バーベルアブロールアウト | 腹筋 | バーベル | 中級 | 8s |
+| [`dead-bug`](media/video/dead-bug.mp4) | デッドバグ | 腹筋 | 自重 | 中級 | 4.7s |
 | [`tall-kneeling-cable-lift`](media/video/tall-kneeling-cable-lift.mp4) | ニーリング・ケーブルリフト | 腹斜筋 | ケーブルマシン | 初級 | 8s |
 | [`tall-kneeling-cable-chop`](media/video/tall-kneeling-cable-chop.mp4) | ニーリング・ケーブルチョップ | 腹斜筋 | ケーブルマシン | 中級 | 8s |
 | [`split-stance-cable-lift`](media/video/split-stance-cable-lift.mp4) | スプリットスタンス・ケーブルリフト | 腹斜筋 | ケーブルマシン | 中級 | 8s |
+| [`side-plank-with-hip-dip`](media/video/side-plank-with-hip-dip.mp4) | サイドプランク・ヒップディップ | 腹斜筋 | 自重 | 初級 | 4s |
+| [`dumbbell-side-bends`](media/video/dumbbell-side-bends.mp4) | ダンベルサイドベンド | 腹斜筋 | ダンベル | 初級 | 4.5s |
+| [`low-wood-chop`](media/video/low-wood-chop.mp4) | ローケーブル・ウッドチョップ | 腹斜筋 | ケーブルマシン | 初級 | 4.5s |
 | [`barbell-hip-thrust`](media/video/barbell-hip-thrust.mp4) | バーベルヒップスラスト | 臀筋 | バーベル、ベンチ | 中級 | 7s |
 | [`hyperextension`](media/video/hyperextension.mp4) | バックエクステンション | 臀筋 | マシン | 初級 | 8s |
 | [`good-mornings`](media/video/good-mornings.mp4) | グッドモーニング | 臀筋 | バーベル | 上級 | 8s |
+| [`bodyweight-glute-bridge`](media/video/bodyweight-glute-bridge.mp4) | グルートブリッジ | 臀筋 | 自重 | 初級 | 6.5s |
+| [`curtsy-lunge`](media/video/curtsy-lunge.mp4) | カーツィランジ | 臀筋 | 自重 | 初級 | 5.7s |
+| [`glute-kick-back`](media/video/glute-kick-back.mp4) | グルートキックバック | 臀筋 | 自重 | 初級 | 4.5s |
 | [`barbell-back-squat`](media/video/barbell-back-squat.mp4) | バーベルバックスクワット | 大腿四頭筋 | バーベル | 中級 | 8s |
 | [`leg-press`](media/video/leg-press.mp4) | レッグプレス | 大腿四頭筋 | マシン | 初級 | 8s |
 | [`machine-hack-squat`](media/video/machine-hack-squat.mp4) | ハックスクワット | 大腿四頭筋 | マシン | 中級 | 8s |
 | [`exercise-ball-wall-squat`](media/video/exercise-ball-wall-squat.mp4) | スタビリティボール・ウォールスクワット | 大腿四頭筋 | バランスボール | 初級 | 8s |
+| [`front-squat`](media/video/front-squat.mp4) | バーベルフロントスクワット | 大腿四頭筋 | バーベル | 中級 | 6.8s |
+| [`leg-extension`](media/video/leg-extension.mp4) | レッグエクステンション | 大腿四頭筋 | マシン | 初級 | 5s |
+| [`dumbbell-goblet-squat`](media/video/dumbbell-goblet-squat.mp4) | ダンベルゴブレットスクワット | 大腿四頭筋 | ダンベル | 初級 | 4.2s |
 | [`stiff-leg-deadlift`](media/video/stiff-leg-deadlift.mp4) | スティッフレッグ・デッドリフト | ハムストリングス | バーベル | 中級 | 8s |
 | [`seated-leg-curl`](media/video/seated-leg-curl.mp4) | シーテッドレッグカール | ハムストリングス | マシン | 初級 | 6.8s |
 | [`exercise-ball-leg-curl`](media/video/exercise-ball-leg-curl.mp4) | スタビリティボール・レッグカール | ハムストリングス | バランスボール | 初級 | 8s |
 | [`nordic-hamstring-curl`](media/video/nordic-hamstring-curl.mp4) | ノルディック・ハムストリングカール | ハムストリングス | 自重 | 上級 | 8s |
-| [`standing-machine-calf-raise`](media/video/standing-machine-calf-raise.mp4) | スタンディング・カーフレイズ | ふくらはぎ | マシン | 初級 | 8s |
-| [`seated-calf-raise`](media/video/seated-calf-raise.mp4) | シーテッド・カーフレイズ | ふくらはぎ | マシン | 初級 | 5.5s |
-| [`45-degree-leg-press-calf-raise`](media/video/45-degree-leg-press-calf-raise.mp4) | レッグプレス・カーフレイズ | ふくらはぎ | マシン | 初級 | 8s |
+| [`deadlifts`](media/video/deadlifts.mp4) | バーベルデッドリフト | ハムストリングス | バーベル | 中級 | 10.2s |
+| [`leg-curl`](media/video/leg-curl.mp4) | ライイングレッグカール | ハムストリングス | マシン | 初級 | 7.3s |
+| [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | グルートハムレイズ | ハムストリングス | マシン | 中級 | 6.5s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | ヒップアダクションマシン | 内転筋 | マシン | 初級 | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | オーバーヘッドリーチ付きラテラルランジ | 内転筋 | 自重 | 初級 | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | ディープスクワット・プライ | 内転筋 | 自重 | 初級 | 8s |
+| [`cable-hip-adduction`](media/video/cable-hip-adduction.mp4) | ケーブルヒップアダクション | 内転筋 | ケーブルマシン | 初級 | 4.8s |
+| [`rocking-frog-stretch`](media/video/rocking-frog-stretch.mp4) | ロッキングフロッグストレッチ | 内転筋 | 自重 | 初級 | 6.5s |
+| [`adductor-foam-rolling`](media/video/adductor-foam-rolling.mp4) | 内転筋フォームローリング | 内転筋 | フォームローラー | 初級 | 5.7s |
 | [`cable-hip-abduction`](media/video/cable-hip-abduction.mp4) | ケーブルヒップアブダクション | 外転筋 | ケーブルマシン | 初級 | 8s |
+| [`hip-abduction-machine`](media/video/hip-abduction-machine.mp4) | ヒップアブダクションマシン | 外転筋 | マシン | 初級 | 5.7s |
+| [`standing-machine-calf-raise`](media/video/standing-machine-calf-raise.mp4) | スタンディング・カーフレイズ | ふくらはぎ | マシン | 初級 | 8s |
+| [`seated-calf-raise`](media/video/seated-calf-raise.mp4) | シーテッド・カーフレイズ | ふくらはぎ | マシン | 初級 | 5.5s |
+| [`45-degree-leg-press-calf-raise`](media/video/45-degree-leg-press-calf-raise.mp4) | レッグプレス・カーフレイズ | ふくらはぎ | マシン | 初級 | 8s |
+| [`bodyweight-standing-calf-raise`](media/video/bodyweight-standing-calf-raise.mp4) | 自重スタンディングカーフレイズ | ふくらはぎ | 自重 | 初級 | 3s |
+| [`seated-dumbbell-calf-raise`](media/video/seated-dumbbell-calf-raise.mp4) | シーテッドダンベルカーフレイズ | ふくらはぎ | ダンベル、ベンチ | 初級 | 3.8s |
+| [`donkey-calf-raise`](media/video/donkey-calf-raise.mp4) | ドンキーカーフレイズ | ふくらはぎ | ベンチ | 初級 | 4.3s |
+| [`45-degree-toe-raise`](media/video/45-degree-toe-raise.mp4) | 45度トウレイズ | 前脛骨筋 | マシン | 初級 | 3.8s |
+| [`knee-break-ankle-mobilization`](media/video/knee-break-ankle-mobilization.mp4) | 足首モビライゼーション（片膝立ち） | 前脛骨筋 | プレート | 初級 | 5s |
+| [`foam-rolling-anterior-calf`](media/video/foam-rolling-anterior-calf.mp4) | 前脛骨筋フォームローリング | 前脛骨筋 | フォームローラー | 初級 | 6s |
 | [`cradle-walk`](media/video/cradle-walk.mp4) | クレードルウォーク | 股関節屈筋 | 自重 | 初級 | 8s |
 | [`fire-hydrant-circles`](media/video/fire-hydrant-circles.mp4) | ファイヤーハイドラント・サークル | 股関節屈筋 | 自重 | 初級 | 6.8s |
 | [`kneeling-posterior-hip-capsule-mobilization`](media/video/kneeling-posterior-hip-capsule-mobilization.mp4) | ニーリング・股関節包モビライゼーション | 股関節屈筋 | 自重 | 初級 | 6.5s |
+| [`cradle-walk-to-forward-lunge`](media/video/cradle-walk-to-forward-lunge.mp4) | クレイドルウォーク・トゥ・ランジ | 股関節屈筋 | 自重 | 初級 | 10.8s |
+| [`foam-rolling-hip-flexor`](media/video/foam-rolling-hip-flexor.mp4) | 股関節屈筋フォームローリング | 股関節屈筋 | フォームローラー | 初級 | 4.5s |
+| [`hip-flexor-lacrosse-ball`](media/video/hip-flexor-lacrosse-ball.mp4) | 股関節屈筋マッサージボールリリース | 股関節屈筋 | ラクロスボール | 中級 | 7.3s |
 | [`it-band-foam-rolling`](media/video/it-band-foam-rolling.mp4) | 腸脛靭帯のフォームローリング | 腸脛靭帯 | フォームローラー | 初級 | 8s |
-| [`plantar-fascia-lacrosse-ball`](media/video/plantar-fascia-lacrosse-ball.mp4) | 足底筋膜リリース | 足 | ラクロスボール | 初級 | 8s |
-| [`palmar-fascia-lacrosse-ball`](media/video/palmar-fascia-lacrosse-ball.mp4) | 手のひらリリース | 手 | ラクロスボール | 初級 | 8s |
 | [`neck-tiger-tail`](media/video/neck-tiger-tail.mp4) | 首のリリース | 首 | フォームローラー | 初級 | 8s |
+| [`palmar-fascia-lacrosse-ball`](media/video/palmar-fascia-lacrosse-ball.mp4) | 手のひらリリース | 手 | ラクロスボール | 初級 | 8s |
+| [`plantar-fascia-lacrosse-ball`](media/video/plantar-fascia-lacrosse-ball.mp4) | 足底筋膜リリース | 足 | ラクロスボール | 初級 | 8s |
+| [`bench-t-spine-mobilization`](media/video/bench-t-spine-mobilization.mp4) | ベンチ・胸椎モビライゼーション | 胸椎 | ベンチ | 初級 | 6.3s |
+| [`quadruped-extension-rotation`](media/video/quadruped-extension-rotation.mp4) | 四つん這い胸椎ローテーション | 胸椎 | 自重 | 初級 | 4.5s |
+| [`foam-rolling-thoracic-spine`](media/video/foam-rolling-thoracic-spine.mp4) | 胸椎フォームローリング | 胸椎 | フォームローラー | 初級 | 6.8s |
+| [`concept-2-rowing-machine`](media/video/concept-2-rowing-machine.mp4) | ローイングマシン | 全身・カーディオ | マシン | 初級 | 5s |
+| [`bodyweight-jump-squat`](media/video/bodyweight-jump-squat.mp4) | 自重スクワットジャンプ | 全身・カーディオ | 自重 | 初級 | 4.3s |
+| [`barbell-thruster`](media/video/barbell-thruster.mp4) | バーベルスラスター | 全身・カーディオ | バーベル | 上級 | 4.3s |
 
 </details>
 

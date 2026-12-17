@@ -13,6 +13,20 @@
       "vi": "Vai"
     }
   },
+  "rearDelts": {
+    "region": "upper",
+    "label": {
+      "en": "Rear delts",
+      "vi": "Vai sau"
+    }
+  },
+  "rotatorCuff": {
+    "region": "upper",
+    "label": {
+      "en": "Rotator cuff",
+      "vi": "Chóp xoay vai"
+    }
+  },
   "triceps": {
     "region": "upper",
     "label": {
@@ -46,6 +60,13 @@
     "label": {
       "en": "Upper back",
       "vi": "Lưng trên"
+    }
+  },
+  "middleBack": {
+    "region": "upper",
+    "label": {
+      "en": "Middle back",
+      "vi": "Lưng giữa"
     }
   },
   "lats": {
@@ -118,6 +139,13 @@
       "vi": "Bắp chân"
     }
   },
+  "tibialis": {
+    "region": "lower",
+    "label": {
+      "en": "Tibialis",
+      "vi": "Cơ chày trước"
+    }
+  },
   "hipFlexors": {
     "region": "mobility",
     "label": {
@@ -151,6 +179,20 @@
     "label": {
       "en": "Feet",
       "vi": "Bàn chân"
+    }
+  },
+  "thoracic": {
+    "region": "mobility",
+    "label": {
+      "en": "Thoracic spine",
+      "vi": "Cột sống ngực"
+    }
+  },
+  "cardio": {
+    "region": "core",
+    "label": {
+      "en": "Full body & cardio",
+      "vi": "Toàn thân & Cardio"
     }
   }
 }
