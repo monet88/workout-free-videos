@@ -14,7 +14,7 @@ const fail = (msg) => errors.push(msg);
 const exercises = read('data/exercises.json');
 const muscles = read('data/muscles.json');
 const equipment = read('data/equipment.json');
-const LOCALES = ['de', 'es', 'fr', 'it', 'ja'];
+const LOCALES = ['de', 'es', 'fr', 'it', 'ja', 'zh'];
 const LEVELS = ['beginner', 'intermediate', 'advanced'];
 const TYPES = ['compound', 'isolation', 'mobility', 'recovery'];
 
