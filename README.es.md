@@ -28,7 +28,7 @@
 - **127 ejercicios**: fuerza, movilidad y recuperación para 28 grupos musculares
 - **Video listo para la web**: MP4 H.264 a 1280×720, bucles continuos de 3–11 s, sin audio y con `faststart`, así que la reproducción empieza mientras se descarga
 - **Datos estructurados**: JSON + CSV con músculos, equipamiento, nivel, articulaciones sensibles y 3 indicaciones técnicas por ejercicio
-- **7 idiomas**: nombres e indicaciones en inglés, alemán, español, francés, italiano, japonés y chino (las etiquetas de músculos y equipamiento también en vietnamita)
+- **8 idiomas**: nombres e indicaciones en inglés, alemán, español, francés, italiano, japonés, coreano y chino (las etiquetas de músculos y equipamiento también en vietnamita)
 - **Ligero**: unos 54 MB en total, con checksums SHA-256
 - **Dominio público**: úsalo donde quieras, incluso en apps comerciales. No hace falta dar crédito
 
@@ -118,7 +118,7 @@ index.html               galería navegable, ábrela en local
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist: evítalo si esa articulación duele
   "gear": ["equipment.dumbbell", "accessory.gloves"], // productos útiles, "<grupo>.<artículo>"
   "cues": ["Press from mid-chest ...", "...", "..."],
-  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "zh": {} },
+  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }
 ```

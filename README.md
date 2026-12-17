@@ -28,7 +28,7 @@
 - **127 exercises**: strength, mobility and recovery across 28 muscle groups
 - **Web-ready video**: 1280×720 H.264 MP4, 3–11 s seamless loops, no audio, `faststart` so playback starts while downloading
 - **Structured data**: JSON + CSV with muscles, equipment, level, joint stress and 3 form cues per exercise
-- **7 languages**: names and cues in English, German, Spanish, French, Italian, Japanese and Chinese (muscle and equipment labels also in Vietnamese)
+- **8 languages**: names and cues in English, German, Spanish, French, Italian, Japanese, Korean and Chinese (muscle and equipment labels also in Vietnamese)
 - **Lightweight**: ~54 MB for everything, with SHA-256 checksums
 - **Public domain**: use it anywhere, including commercial apps. No credit required
 
@@ -118,7 +118,7 @@ index.html               browsable gallery, open locally
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist: skip if that joint hurts
   "gear": ["equipment.dumbbell", "accessory.gloves"], // helpful products, "<group>.<item>"
   "cues": ["Press from mid-chest ...", "...", "..."],
-  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "zh": {} },
+  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }
 ```

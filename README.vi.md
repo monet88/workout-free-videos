@@ -28,7 +28,7 @@
 - **127 bài tập**: sức mạnh, linh hoạt và phục hồi, bao phủ 28 nhóm cơ
 - **Video tối ưu cho web**: MP4 H.264 1280×720, lặp liền 3–11 giây, không tiếng, `faststart` nên vừa tải vừa phát
 - **Dữ liệu có cấu trúc**: JSON + CSV gồm nhóm cơ, dụng cụ, cấp độ, khớp cần lưu ý và 3 gợi ý kỹ thuật cho mỗi bài
-- **7 ngôn ngữ**: tên bài và gợi ý kỹ thuật bằng tiếng Anh, Đức, Tây Ban Nha, Pháp, Ý, Nhật, Trung (tên nhóm cơ và dụng cụ có thêm tiếng Việt)
+- **8 ngôn ngữ**: tên bài và gợi ý kỹ thuật bằng tiếng Anh, Đức, Tây Ban Nha, Pháp, Ý, Nhật, Hàn, Trung (tên nhóm cơ và dụng cụ có thêm tiếng Việt)
 - **Nhẹ**: tổng cộng ~54 MB, kèm checksum SHA-256
 - **Public domain**: dùng ở bất cứ đâu, kể cả app thương mại, không cần ghi nguồn
 
@@ -118,7 +118,7 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist: bỏ qua nếu khớp đó đang đau
   "gear": ["equipment.dumbbell", "accessory.gloves"], // sản phẩm hữu ích, "<nhóm>.<món>"
   "cues": ["Press from mid-chest ...", "...", "..."],
-  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "zh": {} },
+  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }
 ```

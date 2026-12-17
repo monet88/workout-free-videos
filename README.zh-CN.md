@@ -28,7 +28,7 @@
 - **127 个动作**：涵盖力量、灵活性与恢复训练，覆盖 28 个肌群
 - **为 Web 优化的视频**：1280×720 H.264 MP4，3–11 秒无缝循环，无音轨，启用 `faststart`，边下载边播放
 - **结构化数据**：JSON + CSV，每个动作包含目标肌群、器械、难度、关节压力以及 3 条动作要点
-- **7 种语言**：动作名称和要点提供英语、德语、西班牙语、法语、意大利语、日语和简体中文版本（肌群与器械名称另有越南语）
+- **8 种语言**：动作名称和要点提供英语、德语、西班牙语、法语、意大利语、日语、韩语和简体中文版本（肌群与器械名称另有越南语）
 - **轻量**：全部文件约 54 MB，附 SHA-256 校验和
 - **公有领域**：可用于任何场景，包括商业 App，无需署名
 
@@ -118,7 +118,7 @@ index.html               可浏览的视频库页面，本地直接打开
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist：若该关节疼痛请跳过
   "gear": ["equipment.dumbbell", "accessory.gloves"], // 推荐装备，格式为 "<group>.<item>"
   "cues": ["Press from mid-chest ...", "...", "..."],
-  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "zh": {} },
+  "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }
 ```
