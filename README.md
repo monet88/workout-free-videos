@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**127 free, looping gym exercise videos with structured data — drop them into any fitness app.**
+**141 free, looping gym exercise videos with structured data — drop them into any fitness app.**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-127-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**Live demo**](https://galaxy-fitness.com/) ·
@@ -25,11 +25,11 @@
 
 ## ✨ Features
 
-- **127 exercises**: strength, mobility and recovery across 28 muscle groups
-- **Web-ready video**: 1280×720 H.264 MP4, 3–11 s seamless loops, no audio, `faststart` so playback starts while downloading
+- **141 exercises**: strength, mobility and recovery across 28 muscle groups
+- **Web-ready video**: 1280×720 H.264 MP4, 3–13 s seamless loops, no audio, `faststart` so playback starts while downloading
 - **Structured data**: JSON + CSV with muscles, equipment, level, joint stress and 3 form cues per exercise
 - **8 languages**: names and cues in English, German, Spanish, French, Italian, Japanese, Korean and Chinese (muscle and equipment labels also in Vietnamese)
-- **Lightweight**: ~54 MB for everything, with SHA-256 checksums
+- **Lightweight**: ~59 MB for everything, with SHA-256 checksums
 - **Public domain**: use it anywhere, including commercial apps. No credit required
 
 These are the same clips used in the GymPlan workout planner, released for the community.
@@ -126,7 +126,7 @@ index.html               browsable gallery, open locally
 ## 🗂 Exercise list
 
 <details>
-<summary><b>Show all 127 exercises</b></summary>
+<summary><b>Show all 141 exercises</b></summary>
 
 | Slug | Exercise | Muscle | Equipment | Level | Length |
 |---|---|---|---|---|---|
@@ -137,12 +137,17 @@ index.html               browsable gallery, open locally
 | [`barbell-bench-press`](media/video/barbell-bench-press.mp4) | Barbell Bench Press | Chest | barbell, bench | intermediate | 5.7s |
 | [`push-up`](media/video/push-up.mp4) | Push-Up | Chest | bodyweight | beginner | 6.7s |
 | [`pec-dec`](media/video/pec-dec.mp4) | Pec Deck Fly | Chest | machine | beginner | 4.3s |
+| [`dumbbell-flys`](media/video/dumbbell-flys.mp4) | Dumbbell Fly | Chest | dumbbell, bench | beginner | 5s |
+| [`incline-dumbbell-bench-press`](media/video/incline-dumbbell-bench-press.mp4) | Incline Dumbbell Bench Press | Chest | dumbbell, bench | beginner | 5s |
+| [`cable-crossovers-bent-over`](media/video/cable-crossovers-bent-over.mp4) | Cable Crossover | Chest | cable | beginner | 4.2s |
 | [`military-press`](media/video/military-press.mp4) | Overhead Press | Shoulders | barbell | intermediate | 8s |
 | [`dumbbell-lateral-raise`](media/video/dumbbell-lateral-raise.mp4) | Dumbbell Lateral Raise | Shoulders | dumbbell | beginner | 6.8s |
 | [`bent-over-low-pulley-rear-delt-fly`](media/video/bent-over-low-pulley-rear-delt-fly.mp4) | Cable Rear Delt Fly | Shoulders | cable | intermediate | 8s |
 | [`seated-arnold-press`](media/video/seated-arnold-press.mp4) | Seated Arnold Press | Shoulders | dumbbell, bench | intermediate | 6.5s |
 | [`cable-face-pull`](media/video/cable-face-pull.mp4) | Cable Face Pull | Shoulders | cable | beginner | 6.5s |
 | [`dumbbell-front-raise`](media/video/dumbbell-front-raise.mp4) | Dumbbell Front Raise | Shoulders | dumbbell | beginner | 4.3s |
+| [`two-arm-cable-lateral-raise`](media/video/two-arm-cable-lateral-raise.mp4) | Cable Lateral Raise | Shoulders | cable | beginner | 4s |
+| [`seated-dumbbell-press`](media/video/seated-dumbbell-press.mp4) | Seated Dumbbell Shoulder Press | Shoulders | dumbbell, bench | beginner | 4.5s |
 | [`machine-reverse-fly`](media/video/machine-reverse-fly.mp4) | Machine Reverse Fly | Rear delts | machine | beginner | 7.7s |
 | [`bent-over-dumbbell-reverse-fly`](media/video/bent-over-dumbbell-reverse-fly.mp4) | Bent-Over Dumbbell Reverse Fly | Rear delts | dumbbell | beginner | 4.5s |
 | [`dumbbell-reverse-fly-on-incline-bench`](media/video/dumbbell-reverse-fly-on-incline-bench.mp4) | Incline Dumbbell Reverse Fly | Rear delts | dumbbell, bench | beginner | 4.8s |
@@ -155,12 +160,16 @@ index.html               browsable gallery, open locally
 | [`cable-tricep-extension-with-v-bar`](media/video/cable-tricep-extension-with-v-bar.mp4) | V-Bar Tricep Pushdown | Triceps | cable | beginner | 7.7s |
 | [`two-arm-dumbbell-extension`](media/video/two-arm-dumbbell-extension.mp4) | Seated Overhead Dumbbell Extension | Triceps | dumbbell, bench | beginner | 4.3s |
 | [`tricep-bench-dip`](media/video/tricep-bench-dip.mp4) | Bench Dip | Triceps | bench | beginner | 4.3s |
+| [`one-arm-cable-extension`](media/video/one-arm-cable-extension.mp4) | Single-Arm Cable Tricep Extension | Triceps | cable | beginner | 4.8s |
+| [`tricep-kickback`](media/video/tricep-kickback.mp4) | Dumbbell Tricep Kickback | Triceps | dumbbell, bench | beginner | 4.8s |
 | [`standing-barbell-curl`](media/video/standing-barbell-curl.mp4) | Standing Barbell Curl | Biceps | barbell | beginner | 8s |
 | [`incline-dumbbell-curl`](media/video/incline-dumbbell-curl.mp4) | Incline Dumbbell Curl | Biceps | dumbbell, bench | intermediate | 8s |
 | [`dumbbell-hammer-preacher-curl`](media/video/dumbbell-hammer-preacher-curl.mp4) | Hammer Preacher Curl | Biceps | dumbbell, bench | intermediate | 7.7s |
 | [`standing-hammer-curl`](media/video/standing-hammer-curl.mp4) | Standing Hammer Curl | Biceps | dumbbell | beginner | 5s |
 | [`ez-bar-preacher-curl`](media/video/ez-bar-preacher-curl.mp4) | EZ Bar Preacher Curl | Biceps | ezBar, bench | beginner | 4.5s |
 | [`cable-curl`](media/video/cable-curl.mp4) | Standing Cable Curl | Biceps | cable | beginner | 4.2s |
+| [`alternating-standing-dumbbell-curl`](media/video/alternating-standing-dumbbell-curl.mp4) | Alternating Dumbbell Curl | Biceps | dumbbell | beginner | 4.8s |
+| [`concentration-curl`](media/video/concentration-curl.mp4) | Concentration Curl | Biceps | dumbbell, bench | beginner | 4.5s |
 | [`seated-barbell-wrist-curl`](media/video/seated-barbell-wrist-curl.mp4) | Seated Wrist Curl | Forearms | barbell, bench | beginner | 8s |
 | [`reverse-grip-barbell-curl`](media/video/reverse-grip-barbell-curl.mp4) | Reverse-Grip EZ Curl | Forearms | ezBar | intermediate | 8s |
 | [`plate-pinch-carry`](media/video/plate-pinch-carry.mp4) | Plate Pinch Carry | Forearms | plate | beginner | 8s |
@@ -179,6 +188,7 @@ index.html               browsable gallery, open locally
 | [`chest-supported-dumbbell-row`](media/video/chest-supported-dumbbell-row.mp4) | Chest-Supported Dumbbell Row | Upper back | dumbbell, bench | beginner | 5.7s |
 | [`high-inverted-row`](media/video/high-inverted-row.mp4) | Inverted Row | Upper back | barbell | beginner | 4.8s |
 | [`pendlay-row`](media/video/pendlay-row.mp4) | Pendlay Row | Upper back | barbell | intermediate | 4.5s |
+| [`tripod-dumbbell-row`](media/video/tripod-dumbbell-row.mp4) | Single-Arm Dumbbell Row | Upper back | dumbbell, bench | beginner | 6.5s |
 | [`bent-over-dumbbell-row`](media/video/bent-over-dumbbell-row.mp4) | Bent-Over Dumbbell Row | Middle back | dumbbell | beginner | 6s |
 | [`machine-row`](media/video/machine-row.mp4) | Seated Machine Row | Middle back | machine | beginner | 9.3s |
 | [`seated-high-cable-row`](media/video/seated-high-cable-row.mp4) | Seated High Cable Row | Middle back | cable, bench | beginner | 6.8s |
@@ -188,6 +198,7 @@ index.html               browsable gallery, open locally
 | [`chin-up`](media/video/chin-up.mp4) | Chin-Up | Lats | pullupBar | beginner | 4.7s |
 | [`v-bar-pull-down`](media/video/v-bar-pull-down.mp4) | V-Bar Lat Pulldown | Lats | cable | beginner | 6.5s |
 | [`reverse-grip-lat-pull-down`](media/video/reverse-grip-lat-pull-down.mp4) | Underhand Lat Pulldown | Lats | cable | beginner | 6.5s |
+| [`lying-cable-pullover`](media/video/lying-cable-pullover.mp4) | Lying Cable Pullover | Lats | cable, bench | intermediate | 8s |
 | [`superman`](media/video/superman.mp4) | Superman | Lower back | bodyweight | beginner | 8s |
 | [`smith-machine-deadlift`](media/video/smith-machine-deadlift.mp4) | Smith Machine Deadlift | Lower back | machine | intermediate | 7.7s |
 | [`90-90-hip-crossover`](media/video/90-90-hip-crossover.mp4) | 90/90 Hip Crossover | Lower back | bodyweight | beginner | 4.5s |
@@ -217,6 +228,8 @@ index.html               browsable gallery, open locally
 | [`front-squat`](media/video/front-squat.mp4) | Barbell Front Squat | Quads | barbell | intermediate | 6.8s |
 | [`leg-extension`](media/video/leg-extension.mp4) | Leg Extension | Quads | machine | beginner | 5s |
 | [`dumbbell-goblet-squat`](media/video/dumbbell-goblet-squat.mp4) | Dumbbell Goblet Squat | Quads | dumbbell | beginner | 4.2s |
+| [`bulgarian-split-squat`](media/video/bulgarian-split-squat.mp4) | Dumbbell Bulgarian Split Squat | Quads | dumbbell, bench | intermediate | 5.5s |
+| [`dumbbell-walking-lunge`](media/video/dumbbell-walking-lunge.mp4) | Dumbbell Walking Lunge | Quads | dumbbell | advanced | 12.7s |
 | [`stiff-leg-deadlift`](media/video/stiff-leg-deadlift.mp4) | Stiff-Leg Deadlift | Hamstrings | barbell | intermediate | 8s |
 | [`seated-leg-curl`](media/video/seated-leg-curl.mp4) | Seated Leg Curl | Hamstrings | machine | beginner | 6.8s |
 | [`exercise-ball-leg-curl`](media/video/exercise-ball-leg-curl.mp4) | Stability Ball Leg Curl | Hamstrings | ball | beginner | 8s |
@@ -224,6 +237,7 @@ index.html               browsable gallery, open locally
 | [`deadlifts`](media/video/deadlifts.mp4) | Barbell Deadlift | Hamstrings | barbell | intermediate | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | Lying Leg Curl | Hamstrings | machine | beginner | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | Glute-Ham Raise | Hamstrings | machine | intermediate | 6.5s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Dumbbell Romanian Deadlift | Hamstrings | dumbbell | beginner | 8.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | Hip Adduction Machine | Adductors | machine | beginner | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | Lateral Lunge with Reach | Adductors | bodyweight | beginner | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | Deep Squat Pry | Adductors | bodyweight | beginner | 8s |

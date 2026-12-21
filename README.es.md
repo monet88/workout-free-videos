@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**127 videos gratuitos de ejercicios de gimnasio en bucle, con datos estructurados: intégralos en cualquier app de fitness.**
+**141 videos gratuitos de ejercicios de gimnasio en bucle, con datos estructurados: intégralos en cualquier app de fitness.**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-127-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**Demo en vivo**](https://galaxy-fitness.com/) ·
@@ -25,11 +25,11 @@
 
 ## ✨ Características
 
-- **127 ejercicios**: fuerza, movilidad y recuperación para 28 grupos musculares
-- **Video listo para la web**: MP4 H.264 a 1280×720, bucles continuos de 3–11 s, sin audio y con `faststart`, así que la reproducción empieza mientras se descarga
+- **141 ejercicios**: fuerza, movilidad y recuperación para 28 grupos musculares
+- **Video listo para la web**: MP4 H.264 a 1280×720, bucles continuos de 3–13 s, sin audio y con `faststart`, así que la reproducción empieza mientras se descarga
 - **Datos estructurados**: JSON + CSV con músculos, equipamiento, nivel, articulaciones sensibles y 3 indicaciones técnicas por ejercicio
 - **8 idiomas**: nombres e indicaciones en inglés, alemán, español, francés, italiano, japonés, coreano y chino (las etiquetas de músculos y equipamiento también en vietnamita)
-- **Ligero**: unos 54 MB en total, con checksums SHA-256
+- **Ligero**: unos 59 MB en total, con checksums SHA-256
 - **Dominio público**: úsalo donde quieras, incluso en apps comerciales. No hace falta dar crédito
 
 Son los mismos clips que usa el planificador de entrenamientos GymPlan, liberados para la comunidad.
@@ -126,7 +126,7 @@ index.html               galería navegable, ábrela en local
 ## 🗂 Lista de ejercicios
 
 <details>
-<summary><b>Ver los 127 ejercicios</b></summary>
+<summary><b>Ver los 141 ejercicios</b></summary>
 
 | Slug | Ejercicio | Músculo | Equipamiento | Nivel | Duración |
 |---|---|---|---|---|---|
@@ -137,12 +137,17 @@ index.html               galería navegable, ábrela en local
 | [`barbell-bench-press`](media/video/barbell-bench-press.mp4) | Press de banca con barra | Pecho | Barra y rack, Banco | Intermedio | 5.7s |
 | [`push-up`](media/video/push-up.mp4) | Flexiones | Pecho | Peso corporal | Principiante | 6.7s |
 | [`pec-dec`](media/video/pec-dec.mp4) | Aperturas en máquina Pec Deck | Pecho | Máquina | Principiante | 4.3s |
+| [`dumbbell-flys`](media/video/dumbbell-flys.mp4) | Aperturas con mancuernas | Pecho | Mancuernas, Banco | Principiante | 5s |
+| [`incline-dumbbell-bench-press`](media/video/incline-dumbbell-bench-press.mp4) | Press inclinado con mancuernas | Pecho | Mancuernas, Banco | Principiante | 5s |
+| [`cable-crossovers-bent-over`](media/video/cable-crossovers-bent-over.mp4) | Cruce de poleas | Pecho | Polea | Principiante | 4.2s |
 | [`military-press`](media/video/military-press.mp4) | Press militar | Hombros | Barra y rack | Intermedio | 8s |
 | [`dumbbell-lateral-raise`](media/video/dumbbell-lateral-raise.mp4) | Elevaciones laterales con mancuernas | Hombros | Mancuernas | Principiante | 6.8s |
 | [`bent-over-low-pulley-rear-delt-fly`](media/video/bent-over-low-pulley-rear-delt-fly.mp4) | Pájaros en polea | Hombros | Polea | Intermedio | 8s |
 | [`seated-arnold-press`](media/video/seated-arnold-press.mp4) | Press Arnold sentado | Hombros | Mancuernas, Banco | Intermedio | 6.5s |
 | [`cable-face-pull`](media/video/cable-face-pull.mp4) | Face Pull en polea | Hombros | Polea | Principiante | 6.5s |
 | [`dumbbell-front-raise`](media/video/dumbbell-front-raise.mp4) | Elevación frontal con mancuernas | Hombros | Mancuernas | Principiante | 4.3s |
+| [`two-arm-cable-lateral-raise`](media/video/two-arm-cable-lateral-raise.mp4) | Elevación lateral en polea | Hombros | Polea | Principiante | 4s |
+| [`seated-dumbbell-press`](media/video/seated-dumbbell-press.mp4) | Press militar sentado con mancuernas | Hombros | Mancuernas, Banco | Principiante | 4.5s |
 | [`machine-reverse-fly`](media/video/machine-reverse-fly.mp4) | Pájaros en máquina | Deltoides posterior | Máquina | Principiante | 7.7s |
 | [`bent-over-dumbbell-reverse-fly`](media/video/bent-over-dumbbell-reverse-fly.mp4) | Pájaros inclinados con mancuernas | Deltoides posterior | Mancuernas | Principiante | 4.5s |
 | [`dumbbell-reverse-fly-on-incline-bench`](media/video/dumbbell-reverse-fly-on-incline-bench.mp4) | Pájaros en banco inclinado con mancuernas | Deltoides posterior | Mancuernas, Banco | Principiante | 4.8s |
@@ -155,12 +160,16 @@ index.html               galería navegable, ábrela en local
 | [`cable-tricep-extension-with-v-bar`](media/video/cable-tricep-extension-with-v-bar.mp4) | Extensión de tríceps en polea con barra en V | Tríceps | Polea | Principiante | 7.7s |
 | [`two-arm-dumbbell-extension`](media/video/two-arm-dumbbell-extension.mp4) | Extensión de tríceps sobre la cabeza con mancuerna | Tríceps | Mancuernas, Banco | Principiante | 4.3s |
 | [`tricep-bench-dip`](media/video/tricep-bench-dip.mp4) | Fondos en banco | Tríceps | Banco | Principiante | 4.3s |
+| [`one-arm-cable-extension`](media/video/one-arm-cable-extension.mp4) | Extensión de tríceps en polea a un brazo | Tríceps | Polea | Principiante | 4.8s |
+| [`tricep-kickback`](media/video/tricep-kickback.mp4) | Patada de tríceps con mancuerna | Tríceps | Mancuernas, Banco | Principiante | 4.8s |
 | [`standing-barbell-curl`](media/video/standing-barbell-curl.mp4) | Curl de bíceps con barra de pie | Bíceps | Barra y rack | Principiante | 8s |
 | [`incline-dumbbell-curl`](media/video/incline-dumbbell-curl.mp4) | Curl con mancuernas en banco inclinado | Bíceps | Mancuernas, Banco | Intermedio | 8s |
 | [`dumbbell-hammer-preacher-curl`](media/video/dumbbell-hammer-preacher-curl.mp4) | Curl martillo en banco predicador | Bíceps | Mancuernas, Banco | Intermedio | 7.7s |
 | [`standing-hammer-curl`](media/video/standing-hammer-curl.mp4) | Curl martillo de pie | Bíceps | Mancuernas | Principiante | 5s |
 | [`ez-bar-preacher-curl`](media/video/ez-bar-preacher-curl.mp4) | Curl predicador con barra Z | Bíceps | Barra Z, Banco | Principiante | 4.5s |
 | [`cable-curl`](media/video/cable-curl.mp4) | Curl de bíceps en polea baja | Bíceps | Polea | Principiante | 4.2s |
+| [`alternating-standing-dumbbell-curl`](media/video/alternating-standing-dumbbell-curl.mp4) | Curl alterno con mancuernas de pie | Bíceps | Mancuernas | Principiante | 4.8s |
+| [`concentration-curl`](media/video/concentration-curl.mp4) | Curl concentrado | Bíceps | Mancuernas, Banco | Principiante | 4.5s |
 | [`seated-barbell-wrist-curl`](media/video/seated-barbell-wrist-curl.mp4) | Curl de muñeca sentado | Antebrazos | Barra y rack, Banco | Principiante | 8s |
 | [`reverse-grip-barbell-curl`](media/video/reverse-grip-barbell-curl.mp4) | Curl inverso con barra Z | Antebrazos | Barra Z | Intermedio | 8s |
 | [`plate-pinch-carry`](media/video/plate-pinch-carry.mp4) | Paseo del granjero con discos | Antebrazos | Disco | Principiante | 8s |
@@ -179,6 +188,7 @@ index.html               galería navegable, ábrela en local
 | [`chest-supported-dumbbell-row`](media/video/chest-supported-dumbbell-row.mp4) | Remo con mancuernas con apoyo en pecho | Espalda alta | Mancuernas, Banco | Principiante | 5.7s |
 | [`high-inverted-row`](media/video/high-inverted-row.mp4) | Remo invertido | Espalda alta | Barra y rack | Principiante | 4.8s |
 | [`pendlay-row`](media/video/pendlay-row.mp4) | Remo Pendlay | Espalda alta | Barra y rack | Intermedio | 4.5s |
+| [`tripod-dumbbell-row`](media/video/tripod-dumbbell-row.mp4) | Remo con mancuerna a un brazo | Espalda alta | Mancuernas, Banco | Principiante | 6.5s |
 | [`bent-over-dumbbell-row`](media/video/bent-over-dumbbell-row.mp4) | Remo inclinado con mancuernas | Espalda media | Mancuernas | Principiante | 6s |
 | [`machine-row`](media/video/machine-row.mp4) | Remo sentado en máquina | Espalda media | Máquina | Principiante | 9.3s |
 | [`seated-high-cable-row`](media/video/seated-high-cable-row.mp4) | Remo alto sentado en polea | Espalda media | Polea, Banco | Principiante | 6.8s |
@@ -188,6 +198,7 @@ index.html               galería navegable, ábrela en local
 | [`chin-up`](media/video/chin-up.mp4) | Dominadas supinas | Dorsales | Barra de dominadas | Principiante | 4.7s |
 | [`v-bar-pull-down`](media/video/v-bar-pull-down.mp4) | Jalón al pecho con agarre en V | Dorsales | Polea | Principiante | 6.5s |
 | [`reverse-grip-lat-pull-down`](media/video/reverse-grip-lat-pull-down.mp4) | Jalón al pecho con agarre supino | Dorsales | Polea | Principiante | 6.5s |
+| [`lying-cable-pullover`](media/video/lying-cable-pullover.mp4) | Pullover tumbado en polea | Dorsales | Polea, Banco | Intermedio | 8s |
 | [`superman`](media/video/superman.mp4) | Superman | Zona lumbar | Peso corporal | Principiante | 8s |
 | [`smith-machine-deadlift`](media/video/smith-machine-deadlift.mp4) | Peso muerto en máquina Smith | Zona lumbar | Máquina | Intermedio | 7.7s |
 | [`90-90-hip-crossover`](media/video/90-90-hip-crossover.mp4) | Rotación de cadera 90/90 en el suelo | Zona lumbar | Peso corporal | Principiante | 4.5s |
@@ -217,6 +228,8 @@ index.html               galería navegable, ábrela en local
 | [`front-squat`](media/video/front-squat.mp4) | Sentadilla frontal con barra | Cuádriceps | Barra y rack | Intermedio | 6.8s |
 | [`leg-extension`](media/video/leg-extension.mp4) | Extensión de cuádriceps | Cuádriceps | Máquina | Principiante | 5s |
 | [`dumbbell-goblet-squat`](media/video/dumbbell-goblet-squat.mp4) | Sentadilla goblet con mancuerna | Cuádriceps | Mancuernas | Principiante | 4.2s |
+| [`bulgarian-split-squat`](media/video/bulgarian-split-squat.mp4) | Sentadilla búlgara con mancuernas | Cuádriceps | Mancuernas, Banco | Intermedio | 5.5s |
+| [`dumbbell-walking-lunge`](media/video/dumbbell-walking-lunge.mp4) | Zancadas caminando con mancuernas | Cuádriceps | Mancuernas | Avanzado | 12.7s |
 | [`stiff-leg-deadlift`](media/video/stiff-leg-deadlift.mp4) | Peso muerto con piernas rígidas | Isquiotibiales | Barra y rack | Intermedio | 8s |
 | [`seated-leg-curl`](media/video/seated-leg-curl.mp4) | Curl femoral sentado | Isquiotibiales | Máquina | Principiante | 6.8s |
 | [`exercise-ball-leg-curl`](media/video/exercise-ball-leg-curl.mp4) | Curl femoral con fitball | Isquiotibiales | Fitball | Principiante | 8s |
@@ -224,6 +237,7 @@ index.html               galería navegable, ábrela en local
 | [`deadlifts`](media/video/deadlifts.mp4) | Peso muerto con barra | Isquiotibiales | Barra y rack | Intermedio | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | Curl femoral tumbado | Isquiotibiales | Máquina | Principiante | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | Elevación glúteo-femoral (GHR) | Isquiotibiales | Máquina | Intermedio | 6.5s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Peso muerto rumano con mancuernas | Isquiotibiales | Mancuernas | Principiante | 8.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | Máquina de aductores | Aductores | Máquina | Principiante | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | Zancada lateral con alcance sobre la cabeza | Aductores | Peso corporal | Principiante | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | Sentadilla profunda con apertura de rodillas | Aductores | Peso corporal | Principiante | 8s |

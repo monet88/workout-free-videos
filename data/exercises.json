@@ -664,6 +664,287 @@
     }
   },
   {
+    "id": "c08",
+    "slug": "dumbbell-flys",
+    "name": "Dumbbell Fly",
+    "primaryMuscle": "chest",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Lie flat with shoulder blades slightly retracted and dumbbells pressed above the chest",
+      "Keep a soft bend in the elbows as you lower the arms wide to chest level",
+      "Squeeze the pecs to sweep the dumbbells back up without clanking them together"
+    ],
+    "translations": {
+      "de": {
+        "name": "Fliegende mit Kurzhanteln",
+        "cues": [
+          "Flach auf die Bank legen, Schulterblätter leicht zurückziehen, Hanteln über der Brust halten",
+          "Ellbogen leicht gebeugt lassen und Arme weit bis auf Brusthöhe absenken",
+          "Brust anspannen und Hanteln im Bogen zusammenführen, ohne sie zusammenzuschlagen"
+        ]
+      },
+      "es": {
+        "name": "Aperturas con mancuernas",
+        "cues": [
+          "Acuéstate plano con omóplatos retraídos y mancuernas arriba sobre el pecho",
+          "Mantén los codos ligeramente flexionados al abrir los brazos hasta la altura del pecho",
+          "Aprieta el pecho para subir las mancuernas en arco sin chocarlas"
+        ]
+      },
+      "fr": {
+        "name": "Écarté couché aux haltères",
+        "cues": [
+          "Allongé sur le banc, omoplates serrées, haltères tendus au-dessus de la poitrine",
+          "Gardez les coudes légèrement fléchis en ouvrant les bras jusqu'à hauteur de poitrine",
+          "Contractez les pectoraux pour remonter les haltères sans les entrechoquer"
+        ]
+      },
+      "it": {
+        "name": "Croci con manubri su panca piana",
+        "cues": [
+          "Sdraiati con scapole leggermente addotte e manubri sopra il petto",
+          "Mantieni i gomiti leggermente flessi aprendo le braccia fino all'altezza del petto",
+          "Contrai i pettorali per riportare su i manubri senza farli toccare"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルフライ",
+        "cues": [
+          "肩甲骨を軽く寄せて仰向けになり、胸の上でダンベルを構える",
+          "肘を軽く曲げたまま胸の高さまで大きく両腕を開く",
+          "ダンベル同士をぶつけず、大胸筋を収縮させて弧を描き戻す"
+        ]
+      },
+      "ko": {
+        "name": "덤벨 플라이",
+        "cues": [
+          "견갑골을 살짝 모으고 벤치에 누워 가슴 위로 덤벨을 든다",
+          "팔꿈치를 살짝 굽힌 채 가슴 높이까지 양팔을 넓게 내린다",
+          "덤벨이 부딪히지 않게 가슴을 조이며 호를 그려 모은다"
+        ]
+      },
+      "zh": {
+        "name": "平板哑铃飞鸟",
+        "cues": [
+          "平躺于训练凳，肩胛骨微收，双手持哑铃举于胸口上方",
+          "保持手肘微屈，双臂向两侧大幅下放至与胸齐平",
+          "收紧胸肌呈弧线夹回上方，顶端不让哑铃相互碰撞"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-flys.mp4",
+      "bytes": 430524,
+      "sha256": "4f975e1e0f79a0eae5aed5537d7b96c50a80b4145ba606122fe3e42dabf9788c",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5
+    }
+  },
+  {
+    "id": "c09",
+    "slug": "incline-dumbbell-bench-press",
+    "name": "Incline Dumbbell Bench Press",
+    "primaryMuscle": "chest",
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Lie back on an incline bench with feet planted and dumbbells pressed over the upper chest",
+      "Lower the dumbbells under control until the handles reach chest level",
+      "Drive the dumbbells back up smoothly by squeezing the upper chest"
+    ],
+    "translations": {
+      "de": {
+        "name": "Schrägbankdrücken mit Kurzhanteln",
+        "cues": [
+          "Auf der Schrägbank zurücklehnen, Füße fest am Boden, Hanteln über der oberen Brust",
+          "Kurzhanteln kontrolliert absenken, bis die Griffe auf Brusthöhe sind",
+          "Hanteln durch Anspannen der oberen Brust ruhig wieder hochdrücken"
+        ]
+      },
+      "es": {
+        "name": "Press inclinado con mancuernas",
+        "cues": [
+          "Recuéstate en un banco inclinado con pies firmes y mancuernas sobre el pecho alto",
+          "Baja las mancuernas con control hasta que los agarres lleguen al nivel del pecho",
+          "Empuja hacia arriba con fluidez contrayendo la parte superior del pecho"
+        ]
+      },
+      "fr": {
+        "name": "Développé incliné aux haltères",
+        "cues": [
+          "Allongez-vous sur un banc incliné, pieds ancrés, haltères au-dessus du haut de la poitrine",
+          "Descendez les haltères sous contrôle jusqu'à hauteur de la poitrine",
+          "Poussez de façon fluide en contractant le haut des pectoraux"
+        ]
+      },
+      "it": {
+        "name": "Distensioni su panca inclinata con manubri",
+        "cues": [
+          "Sdraiati su panca inclinata con piedi saldi e manubri sopra il petto alto",
+          "Abbassa i manubri con controllo finché le impugnature arrivano al livello del petto",
+          "Spingi verso l'alto in modo fluido contraendo il petto alto"
+        ]
+      },
+      "ja": {
+        "name": "インクラインダンベルプレス",
+        "cues": [
+          "足をしっかり床につけてインクラインベンチに寝て、胸の上部でダンベルを構える",
+          "ハンドルが胸の高さにくるまでコントロールして下ろす",
+          "大胸筋上部を収縮させながら滑らかに押し上げる"
+        ]
+      },
+      "ko": {
+        "name": "인클라인 덤벨 벤치 프레스",
+        "cues": [
+          "발을 바닥에 고정하고 인클라인 벤치에 누워 윗가슴 위로 덤벨을 든다",
+          "손잡이가 가슴 높이에 닿을 때까지 통제하며 천천히 내린다",
+          "윗가슴을 수축하며 부드럽게 위로 밀어 올린다"
+        ]
+      },
+      "zh": {
+        "name": "上斜哑铃卧推",
+        "cues": [
+          "仰卧于上斜凳，双脚踩稳，双手持哑铃举于上胸上方",
+          "有控制地将哑铃下放至握把与胸部齐平",
+          "收紧上胸肌平稳向上推回起始位置"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/incline-dumbbell-bench-press.mp4",
+      "bytes": 351295,
+      "sha256": "1918083b311ee0bf1d61c4d8c1faae086048bd277fef52882eba2edf1b894ff7",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5
+    }
+  },
+  {
+    "id": "c10",
+    "slug": "cable-crossovers-bent-over",
+    "name": "Cable Crossover",
+    "primaryMuscle": "chest",
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Set both pulleys high, grip the handles, and step forward into a split stance",
+      "Keep a slight bend in the elbows and open the arms wide to stretch the chest",
+      "Sweep the handles down and together in front of your belly button, squeezing the pecs"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kabelzug-Crossover",
+        "cues": [
+          "Beide Rollen hoch einstellen, Griffe fassen und einen Schritt in den Ausfallstand gehen",
+          "Ellbogen leicht gebeugt halten und Arme weit öffnen, um die Brust zu dehnen",
+          "Griffe vor dem Bauchnabel zusammenführen und die Brust kräftig anspannen"
+        ]
+      },
+      "es": {
+        "name": "Cruce de poleas",
+        "cues": [
+          "Coloca ambas poleas altas, sujeta los agarres y da un paso al frente en postura escalonada",
+          "Mantén los codos ligeramente flexionados y abre los brazos para estirar el pecho",
+          "Lleva los agarres abajo y al centro frente al ombligo apretando los pectorales"
+        ]
+      },
+      "fr": {
+        "name": "Écarté à la poulie vis-à-vis",
+        "cues": [
+          "Réglez les deux poulies en haut, saisissez les poignées et avancez un pied en fente légère",
+          "Gardez les coudes légèrement fléchis et ouvrez les bras pour étirer la poitrine",
+          "Ramenez les poignées vers le bas devant le nombril en serrant les pectoraux"
+        ]
+      },
+      "it": {
+        "name": "Croci ai cavi alti",
+        "cues": [
+          "Imposta entrambe le carrucole in alto, afferra le maniglie e fai un passo avanti",
+          "Tieni i gomiti leggermente flessi e apri bene le braccia per allungare il petto",
+          "Porta le maniglie in basso davanti all'ombelico contraendo i pettorali"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルクロスオーバー",
+        "cues": [
+          "両方のプーリーを高く設定し、ハンドルを握って片足を前に出す",
+          "肘を軽く曲げたまま両腕を大きく開いて胸をストレッチする",
+          "大胸筋を絞りながらおへその前で両ハンドルを引き寄せる"
+        ]
+      },
+      "ko": {
+        "name": "케이블 크로스오버",
+        "cues": [
+          "양쪽 도르래를 높게 맞추고 손잡이를 잡은 채 한 발 앞으로 내딛는다",
+          "팔꿈치를 살짝 굽힌 채 팔을 넓게 벌려 가슴을 스트레칭한다",
+          "가슴을 조이며 배꼽 앞쪽으로 양손잡이를 모아 당긴다"
+        ]
+      },
+      "zh": {
+        "name": "高位绳索夹胸",
+        "cues": [
+          "将两侧滑轮调至高位，握住拉柄向前迈一步成前后分腿站姿",
+          "手肘微屈，双臂向两侧打开充分拉伸胸肌",
+          "发力收紧胸肌，将拉柄斜向下聚拢至肚脐前方"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-crossovers-bent-over.mp4",
+      "bytes": 378862,
+      "sha256": "b87b1b3c4161d05eb769549ec8a6460160c0e6a067af5de8507f0cea218efa55",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.2
+    }
+  },
+  {
     "id": "s01",
     "slug": "military-press",
     "name": "Overhead Press",
@@ -1215,6 +1496,191 @@
       "width": 1280,
       "height": 720,
       "durationSec": 4.3
+    }
+  },
+  {
+    "id": "s07",
+    "slug": "two-arm-cable-lateral-raise",
+    "name": "Cable Lateral Raise",
+    "primaryMuscle": "shoulders",
+    "secondaryMuscles": [
+      "traps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Stand tall between low pulleys, crossing arms in front to hold the opposite handles",
+      "Raise both arms out to the sides in a smooth arc until hands reach shoulder height",
+      "Pause briefly at the top, then lower slowly under constant cable tension"
+    ],
+    "translations": {
+      "de": {
+        "name": "Seitheben am Kabelzug",
+        "cues": [
+          "Aufrecht zwischen tiefen Rollen stehen und die gegenüberliegenden Griffe über Kreuz fassen",
+          "Beide Arme im ruhigen Bogen seitlich bis auf Schulterhöhe anheben",
+          "Oben kurz halten und unter ständiger Spannung langsam absenken"
+        ]
+      },
+      "es": {
+        "name": "Elevación lateral en polea",
+        "cues": [
+          "Ponte erguido entre poleas bajas cruzando los brazos para agarrar los mangos contrarios",
+          "Sube ambos brazos a los lados en arco suave hasta la altura de los hombros",
+          "Pausa brevemente arriba y baja despacio manteniendo tensión constante"
+        ]
+      },
+      "fr": {
+        "name": "Élévation latérale à la poulie",
+        "cues": [
+          "Debout entre deux poulies basses, croisez les bras pour saisir les poignées opposées",
+          "Levez les deux bras sur les côtés en arc fluide jusqu'à hauteur d'épaules",
+          "Marquez une courte pause en haut puis redescendez lentement sous tension"
+        ]
+      },
+      "it": {
+        "name": "Alzate laterali ai cavi",
+        "cues": [
+          "Stai dritto tra due cavi bassi incrociando le braccia per afferrare le maniglie opposte",
+          "Solleva entrambe le braccia lateralmente ad arco fino all'altezza delle spalle",
+          "Fermati brevemente in alto, poi abbassa lentamente mantenendo tensione costante"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルサイドレイズ",
+        "cues": [
+          "ロープーリーの間に真っ直ぐ立ち、体の前で腕を交差させて反対側のハンドルを握る",
+          "肩の高さになるまで両腕を滑らかに弧を描いて横へ上げる",
+          "トップで一瞬止め、負荷を保ったままゆっくり下ろす"
+        ]
+      },
+      "ko": {
+        "name": "케이블 래터럴 레이즈",
+        "cues": [
+          "로우 풀리 사이에 바르게 서서 팔을 교차해 반대쪽 손잡이를 잡는다",
+          "손이 어깨 높이에 올 때까지 양팔을 옆으로 부드럽게 호를 그리며 올린다",
+          "정점에서 잠시 멈춘 뒤 케이블 긴장을 유지하며 천천히 내린다"
+        ]
+      },
+      "zh": {
+        "name": "绳索侧平举",
+        "cues": [
+          "挺直站于两侧低位滑轮之间，双臂在身前交叉分别握住对侧拉柄",
+          "双臂呈流畅弧线向两侧抬起至双手与肩同高",
+          "顶端稍作停顿，在持续张力下缓慢控制下放"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/two-arm-cable-lateral-raise.mp4",
+      "bytes": 300973,
+      "sha256": "bbe5565fdfdc1be0b6a13156f505d6cfc74abea133d6aec0bba8964be95d983e",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4
+    }
+  },
+  {
+    "id": "s08",
+    "slug": "seated-dumbbell-press",
+    "name": "Seated Dumbbell Shoulder Press",
+    "primaryMuscle": "shoulders",
+    "secondaryMuscles": [
+      "triceps",
+      "traps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Sit upright against a 90-degree bench with dumbbells at shoulder height, palms forward",
+      "Press the dumbbells overhead smoothly until arms are extended",
+      "Lower under control until elbows reach about 90 degrees"
+    ],
+    "translations": {
+      "de": {
+        "name": "Sitzendes Kurzhantel-Schulterdrücken",
+        "cues": [
+          "Aufrecht an einer 90-Grad-Bank sitzen, Hanteln auf Schulterhöhe, Handflächen nach vorn",
+          "Kurzhanteln ruhig über den Kopf drücken, bis die Arme gestreckt sind",
+          "Kontrolliert absenken, bis die Ellbogen etwa 90 Grad erreichen"
+        ]
+      },
+      "es": {
+        "name": "Press militar sentado con mancuernas",
+        "cues": [
+          "Siéntate erguido en un banco a 90 grados con mancuernas a altura de hombros y palmas al frente",
+          "Empuja las mancuernas arriba con fluidez hasta extender los brazos",
+          "Baja con control hasta que los codos queden cerca de 90 grados"
+        ]
+      },
+      "fr": {
+        "name": "Développé épaules assis aux haltères",
+        "cues": [
+          "Asseyez-vous droit sur un banc à 90 degrés, haltères à hauteur d'épaules, paumes devant",
+          "Poussez les haltères au-dessus de la tête avec fluidité jusqu'à tendre les bras",
+          "Redescendez sous contrôle jusqu'à environ 90 degrés aux coudes"
+        ]
+      },
+      "it": {
+        "name": "Lento avanti seduto con manubri",
+        "cues": [
+          "Siediti dritto su una panca a 90 gradi con manubri all'altezza delle spalle e palmi avanti",
+          "Spingi i manubri sopra la testa in modo fluido fino a estendere le braccia",
+          "Scendi con controllo finché i gomiti raggiungono circa 90 gradi"
+        ]
+      },
+      "ja": {
+        "name": "シーテッドダンベルショルダープレス",
+        "cues": [
+          "90度に立てたベンチに座り、手のひらを前に向けて肩の高さでダンベルを構える",
+          "腕が伸びるまで頭上へ滑らかに押し上げる",
+          "肘が約90度になるまでコントロールしながら下ろす"
+        ]
+      },
+      "ko": {
+        "name": "시티드 덤벨 숄더 프레스",
+        "cues": [
+          "90도 벤치에 바르게 앉아 손바닥을 앞으로 두고 어깨 높이에서 덤벨을 든다",
+          "팔이 펴질 때까지 머리 위로 부드럽게 밀어 올린다",
+          "팔꿈치가 약 90도가 될 때까지 통제하며 내린다"
+        ]
+      },
+      "zh": {
+        "name": "坐姿哑铃推举",
+        "cues": [
+          "端坐于90度靠背凳，双手掌心朝前将哑铃举于肩部高度",
+          "平稳向上推举过头至双臂伸直",
+          "有控制地下放至手肘约呈90度"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/seated-dumbbell-press.mp4",
+      "bytes": 311931,
+      "sha256": "3e263e993c217d4b4ca38667e6b2eb407f3334827933532766053e347cf5cb8a",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
     }
   },
   {
@@ -2317,6 +2783,184 @@
     }
   },
   {
+    "id": "t07",
+    "slug": "one-arm-cable-extension",
+    "name": "Single-Arm Cable Tricep Extension",
+    "primaryMuscle": "triceps",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Face a high pulley, grip the single handle overhand, and pin the elbow to your side",
+      "Extend the forearm straight down until the tricep is fully contracted",
+      "Pause briefly at the bottom, then return slowly under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Einarmiges Trizepsdrücken am Kabelzug",
+        "cues": [
+          "Vor dem hohen Kabelzug stehen, Einzelgriff im Obergriff fassen, Ellbogen eng am Körper",
+          "Unterarm gerade nach unten strecken, bis der Trizeps voll angespannt ist",
+          "Unten kurz halten und kontrolliert zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Extensión de tríceps en polea a un brazo",
+        "cues": [
+          "Ponte frente a la polea alta con agarre prono en un mango y codo pegado al costado",
+          "Extiende el antebrazo hacia abajo hasta contraer por completo el tríceps",
+          "Pausa brevemente abajo y regresa lentamente con control"
+        ]
+      },
+      "fr": {
+        "name": "Extension triceps unilatérale à la poulie",
+        "cues": [
+          "Face à la poulie haute, poignée simple en pronation, coude collé au flanc",
+          "Tendez l'avant-bras vers le bas jusqu'à contraction complète du triceps",
+          "Marquez une courte pause en bas puis remontez lentement sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Pushdown tricipiti ai cavi a un braccio",
+        "cues": [
+          "Di fronte al cavo alto, impugna la maniglia singola in presa prona con gomito aderente",
+          "Estendi l'avambraccio verso il basso fino a contrarre bene il tricipite",
+          "Fermati brevemente in basso, poi risali lentamente con controllo"
+        ]
+      },
+      "ja": {
+        "name": "ワンアーム・ケーブルトライセプスエクステンション",
+        "cues": [
+          "ハイプーリーに向かい、シングルハンドルを順手で握って肘を脇に固定する",
+          "上腕三頭筋が完全に収縮するまで前腕を真下へ伸ばす",
+          "ボトムで一瞬止め、コントロールしながらゆっくり戻す"
+        ]
+      },
+      "ko": {
+        "name": "원암 케이블 트라이셉스 익스텐션",
+        "cues": [
+          "하이 풀리를 마주 보고 싱글 핸들을 오버핸드로 잡아 팔꿈치를 옆구리에 고정한다",
+          "삼두근이 완전히 수축될 때까지 전완을 아래로 곧장 편다",
+          "아래에서 잠시 멈춘 뒤 통제하며 천천히 되돌린다"
+        ]
+      },
+      "zh": {
+        "name": "单臂绳索三头下压",
+        "cues": [
+          "面向高位滑轮，单手正握拉柄并将手肘紧贴体侧",
+          "向下完全伸直前臂，充分收缩肱三头肌",
+          "底端短暂定格，再有控制地缓慢还原"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/one-arm-cable-extension.mp4",
+      "bytes": 251391,
+      "sha256": "493d1f2587bbb45bc373c6c6bef04838c81e0e5bb5569725c4bb05c245ba0ef7",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.8
+    }
+  },
+  {
+    "id": "t08",
+    "slug": "tricep-kickback",
+    "name": "Dumbbell Tricep Kickback",
+    "primaryMuscle": "triceps",
+    "secondaryMuscles": [],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Brace one knee and hand on a bench, keeping the working upper arm tucked parallel to your torso",
+      "Extend only at the elbow to drive the dumbbell straight back until the arm is full length",
+      "Pause and squeeze the tricep, then lower smoothly back to 90 degrees"
+    ],
+    "translations": {
+      "de": {
+        "name": "Kurzhantel-Trizeps-Kickbacks",
+        "cues": [
+          "Knie und Hand auf der Bank abstützen, Arbeits-Oberarm eng und parallel zum Oberkörper halten",
+          "Nur im Ellbogen strecken und die Hantel gerade nach hinten führen",
+          "Oben kurz anspannen und ruhig zurück in den 90-Grad-Winkel senken"
+        ]
+      },
+      "es": {
+        "name": "Patada de tríceps con mancuerna",
+        "cues": [
+          "Apoya rodilla y mano en un banco manteniendo el brazo de trabajo pegado y paralelo al torso",
+          "Extiende solo el codo llevando la mancuerna atrás hasta estirar el brazo",
+          "Pausa apretando el tríceps y baja con control a 90 grados"
+        ]
+      },
+      "fr": {
+        "name": "Kickback triceps avec haltère",
+        "cues": [
+          "Genou et main sur le banc, gardez le haut du bras collé et parallèle au buste",
+          "Tendez uniquement le coude pour amener l'haltère loin derrière",
+          "Contractez le triceps en haut puis redescendez à 90 degrés sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Kickback tricipiti con manubrio",
+        "cues": [
+          "Appoggia ginocchio e mano sulla panca tenendo il braccio aderente e parallelo al busto",
+          "Estendi solo il gomito portando il manubrio indietro fino a braccio disteso",
+          "Fermati contraendo il tricipite, poi torna con controllo a 90 gradi"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルトライセプスキックバック",
+        "cues": [
+          "片膝と片手をベンチにつき、鍛える側の上腕を体側と平行に固定する",
+          "肘だけを動かして腕が真っ直ぐ伸びるまでダンベルを後方へ伸ばす",
+          "トップで上腕三頭筋を絞って一瞬止め、90度まで滑らかに戻す"
+        ]
+      },
+      "ko": {
+        "name": "덤벨 트라이셉스 킥백",
+        "cues": [
+          "한쪽 무릎과 손을 벤치에 대고 운동할 상완을 몸통과 평행하게 붙인다",
+          "팔꿈치만 펴서 팔이 완전히 펴질 때까지 덤벨을 뒤로 밀어 올린다",
+          "삼두근을 조이며 잠시 멈춘 뒤 90도까지 부드럽게 내린다"
+        ]
+      },
+      "zh": {
+        "name": "哑铃俯身臂屈伸",
+        "cues": [
+          "单膝与单手撑于平板凳，训练侧大臂贴紧躯干并与地面平行",
+          "仅伸展肘关节将哑铃向后推至手臂完全伸直",
+          "顶端停顿收紧肱三头肌，再平稳放回90度位"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/tricep-kickback.mp4",
+      "bytes": 210278,
+      "sha256": "f81d3c1c927696b5f55e66a2992f5d8519d98378a6edd27315a86fa1fa6991a9",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.8
+    }
+  },
+  {
     "id": "b01",
     "slug": "standing-barbell-curl",
     "name": "Standing Barbell Curl",
@@ -2862,6 +3506,188 @@
       "width": 1280,
       "height": 720,
       "durationSec": 4.2
+    }
+  },
+  {
+    "id": "b07",
+    "slug": "alternating-standing-dumbbell-curl",
+    "name": "Alternating Dumbbell Curl",
+    "primaryMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearm"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Stand tall with dumbbells at your sides, palms facing up",
+      "Curl one dumbbell smoothly toward the shoulder while keeping the elbow still",
+      "Squeeze the bicep at the top, lower under control, and alternate arms"
+    ],
+    "translations": {
+      "de": {
+        "name": "Alternierende Kurzhantelcurls im Stehen",
+        "cues": [
+          "Aufrecht stehen, Kurzhanteln seitlich am Körper mit Handflächen nach vorn",
+          "Eine Hantel mit ruhigem Ellbogen sauber Richtung Schulter curlen",
+          "Bizeps oben anspannen, kontrolliert absenken und den Arm wechseln"
+        ]
+      },
+      "es": {
+        "name": "Curl alterno con mancuernas de pie",
+        "cues": [
+          "Ponte erguido con las mancuernas a los lados y palmas hacia arriba",
+          "Sube una mancuerna hacia el hombro manteniendo el codo quieto",
+          "Aprieta el bíceps arriba, baja con control y alterna los brazos"
+        ]
+      },
+      "fr": {
+        "name": "Curl haltères alterné debout",
+        "cues": [
+          "Tenez-vous droit, haltères le long du corps, paumes vers l'avant",
+          "Montez un haltère vers l'épaule en gardant le coude parfaitement fixe",
+          "Contractez le biceps en haut, redescendez sous contrôle et alternez"
+        ]
+      },
+      "it": {
+        "name": "Curl alternato con manubri in piedi",
+        "cues": [
+          "Stai dritto con i manubri ai fianchi e palmi rivolti avanti",
+          "Solleva un manubrio verso la spalla tenendo fermo il gomito",
+          "Contrai il bicipite in alto, scendi con controllo e alterna le braccia"
+        ]
+      },
+      "ja": {
+        "name": "オルタネイトダンベルカール",
+        "cues": [
+          "背筋を伸ばして立ち、手のひらを前に向けて体の横でダンベルを持つ",
+          "肘を動かさず片方のダンベルを肩に向かって滑らかに巻き上げる",
+          "トップで上腕二頭筋を収縮させてゆっくり下ろし、左右交互に行う"
+        ]
+      },
+      "ko": {
+        "name": "얼터네이팅 덤벨 컬",
+        "cues": [
+          "손바닥이 위를 향하게 덤벨을 양옆에 들고 바르게 선다",
+          "팔꿈치를 고정한 채 한쪽 덤벨을 어깨 쪽으로 부드럽게 말아 올린다",
+          "정점에서 이두근을 조인 뒤 천천히 내리고 양팔을 번갈아 반복한다"
+        ]
+      },
+      "zh": {
+        "name": "站姿交替哑铃弯举",
+        "cues": [
+          "挺直站立，双手掌心朝前持哑铃垂于体侧",
+          "保持肘部稳定，单侧平稳将哑铃向肩部方向弯举",
+          "顶端收紧肱二头肌后控制下放，左右交替进行"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/alternating-standing-dumbbell-curl.mp4",
+      "bytes": 211959,
+      "sha256": "0465b43c0d93f74cb0428bdff85ad026471d08939a388dd43942b98ee482b4dd",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.8
+    }
+  },
+  {
+    "id": "b08",
+    "slug": "concentration-curl",
+    "name": "Concentration Curl",
+    "primaryMuscle": "biceps",
+    "secondaryMuscles": [
+      "forearm"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Sit on a bench, hinge forward, and brace the working elbow against your inner thigh",
+      "Curl the dumbbell smoothly toward your shoulder with palm facing up",
+      "Squeeze hard at the top, then lower slowly to full extension"
+    ],
+    "translations": {
+      "de": {
+        "name": "Konzentrationscurl",
+        "cues": [
+          "Auf der Bank sitzen, vorbeugen und Arbeitsellbogen am inneren Oberschenkel abstützen",
+          "Kurzhantel mit Handfläche nach oben sauber Richtung Schulter curlen",
+          "Oben kräftig anspannen und langsam bis zur vollen Streckung absenken"
+        ]
+      },
+      "es": {
+        "name": "Curl concentrado",
+        "cues": [
+          "Siéntate en un banco, inclínate y apoya el codo de trabajo contra el muslo interno",
+          "Sube la mancuerna suavemente hacia el hombro con la palma hacia arriba",
+          "Aprieta fuerte arriba y baja lentamente hasta la extensión completa"
+        ]
+      },
+      "fr": {
+        "name": "Curl concentré",
+        "cues": [
+          "Assis sur un banc, penchez-vous et calez le coude contre l'intérieur de la cuisse",
+          "Montez l'haltère vers l'épaule avec fluidité, paume vers le haut",
+          "Contractez fort en haut puis redescendez lentement bras tendu"
+        ]
+      },
+      "it": {
+        "name": "Curl concentrato",
+        "cues": [
+          "Siediti sulla panca, inclinati e appoggia il gomito all'interno della coscia",
+          "Solleva il manubrio verso la spalla con palmo rivolto verso l'alto",
+          "Contrai forte in alto, poi scendi lentamente fino a completa estensione"
+        ]
+      },
+      "ja": {
+        "name": "コンセントレーションカール",
+        "cues": [
+          "ベンチに座って前傾し、鍛える側の肘を内ももにしっかり固定する",
+          "手のひらを上に向けて肩の方向へ滑らかにダンベルを巻き上げる",
+          "トップで強く収縮させ、腕が伸び切るまでゆっくり下ろす"
+        ]
+      },
+      "ko": {
+        "name": "컨센트레이션 컬",
+        "cues": [
+          "벤치에 앉아 상체를 숙이고 운동할 팔꿈치를 허벅지 안쪽에 고정한다",
+          "손바닥이 위를 향하게 덤벨을 어깨 쪽으로 부드럽게 말아 올린다",
+          "정점에서 강하게 수축한 뒤 완전히 펴질 때까지 천천히 내린다"
+        ]
+      },
+      "zh": {
+        "name": "集中弯举",
+        "cues": [
+          "坐于训练凳前倾，将训练侧手肘稳稳抵在大腿内侧",
+          "掌心朝上，流畅将哑铃向肩部方向弯举",
+          "顶端用力收紧肱二头肌，再缓慢下放至完全伸直"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/concentration-curl.mp4",
+      "bytes": 285341,
+      "sha256": "8ce4282a35987420098402610b27774f364bf76465359010a6fe0a65754ac6b0",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 4.5
     }
   },
   {
@@ -4513,6 +5339,99 @@
     }
   },
   {
+    "id": "u07",
+    "slug": "tripod-dumbbell-row",
+    "name": "Single-Arm Dumbbell Row",
+    "primaryMuscle": "upperBack",
+    "secondaryMuscles": [
+      "lats",
+      "biceps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Brace one knee and the same-side hand firmly on a flat bench with back flat",
+      "Pull the dumbbell toward your hip by driving the elbow back and retracting the shoulder blade",
+      "Lower the dumbbell slowly under control, then repeat on the other side"
+    ],
+    "translations": {
+      "de": {
+        "name": "Einarmiges Kurzhantelrudern",
+        "cues": [
+          "Ein Knie und die gleiche Hand fest auf der Bank abstützen, Rücken gerade",
+          "Kurzhantel zur Hüfte ziehen, Ellbogen zurückführen und Schulterblatt anspannen",
+          "Hantel langsam kontrolliert absenken und danach die Seite wechseln"
+        ]
+      },
+      "es": {
+        "name": "Remo con mancuerna a un brazo",
+        "cues": [
+          "Apoya una rodilla y la mano del mismo lado en un banco plano con espalda recta",
+          "Tira de la mancuerna hacia la cadera llevando el codo atrás y retrayendo el omóplato",
+          "Baja la mancuerna lentamente con control y repite del otro lado"
+        ]
+      },
+      "fr": {
+        "name": "Rowing haltère à un bras",
+        "cues": [
+          "Posez un genou et la main du même côté sur un banc plat, dos bien droit",
+          "Tirez l'haltère vers la hanche en reculant le coude et en serrant l'omoplate",
+          "Redescendez l'haltère lentement sous contrôle puis changez de côté"
+        ]
+      },
+      "it": {
+        "name": "Rematore con manubrio a un braccio",
+        "cues": [
+          "Appoggia un ginocchio e la mano dello stesso lato sulla panca con schiena piatta",
+          "Tira il manubrio verso il fianco portando indietro il gomito e adducendo la scapola",
+          "Abbassa lentamente il manubrio con controllo e ripeti dall'altro lato"
+        ]
+      },
+      "ja": {
+        "name": "ワンハンド・ダンベルロウ",
+        "cues": [
+          "背中を真っ直ぐ保ち、同じ側の膝と手をベンチにしっかりつく",
+          "肩甲骨を寄せながら肘を後ろへ引き、ダンベルを腰の方向へ引く",
+          "コントロールしてゆっくり下ろし、反対側も同様に行う"
+        ]
+      },
+      "ko": {
+        "name": "원암 덤벨 로우",
+        "cues": [
+          "등을 곧게 펴고 같은 쪽 무릎과 손을 평벤치에 단단히 지지한다",
+          "견갑골을 모으며 팔꿈치를 뒤로 당겨 덤벨을 엉덩이 쪽으로 끌어 올린다",
+          "통제하며 천천히 내린 뒤 반대쪽도 반복한다"
+        ]
+      },
+      "zh": {
+        "name": "单臂哑铃划船",
+        "cues": [
+          "背部保持平直，同侧膝盖与手掌稳稳支撑在平板凳上",
+          "后缩肩胛骨并将手肘向后拉动，将哑铃拉向髋部一侧",
+          "有控制地缓慢下放，完成一侧后换边重复"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/tripod-dumbbell-row.mp4",
+      "bytes": 388954,
+      "sha256": "dd4ef7edc4516c2f2ea46427e201d234ad1ce9c80a2d16cea8452721bcaa84c9",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.5
+    }
+  },
+  {
     "id": "mb01",
     "slug": "bent-over-dumbbell-row",
     "name": "Bent-Over Dumbbell Row",
@@ -5335,6 +6254,101 @@
       "width": 1280,
       "height": 720,
       "durationSec": 6.5
+    }
+  },
+  {
+    "id": "l07",
+    "slug": "lying-cable-pullover",
+    "name": "Lying Cable Pullover",
+    "primaryMuscle": "lats",
+    "secondaryMuscles": [
+      "chest",
+      "triceps"
+    ],
+    "region": "upper",
+    "equipment": [
+      "cable",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "isolation",
+    "jointStress": [
+      "shoulder"
+    ],
+    "gear": [
+      "accessory.cable-attachment",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Lie on a flat bench with your head toward a low pulley, gripping the bar overhand",
+      "Keep arms straight and pull the bar in a smooth arc over your head toward your thighs",
+      "Pause briefly with lats engaged, then return slowly overhead under control"
+    ],
+    "translations": {
+      "de": {
+        "name": "Liegender Kabelzug-Überzug",
+        "cues": [
+          "Mit dem Kopf zum tiefen Kabelzug auf eine Flachbank legen und die Stange im Obergriff fassen",
+          "Arme gestreckt lassen und die Stange im ruhigen Bogen über den Kopf Richtung Oberschenkel ziehen",
+          "Lat kurz anspannen und die Stange kontrolliert über den Kopf zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Pullover tumbado en polea",
+        "cues": [
+          "Acuéstate en un banco plano con la cabeza hacia la polea baja y agarre prono en la barra",
+          "Mantén los brazos rectos y lleva la barra en arco sobre la cabeza hacia los muslos",
+          "Pausa con los dorsales contraídos y regresa lentamente con control"
+        ]
+      },
+      "fr": {
+        "name": "Pullover allongé à la poulie",
+        "cues": [
+          "Allongez-vous sur un banc plat, tête vers la poulie basse, barre en prise pronation",
+          "Gardez les bras tendus et tirez la barre en arc au-dessus de la tête vers les cuisses",
+          "Marquez une courte pause dorsaux contractés puis revenez lentement sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Pullover sdraiato ai cavi",
+        "cues": [
+          "Sdraiati su panca piana con la testa verso il cavo basso impugnando la barra in presa prona",
+          "Tieni le braccia distese e porta la barra ad arco sopra la testa verso le cosce",
+          "Fermati con i dorsali contratti e torna lentamente sopra la testa con controllo"
+        ]
+      },
+      "ja": {
+        "name": "ライイングケーブルプルオーバー",
+        "cues": [
+          "ロープーリー側に頭を向けてフラットベンチに仰向けになり、バーを順手で握る",
+          "腕を伸ばしたまま頭上から太もも方向へ滑らかに弧を描いて引く",
+          "広背筋を収縮させて一瞬止め、コントロールしながら頭上へ戻す"
+        ]
+      },
+      "ko": {
+        "name": "라잉 케이블 풀오버",
+        "cues": [
+          "로우 풀리 쪽으로 머리를 두고 평벤치에 누워 바를 오버핸드로 잡는다",
+          "팔을 편 상태로 머리 위에서 허벅지 방향으로 부드럽게 호를 그리며 당긴다",
+          "광배근에 힘을 주어 잠시 멈춘 뒤 통제하며 천천히 되돌린다"
+        ]
+      },
+      "zh": {
+        "name": "仰卧绳索直臂上拉",
+        "cues": [
+          "仰卧于平板凳，头部朝向低位滑轮，双手正握直杆",
+          "保持双臂伸直，将横杆呈弧线从头顶上方拉向大腿方向",
+          "收紧背阔肌稍作停顿，再有控制地缓慢放回过头位"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/lying-cable-pullover.mp4",
+      "bytes": 404632,
+      "sha256": "7f0462d4fe0e41d8fad264a8b7c2a60dad239caf9a40befd5efad960a1b2c3f2",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 8
     }
   },
   {
@@ -8002,6 +9016,194 @@
     }
   },
   {
+    "id": "q08",
+    "slug": "bulgarian-split-squat",
+    "name": "Dumbbell Bulgarian Split Squat",
+    "primaryMuscle": "quads",
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "region": "lower",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "level": "intermediate",
+    "type": "compound",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [
+      "equipment.dumbbell",
+      "equipment.bench"
+    ],
+    "cues": [
+      "Rest your back foot on a bench behind you, holding dumbbells at your sides",
+      "Lower straight down until the back knee approaches the floor beneath your hip",
+      "Drive through the front foot to stand tall without losing balance"
+    ],
+    "translations": {
+      "de": {
+        "name": "Bulgarische Kniebeugen mit Kurzhanteln",
+        "cues": [
+          "Hinteren Fuß auf einer Bank ablegen und Kurzhanteln seitlich am Körper halten",
+          "Gerade absenken, bis das hintere Knie unter der Hüfte Richtung Boden kommt",
+          "Über den vorderen Fuß kontrolliert und stabil wieder aufstehen"
+        ]
+      },
+      "es": {
+        "name": "Sentadilla búlgara con mancuernas",
+        "cues": [
+          "Apoya el pie trasero en un banco detrás de ti con mancuernas a los lados",
+          "Baja en vertical hasta que la rodilla trasera se acerque al suelo bajo la cadera",
+          "Empuja con el pie delantero para ponerte de pie manteniendo el equilibrio"
+        ]
+      },
+      "fr": {
+        "name": "Squat bulgare aux haltères",
+        "cues": [
+          "Posez le pied arrière sur un banc derrière vous, haltères le long du corps",
+          "Descendez droit jusqu'à approcher le genou arrière du sol sous la hanche",
+          "Poussez dans le pied avant pour remonter en gardant l'équilibre"
+        ]
+      },
+      "it": {
+        "name": "Squat bulgaro con manubri",
+        "cues": [
+          "Appoggia il piede posteriore su una panca dietro di te tenendo i manubri ai fianchi",
+          "Scendi in verticale finché il ginocchio posteriore sfiora il pavimento sotto l'anca",
+          "Spingi con il piede anteriore per risalire mantenendo l'equilibrio"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルブルガリアンスクワット",
+        "cues": [
+          "両手にダンベルを持ち、後ろ足の甲をベンチに乗せて構える",
+          "後ろ膝が腰の真下で床に近づくまで真っ直ぐしゃがむ",
+          "バランスを保ちながら前足で床を押して立ち上がる"
+        ]
+      },
+      "ko": {
+        "name": "덤벨 불가리안 스플릿 스쿼트",
+        "cues": [
+          "양옆에 덤벨을 들고 뒤쪽 발을 뒤 벤치에 올려 스플릿 스탠스를 잡는다",
+          "뒤 무릎이 골반 아래 바닥에 가까워질 때까지 수직으로 내려간다",
+          "균형을 유지하며 앞발로 밀어 힘차게 일어선다"
+        ]
+      },
+      "zh": {
+        "name": "哑铃保加利亚分腿蹲",
+        "cues": [
+          "双手持哑铃垂于体侧，后脚脚背搭在身后训练凳上",
+          "垂直向下蹲至后膝在髋部正下方接近地面",
+          "前脚稳稳发力蹬起站直，全程保持身体平衡"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/bulgarian-split-squat.mp4",
+      "bytes": 411600,
+      "sha256": "fa41dcfd526d919426e7594e1d8ee9631cfe1b1581dcfd2e19e18ac37245f888",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 5.5
+    }
+  },
+  {
+    "id": "q09",
+    "slug": "dumbbell-walking-lunge",
+    "name": "Dumbbell Walking Lunge",
+    "primaryMuscle": "quads",
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "region": "lower",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "advanced",
+    "type": "compound",
+    "jointStress": [
+      "knee"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Hold dumbbells at your sides and step forward into a long, controlled stride",
+      "Bend both knees together until the back knee lightly touches or nears the floor",
+      "Drive through the front foot to stand tall and step smoothly into the next leg"
+    ],
+    "translations": {
+      "de": {
+        "name": "Gehende Ausfallschritte mit Kurzhanteln",
+        "cues": [
+          "Kurzhanteln seitlich halten und einen weiten, kontrollierten Schritt nach vorn machen",
+          "Beide Knie gleichzeitig beugen, bis das hintere Knie den Boden fast berührt",
+          "Über den vorderen Fuß aufrichten und flüssig mit dem anderen Bein weiterschreiten"
+        ]
+      },
+      "es": {
+        "name": "Zancadas caminando con mancuernas",
+        "cues": [
+          "Sujeta las mancuernas a los lados y da una zancada larga y controlada al frente",
+          "Flexiona ambas rodillas hasta que la rodilla trasera toque o roce el suelo",
+          "Empuja con el pie delantero para levantarte y avanzar con la otra pierna"
+        ]
+      },
+      "fr": {
+        "name": "Fentes marchées aux haltères",
+        "cues": [
+          "Haltères le long du corps, avancez d'un grand pas contrôlé",
+          "Fléchissez les deux genoux jusqu'à effleurer le sol avec le genou arrière",
+          "Poussez dans le pied avant pour vous redresser et enchaîner sur l'autre jambe"
+        ]
+      },
+      "it": {
+        "name": "Affondi in camminata con manubri",
+        "cues": [
+          "Tieni i manubri ai fianchi e fai un passo ampio e controllato in avanti",
+          "Piega entrambe le ginocchia finché il ginocchio posteriore sfiora il pavimento",
+          "Spingi sul piede anteriore per rialzarti e proseguire con l'altra gamba"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルウォーキングランジ",
+        "cues": [
+          "体の横にダンベルを持ち、大きくコントロールして前へ踏み出す",
+          "後ろ膝が床に軽く触れるか近づくまで両膝を同時に曲げる",
+          "前足で押し上げて立ち上がり、滑らかに反対の脚へ踏み出す"
+        ]
+      },
+      "ko": {
+        "name": "덤벨 워킹 런지",
+        "cues": [
+          "양옆에 덤벨을 들고 앞으로 넓고 안정적으로 한 발 내딛는다",
+          "뒤 무릎이 바닥에 가볍게 닿을 때까지 양 무릎을 함께 굽힌다",
+          "앞발로 밀어 일어나며 반대쪽 다리로 부드럽게 걸어 나간다"
+        ]
+      },
+      "zh": {
+        "name": "哑铃行进箭步蹲",
+        "cues": [
+          "双手持哑铃垂于体侧，向前迈出稳健的一大步",
+          "双膝同步弯曲下蹲至后膝轻触或接近地面",
+          "前脚发力蹬起站直，顺畅迈出另一侧继续前行"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-walking-lunge.mp4",
+      "bytes": 1015919,
+      "sha256": "81fe03943392ad354e34973107285a8d5077979eb0c9598baf7e0d5c1a771c06",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 12.7
+    }
+  },
+  {
     "id": "h01",
     "slug": "stiff-leg-deadlift",
     "name": "Stiff-Leg Deadlift",
@@ -8636,6 +9838,99 @@
       "width": 1280,
       "height": 720,
       "durationSec": 6.5
+    }
+  },
+  {
+    "id": "h08",
+    "slug": "dumbbell-stiff-leg-deadlift",
+    "name": "Dumbbell Romanian Deadlift",
+    "primaryMuscle": "hamstrings",
+    "secondaryMuscles": [
+      "glutes",
+      "lowerBack"
+    ],
+    "region": "lower",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Stand shoulder-width with dumbbells in front of the thighs, chest tall and knees soft",
+      "Push your hips back and lower the dumbbells close along your legs until hamstrings stretch",
+      "Drive your hips forward to stand upright while keeping the back flat"
+    ],
+    "translations": {
+      "de": {
+        "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+        "cues": [
+          "Schulterbreit stehen, Hanteln vor den Oberschenkeln, Brust stolz und Knie weich",
+          "Hüfte nach hinten schieben und Hanteln eng an den Beinen absenken, bis die Rückseite dehnt",
+          "Hüfte mit geradem Rücken nach vorn drücken und wieder aufrecht stehen"
+        ]
+      },
+      "es": {
+        "name": "Peso muerto rumano con mancuernas",
+        "cues": [
+          "Pies al ancho de hombros, mancuernas frente a los muslos, pecho alto y rodillas suaves",
+          "Empuja las caderas atrás bajando las mancuernas pegadas a las piernas hasta estirar femorales",
+          "Lleva las caderas al frente para erguirte manteniendo la espalda recta"
+        ]
+      },
+      "fr": {
+        "name": "Soulevé de terre roumain aux haltères",
+        "cues": [
+          "Pieds largeur d'épaules, haltères devant les cuisses, poitrine haute et genoux souples",
+          "Poussez les hanches en arrière en glissant les haltères le long des jambes jusqu'à l'étirement",
+          "Ramenez les hanches vers l'avant pour vous redresser en gardant le dos plat"
+        ]
+      },
+      "it": {
+        "name": "Stacco rumeno con manubri",
+        "cues": [
+          "Piedi larghezza spalle, manubri davanti alle cosce, petto alto e ginocchia morbide",
+          "Spingi i fianchi indietro facendo scorrere i manubri lungo le gambe fino allo stretch",
+          "Spingi le anche in avanti per tornare dritto mantenendo la schiena piatta"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルルーマニアンデッドリフト",
+        "cues": [
+          "足を肩幅に開いて太ももの前でダンベルを持ち、胸を張って膝を軽く緩める",
+          "ハムストリングスの伸びを感じるまでお尻を後ろへ引きながら脚に沿って下ろす",
+          "背中を真っ直ぐ保ったまま股関節を前に押し出して立ち上がる"
+        ]
+      },
+      "ko": {
+        "name": "덤벨 루마니안 데드리프트",
+        "cues": [
+          "어깨너비로 서서 허벅지 앞에 덤벨을 들고 가슴을 세우며 무릎을 살짝 굽힌다",
+          "햄스트링이 늘어날 때까지 엉덩이를 뒤로 빼며 덤벨을 다리를 따라 내린다",
+          "등을 평평하게 유지한 채 엉덩이를 앞으로 밀어 일어난다"
+        ]
+      },
+      "zh": {
+        "name": "哑铃罗马尼亚硬拉",
+        "cues": [
+          "双脚与肩同宽站立，哑铃置于大腿前侧，挺胸且双膝微屈",
+          "臀部向后推，哑铃紧贴双腿下放至腘绳肌产生明显拉伸感",
+          "保持背部平直，向前顶髋发力站直还原"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-stiff-leg-deadlift.mp4",
+      "bytes": 320014,
+      "sha256": "4aff17d2508ffb3588ae8e37f2531d68a2be776f96d690a3781aea74fa14eec0",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 8.3
     }
   },
   {

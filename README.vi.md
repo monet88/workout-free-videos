@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**127 video bài tập gym lặp liền miễn phí, kèm dữ liệu có cấu trúc, dùng ngay cho mọi app thể hình.**
+**141 video bài tập gym lặp liền miễn phí, kèm dữ liệu có cấu trúc, dùng ngay cho mọi app thể hình.**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-127-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**Xem demo**](https://galaxy-fitness.com/) ·
@@ -25,11 +25,11 @@
 
 ## ✨ Tính năng
 
-- **127 bài tập**: sức mạnh, linh hoạt và phục hồi, bao phủ 28 nhóm cơ
-- **Video tối ưu cho web**: MP4 H.264 1280×720, lặp liền 3–11 giây, không tiếng, `faststart` nên vừa tải vừa phát
+- **141 bài tập**: sức mạnh, linh hoạt và phục hồi, bao phủ 28 nhóm cơ
+- **Video tối ưu cho web**: MP4 H.264 1280×720, lặp liền 3–13 giây, không tiếng, `faststart` nên vừa tải vừa phát
 - **Dữ liệu có cấu trúc**: JSON + CSV gồm nhóm cơ, dụng cụ, cấp độ, khớp cần lưu ý và 3 gợi ý kỹ thuật cho mỗi bài
 - **8 ngôn ngữ**: tên bài và gợi ý kỹ thuật bằng tiếng Anh, Đức, Tây Ban Nha, Pháp, Ý, Nhật, Hàn, Trung (tên nhóm cơ và dụng cụ có thêm tiếng Việt)
-- **Nhẹ**: tổng cộng ~54 MB, kèm checksum SHA-256
+- **Nhẹ**: tổng cộng ~59 MB, kèm checksum SHA-256
 - **Public domain**: dùng ở bất cứ đâu, kể cả app thương mại, không cần ghi nguồn
 
 Đây chính là các clip dùng trong app lên lịch tập GymPlan, được chia sẻ cho cộng đồng.
@@ -126,7 +126,7 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 ## 🗂 Danh sách bài tập
 
 <details>
-<summary><b>Xem đủ 127 bài tập</b></summary>
+<summary><b>Xem đủ 141 bài tập</b></summary>
 
 | Slug | Bài tập | Nhóm cơ | Dụng cụ | Cấp độ | Độ dài |
 |---|---|---|---|---|---|
@@ -137,12 +137,17 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`barbell-bench-press`](media/video/barbell-bench-press.mp4) | Barbell Bench Press | Ngực | Tạ đòn & giá, Ghế tập | Trung bình | 5.7s |
 | [`push-up`](media/video/push-up.mp4) | Push-Up | Ngực | Không dụng cụ | Cơ bản | 6.7s |
 | [`pec-dec`](media/video/pec-dec.mp4) | Pec Deck Fly | Ngực | Máy tập | Cơ bản | 4.3s |
+| [`dumbbell-flys`](media/video/dumbbell-flys.mp4) | Dumbbell Fly | Ngực | Tạ đơn, Ghế tập | Cơ bản | 5s |
+| [`incline-dumbbell-bench-press`](media/video/incline-dumbbell-bench-press.mp4) | Incline Dumbbell Bench Press | Ngực | Tạ đơn, Ghế tập | Cơ bản | 5s |
+| [`cable-crossovers-bent-over`](media/video/cable-crossovers-bent-over.mp4) | Cable Crossover | Ngực | Máy cáp | Cơ bản | 4.2s |
 | [`military-press`](media/video/military-press.mp4) | Overhead Press | Vai | Tạ đòn & giá | Trung bình | 8s |
 | [`dumbbell-lateral-raise`](media/video/dumbbell-lateral-raise.mp4) | Dumbbell Lateral Raise | Vai | Tạ đơn | Cơ bản | 6.8s |
 | [`bent-over-low-pulley-rear-delt-fly`](media/video/bent-over-low-pulley-rear-delt-fly.mp4) | Cable Rear Delt Fly | Vai | Máy cáp | Trung bình | 8s |
 | [`seated-arnold-press`](media/video/seated-arnold-press.mp4) | Seated Arnold Press | Vai | Tạ đơn, Ghế tập | Trung bình | 6.5s |
 | [`cable-face-pull`](media/video/cable-face-pull.mp4) | Cable Face Pull | Vai | Máy cáp | Cơ bản | 6.5s |
 | [`dumbbell-front-raise`](media/video/dumbbell-front-raise.mp4) | Dumbbell Front Raise | Vai | Tạ đơn | Cơ bản | 4.3s |
+| [`two-arm-cable-lateral-raise`](media/video/two-arm-cable-lateral-raise.mp4) | Cable Lateral Raise | Vai | Máy cáp | Cơ bản | 4s |
+| [`seated-dumbbell-press`](media/video/seated-dumbbell-press.mp4) | Seated Dumbbell Shoulder Press | Vai | Tạ đơn, Ghế tập | Cơ bản | 4.5s |
 | [`machine-reverse-fly`](media/video/machine-reverse-fly.mp4) | Machine Reverse Fly | Vai sau | Máy tập | Cơ bản | 7.7s |
 | [`bent-over-dumbbell-reverse-fly`](media/video/bent-over-dumbbell-reverse-fly.mp4) | Bent-Over Dumbbell Reverse Fly | Vai sau | Tạ đơn | Cơ bản | 4.5s |
 | [`dumbbell-reverse-fly-on-incline-bench`](media/video/dumbbell-reverse-fly-on-incline-bench.mp4) | Incline Dumbbell Reverse Fly | Vai sau | Tạ đơn, Ghế tập | Cơ bản | 4.8s |
@@ -155,12 +160,16 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`cable-tricep-extension-with-v-bar`](media/video/cable-tricep-extension-with-v-bar.mp4) | V-Bar Tricep Pushdown | Tay sau | Máy cáp | Cơ bản | 7.7s |
 | [`two-arm-dumbbell-extension`](media/video/two-arm-dumbbell-extension.mp4) | Seated Overhead Dumbbell Extension | Tay sau | Tạ đơn, Ghế tập | Cơ bản | 4.3s |
 | [`tricep-bench-dip`](media/video/tricep-bench-dip.mp4) | Bench Dip | Tay sau | Ghế tập | Cơ bản | 4.3s |
+| [`one-arm-cable-extension`](media/video/one-arm-cable-extension.mp4) | Single-Arm Cable Tricep Extension | Tay sau | Máy cáp | Cơ bản | 4.8s |
+| [`tricep-kickback`](media/video/tricep-kickback.mp4) | Dumbbell Tricep Kickback | Tay sau | Tạ đơn, Ghế tập | Cơ bản | 4.8s |
 | [`standing-barbell-curl`](media/video/standing-barbell-curl.mp4) | Standing Barbell Curl | Tay trước | Tạ đòn & giá | Cơ bản | 8s |
 | [`incline-dumbbell-curl`](media/video/incline-dumbbell-curl.mp4) | Incline Dumbbell Curl | Tay trước | Tạ đơn, Ghế tập | Trung bình | 8s |
 | [`dumbbell-hammer-preacher-curl`](media/video/dumbbell-hammer-preacher-curl.mp4) | Hammer Preacher Curl | Tay trước | Tạ đơn, Ghế tập | Trung bình | 7.7s |
 | [`standing-hammer-curl`](media/video/standing-hammer-curl.mp4) | Standing Hammer Curl | Tay trước | Tạ đơn | Cơ bản | 5s |
 | [`ez-bar-preacher-curl`](media/video/ez-bar-preacher-curl.mp4) | EZ Bar Preacher Curl | Tay trước | Đòn EZ, Ghế tập | Cơ bản | 4.5s |
 | [`cable-curl`](media/video/cable-curl.mp4) | Standing Cable Curl | Tay trước | Máy cáp | Cơ bản | 4.2s |
+| [`alternating-standing-dumbbell-curl`](media/video/alternating-standing-dumbbell-curl.mp4) | Alternating Dumbbell Curl | Tay trước | Tạ đơn | Cơ bản | 4.8s |
+| [`concentration-curl`](media/video/concentration-curl.mp4) | Concentration Curl | Tay trước | Tạ đơn, Ghế tập | Cơ bản | 4.5s |
 | [`seated-barbell-wrist-curl`](media/video/seated-barbell-wrist-curl.mp4) | Seated Wrist Curl | Cẳng tay | Tạ đòn & giá, Ghế tập | Cơ bản | 8s |
 | [`reverse-grip-barbell-curl`](media/video/reverse-grip-barbell-curl.mp4) | Reverse-Grip EZ Curl | Cẳng tay | Đòn EZ | Trung bình | 8s |
 | [`plate-pinch-carry`](media/video/plate-pinch-carry.mp4) | Plate Pinch Carry | Cẳng tay | Bánh tạ | Cơ bản | 8s |
@@ -179,6 +188,7 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`chest-supported-dumbbell-row`](media/video/chest-supported-dumbbell-row.mp4) | Chest-Supported Dumbbell Row | Lưng trên | Tạ đơn, Ghế tập | Cơ bản | 5.7s |
 | [`high-inverted-row`](media/video/high-inverted-row.mp4) | Inverted Row | Lưng trên | Tạ đòn & giá | Cơ bản | 4.8s |
 | [`pendlay-row`](media/video/pendlay-row.mp4) | Pendlay Row | Lưng trên | Tạ đòn & giá | Trung bình | 4.5s |
+| [`tripod-dumbbell-row`](media/video/tripod-dumbbell-row.mp4) | Single-Arm Dumbbell Row | Lưng trên | Tạ đơn, Ghế tập | Cơ bản | 6.5s |
 | [`bent-over-dumbbell-row`](media/video/bent-over-dumbbell-row.mp4) | Bent-Over Dumbbell Row | Lưng giữa | Tạ đơn | Cơ bản | 6s |
 | [`machine-row`](media/video/machine-row.mp4) | Seated Machine Row | Lưng giữa | Máy tập | Cơ bản | 9.3s |
 | [`seated-high-cable-row`](media/video/seated-high-cable-row.mp4) | Seated High Cable Row | Lưng giữa | Máy cáp, Ghế tập | Cơ bản | 6.8s |
@@ -188,6 +198,7 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`chin-up`](media/video/chin-up.mp4) | Chin-Up | Xô | Xà đơn | Cơ bản | 4.7s |
 | [`v-bar-pull-down`](media/video/v-bar-pull-down.mp4) | V-Bar Lat Pulldown | Xô | Máy cáp | Cơ bản | 6.5s |
 | [`reverse-grip-lat-pull-down`](media/video/reverse-grip-lat-pull-down.mp4) | Underhand Lat Pulldown | Xô | Máy cáp | Cơ bản | 6.5s |
+| [`lying-cable-pullover`](media/video/lying-cable-pullover.mp4) | Lying Cable Pullover | Xô | Máy cáp, Ghế tập | Trung bình | 8s |
 | [`superman`](media/video/superman.mp4) | Superman | Lưng dưới | Không dụng cụ | Cơ bản | 8s |
 | [`smith-machine-deadlift`](media/video/smith-machine-deadlift.mp4) | Smith Machine Deadlift | Lưng dưới | Máy tập | Trung bình | 7.7s |
 | [`90-90-hip-crossover`](media/video/90-90-hip-crossover.mp4) | 90/90 Hip Crossover | Lưng dưới | Không dụng cụ | Cơ bản | 4.5s |
@@ -217,6 +228,8 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`front-squat`](media/video/front-squat.mp4) | Barbell Front Squat | Đùi trước | Tạ đòn & giá | Trung bình | 6.8s |
 | [`leg-extension`](media/video/leg-extension.mp4) | Leg Extension | Đùi trước | Máy tập | Cơ bản | 5s |
 | [`dumbbell-goblet-squat`](media/video/dumbbell-goblet-squat.mp4) | Dumbbell Goblet Squat | Đùi trước | Tạ đơn | Cơ bản | 4.2s |
+| [`bulgarian-split-squat`](media/video/bulgarian-split-squat.mp4) | Dumbbell Bulgarian Split Squat | Đùi trước | Tạ đơn, Ghế tập | Trung bình | 5.5s |
+| [`dumbbell-walking-lunge`](media/video/dumbbell-walking-lunge.mp4) | Dumbbell Walking Lunge | Đùi trước | Tạ đơn | Nâng cao | 12.7s |
 | [`stiff-leg-deadlift`](media/video/stiff-leg-deadlift.mp4) | Stiff-Leg Deadlift | Đùi sau | Tạ đòn & giá | Trung bình | 8s |
 | [`seated-leg-curl`](media/video/seated-leg-curl.mp4) | Seated Leg Curl | Đùi sau | Máy tập | Cơ bản | 6.8s |
 | [`exercise-ball-leg-curl`](media/video/exercise-ball-leg-curl.mp4) | Stability Ball Leg Curl | Đùi sau | Bóng tập | Cơ bản | 8s |
@@ -224,6 +237,7 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`deadlifts`](media/video/deadlifts.mp4) | Barbell Deadlift | Đùi sau | Tạ đòn & giá | Trung bình | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | Lying Leg Curl | Đùi sau | Máy tập | Cơ bản | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | Glute-Ham Raise | Đùi sau | Máy tập | Trung bình | 6.5s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Dumbbell Romanian Deadlift | Đùi sau | Tạ đơn | Cơ bản | 8.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | Hip Adduction Machine | Đùi trong | Máy tập | Cơ bản | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | Lateral Lunge with Reach | Đùi trong | Không dụng cụ | Cơ bản | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | Deep Squat Pry | Đùi trong | Không dụng cụ | Cơ bản | 8s |

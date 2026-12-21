@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**127 个免费的无缝循环健身动作视频，附带结构化数据，可直接用于任何健身 App。**
+**141 个免费的无缝循环健身动作视频，附带结构化数据，可直接用于任何健身 App。**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-127-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**在线演示**](https://galaxy-fitness.com/) ·
@@ -25,11 +25,11 @@
 
 ## ✨ 功能特性
 
-- **127 个动作**：涵盖力量、灵活性与恢复训练，覆盖 28 个肌群
-- **为 Web 优化的视频**：1280×720 H.264 MP4，3–11 秒无缝循环，无音轨，启用 `faststart`，边下载边播放
+- **141 个动作**：涵盖力量、灵活性与恢复训练，覆盖 28 个肌群
+- **为 Web 优化的视频**：1280×720 H.264 MP4，3–13 秒无缝循环，无音轨，启用 `faststart`，边下载边播放
 - **结构化数据**：JSON + CSV，每个动作包含目标肌群、器械、难度、关节压力以及 3 条动作要点
 - **8 种语言**：动作名称和要点提供英语、德语、西班牙语、法语、意大利语、日语、韩语和简体中文版本（肌群与器械名称另有越南语）
-- **轻量**：全部文件约 54 MB，附 SHA-256 校验和
+- **轻量**：全部文件约 59 MB，附 SHA-256 校验和
 - **公有领域**：可用于任何场景，包括商业 App，无需署名
 
 这些视频片段与 GymPlan 训练计划 App 中使用的完全相同，现开放给社区使用。
@@ -126,7 +126,7 @@ index.html               可浏览的视频库页面，本地直接打开
 ## 🗂 动作列表
 
 <details>
-<summary><b>查看全部 127 个动作</b></summary>
+<summary><b>查看全部 141 个动作</b></summary>
 
 | Slug | 动作 | 肌群 | 器械 | 难度 | 时长 |
 |---|---|---|---|---|---|
@@ -137,12 +137,17 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`barbell-bench-press`](media/video/barbell-bench-press.mp4) | 杠铃平板卧推 | 胸部 | 杠铃、训练凳 | 中级 | 5.7s |
 | [`push-up`](media/video/push-up.mp4) | 俯卧撑 | 胸部 | 自重 | 初级 | 6.7s |
 | [`pec-dec`](media/video/pec-dec.mp4) | 蝴蝶机夹胸 | 胸部 | 固定器械 | 初级 | 4.3s |
+| [`dumbbell-flys`](media/video/dumbbell-flys.mp4) | 平板哑铃飞鸟 | 胸部 | 哑铃、训练凳 | 初级 | 5s |
+| [`incline-dumbbell-bench-press`](media/video/incline-dumbbell-bench-press.mp4) | 上斜哑铃卧推 | 胸部 | 哑铃、训练凳 | 初级 | 5s |
+| [`cable-crossovers-bent-over`](media/video/cable-crossovers-bent-over.mp4) | 高位绳索夹胸 | 胸部 | 龙门架 | 初级 | 4.2s |
 | [`military-press`](media/video/military-press.mp4) | 站姿杠铃推举 | 肩部 | 杠铃 | 中级 | 8s |
 | [`dumbbell-lateral-raise`](media/video/dumbbell-lateral-raise.mp4) | 哑铃侧平举 | 肩部 | 哑铃 | 初级 | 6.8s |
 | [`bent-over-low-pulley-rear-delt-fly`](media/video/bent-over-low-pulley-rear-delt-fly.mp4) | 俯身低位绳索反向飞鸟 | 肩部 | 龙门架 | 中级 | 8s |
 | [`seated-arnold-press`](media/video/seated-arnold-press.mp4) | 坐姿阿诺德推举 | 肩部 | 哑铃、训练凳 | 中级 | 6.5s |
 | [`cable-face-pull`](media/video/cable-face-pull.mp4) | 绳索面拉 | 肩部 | 龙门架 | 初级 | 6.5s |
 | [`dumbbell-front-raise`](media/video/dumbbell-front-raise.mp4) | 哑铃前平举 | 肩部 | 哑铃 | 初级 | 4.3s |
+| [`two-arm-cable-lateral-raise`](media/video/two-arm-cable-lateral-raise.mp4) | 绳索侧平举 | 肩部 | 龙门架 | 初级 | 4s |
+| [`seated-dumbbell-press`](media/video/seated-dumbbell-press.mp4) | 坐姿哑铃推举 | 肩部 | 哑铃、训练凳 | 初级 | 4.5s |
 | [`machine-reverse-fly`](media/video/machine-reverse-fly.mp4) | 器械反向飞鸟 | 三角肌后束 | 固定器械 | 初级 | 7.7s |
 | [`bent-over-dumbbell-reverse-fly`](media/video/bent-over-dumbbell-reverse-fly.mp4) | 俯身哑铃反向飞鸟 | 三角肌后束 | 哑铃 | 初级 | 4.5s |
 | [`dumbbell-reverse-fly-on-incline-bench`](media/video/dumbbell-reverse-fly-on-incline-bench.mp4) | 上斜凳俯卧哑铃反向飞鸟 | 三角肌后束 | 哑铃、训练凳 | 初级 | 4.8s |
@@ -155,12 +160,16 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`cable-tricep-extension-with-v-bar`](media/video/cable-tricep-extension-with-v-bar.mp4) | V把绳索三头下压 | 肱三头肌 | 龙门架 | 初级 | 7.7s |
 | [`two-arm-dumbbell-extension`](media/video/two-arm-dumbbell-extension.mp4) | 坐姿双手颈后哑铃臂屈伸 | 肱三头肌 | 哑铃、训练凳 | 初级 | 4.3s |
 | [`tricep-bench-dip`](media/video/tricep-bench-dip.mp4) | 凳上反屈伸 | 肱三头肌 | 训练凳 | 初级 | 4.3s |
+| [`one-arm-cable-extension`](media/video/one-arm-cable-extension.mp4) | 单臂绳索三头下压 | 肱三头肌 | 龙门架 | 初级 | 4.8s |
+| [`tricep-kickback`](media/video/tricep-kickback.mp4) | 哑铃俯身臂屈伸 | 肱三头肌 | 哑铃、训练凳 | 初级 | 4.8s |
 | [`standing-barbell-curl`](media/video/standing-barbell-curl.mp4) | 站姿杠铃弯举 | 肱二头肌 | 杠铃 | 初级 | 8s |
 | [`incline-dumbbell-curl`](media/video/incline-dumbbell-curl.mp4) | 上斜哑铃弯举 | 肱二头肌 | 哑铃、训练凳 | 中级 | 8s |
 | [`dumbbell-hammer-preacher-curl`](media/video/dumbbell-hammer-preacher-curl.mp4) | 牧师凳锤式弯举 | 肱二头肌 | 哑铃、训练凳 | 中级 | 7.7s |
 | [`standing-hammer-curl`](media/video/standing-hammer-curl.mp4) | 站姿锤式弯举 | 肱二头肌 | 哑铃 | 初级 | 5s |
 | [`ez-bar-preacher-curl`](media/video/ez-bar-preacher-curl.mp4) | 曲杆牧师凳弯举 | 肱二头肌 | 曲杆、训练凳 | 初级 | 4.5s |
 | [`cable-curl`](media/video/cable-curl.mp4) | 站姿绳索弯举 | 肱二头肌 | 龙门架 | 初级 | 4.2s |
+| [`alternating-standing-dumbbell-curl`](media/video/alternating-standing-dumbbell-curl.mp4) | 站姿交替哑铃弯举 | 肱二头肌 | 哑铃 | 初级 | 4.8s |
+| [`concentration-curl`](media/video/concentration-curl.mp4) | 集中弯举 | 肱二头肌 | 哑铃、训练凳 | 初级 | 4.5s |
 | [`seated-barbell-wrist-curl`](media/video/seated-barbell-wrist-curl.mp4) | 坐姿杠铃腕弯举 | 前臂 | 杠铃、训练凳 | 初级 | 8s |
 | [`reverse-grip-barbell-curl`](media/video/reverse-grip-barbell-curl.mp4) | 曲杆反握弯举 | 前臂 | 曲杆 | 中级 | 8s |
 | [`plate-pinch-carry`](media/video/plate-pinch-carry.mp4) | 捏片行走 | 前臂 | 杠铃片 | 初级 | 8s |
@@ -179,6 +188,7 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`chest-supported-dumbbell-row`](media/video/chest-supported-dumbbell-row.mp4) | 胸托上斜哑铃划船 | 上背部 | 哑铃、训练凳 | 初级 | 5.7s |
 | [`high-inverted-row`](media/video/high-inverted-row.mp4) | 反向划船 | 上背部 | 杠铃 | 初级 | 4.8s |
 | [`pendlay-row`](media/video/pendlay-row.mp4) | 潘德勒划船 | 上背部 | 杠铃 | 中级 | 4.5s |
+| [`tripod-dumbbell-row`](media/video/tripod-dumbbell-row.mp4) | 单臂哑铃划船 | 上背部 | 哑铃、训练凳 | 初级 | 6.5s |
 | [`bent-over-dumbbell-row`](media/video/bent-over-dumbbell-row.mp4) | 俯身哑铃划船 | 中背部 | 哑铃 | 初级 | 6s |
 | [`machine-row`](media/video/machine-row.mp4) | 坐姿器械划船 | 中背部 | 固定器械 | 初级 | 9.3s |
 | [`seated-high-cable-row`](media/video/seated-high-cable-row.mp4) | 坐姿高位绳索划船 | 中背部 | 龙门架、训练凳 | 初级 | 6.8s |
@@ -188,6 +198,7 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`chin-up`](media/video/chin-up.mp4) | 反手引体向上 | 背阔肌 | 单杠 | 初级 | 4.7s |
 | [`v-bar-pull-down`](media/video/v-bar-pull-down.mp4) | V把高位下拉 | 背阔肌 | 龙门架 | 初级 | 6.5s |
 | [`reverse-grip-lat-pull-down`](media/video/reverse-grip-lat-pull-down.mp4) | 反手高位下拉 | 背阔肌 | 龙门架 | 初级 | 6.5s |
+| [`lying-cable-pullover`](media/video/lying-cable-pullover.mp4) | 仰卧绳索直臂上拉 | 背阔肌 | 龙门架、训练凳 | 中级 | 8s |
 | [`superman`](media/video/superman.mp4) | 超人式背伸 | 下背部 | 自重 | 初级 | 8s |
 | [`smith-machine-deadlift`](media/video/smith-machine-deadlift.mp4) | 史密斯机硬拉 | 下背部 | 固定器械 | 中级 | 7.7s |
 | [`90-90-hip-crossover`](media/video/90-90-hip-crossover.mp4) | 仰卧90/90髋部旋转 | 下背部 | 自重 | 初级 | 4.5s |
@@ -217,6 +228,8 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`front-squat`](media/video/front-squat.mp4) | 杠铃颈前深蹲 | 股四头肌 | 杠铃 | 中级 | 6.8s |
 | [`leg-extension`](media/video/leg-extension.mp4) | 坐姿腿屈伸 | 股四头肌 | 固定器械 | 初级 | 5s |
 | [`dumbbell-goblet-squat`](media/video/dumbbell-goblet-squat.mp4) | 哑铃高脚杯深蹲 | 股四头肌 | 哑铃 | 初级 | 4.2s |
+| [`bulgarian-split-squat`](media/video/bulgarian-split-squat.mp4) | 哑铃保加利亚分腿蹲 | 股四头肌 | 哑铃、训练凳 | 中级 | 5.5s |
+| [`dumbbell-walking-lunge`](media/video/dumbbell-walking-lunge.mp4) | 哑铃行进箭步蹲 | 股四头肌 | 哑铃 | 高级 | 12.7s |
 | [`stiff-leg-deadlift`](media/video/stiff-leg-deadlift.mp4) | 直腿硬拉 | 腘绳肌 | 杠铃 | 中级 | 8s |
 | [`seated-leg-curl`](media/video/seated-leg-curl.mp4) | 坐姿腿弯举 | 腘绳肌 | 固定器械 | 初级 | 6.8s |
 | [`exercise-ball-leg-curl`](media/video/exercise-ball-leg-curl.mp4) | 瑞士球仰卧腿弯举 | 腘绳肌 | 瑞士球 | 初级 | 8s |
@@ -224,6 +237,7 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`deadlifts`](media/video/deadlifts.mp4) | 杠铃硬拉 | 腘绳肌 | 杠铃 | 中级 | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | 俯卧腿弯举 | 腘绳肌 | 固定器械 | 初级 | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | 臀腿挺身（GHR） | 腘绳肌 | 固定器械 | 中级 | 6.5s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | 哑铃罗马尼亚硬拉 | 腘绳肌 | 哑铃 | 初级 | 8.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | 坐姿髋内收机 | 内收肌 | 固定器械 | 初级 | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | 交替侧弓步上举 | 内收肌 | 自重 | 初级 | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | 深蹲开髋撑膝 | 内收肌 | 自重 | 初级 | 8s |
