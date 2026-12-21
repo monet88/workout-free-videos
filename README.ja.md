@@ -118,6 +118,9 @@ index.html               閲覧用ギャラリー、ローカルで開けます
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist: その関節が痛む場合は避ける
   "gear": ["equipment.dumbbell", "accessory.gloves"], // あると便利な製品、"<group>.<item>"
   "cues": ["Press from mid-chest ...", "...", "..."],
+  "overview": "A close variation of the barbell bench press ...",
+  "instructions": ["Lift the dumbbells from the floor ...", "..."],
+  "tips": ["Stop just short of locking your elbows ...", "..."],
   "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }

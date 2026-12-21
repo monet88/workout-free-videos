@@ -118,6 +118,9 @@ index.html               galería navegable, ábrela en local
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist: evítalo si esa articulación duele
   "gear": ["equipment.dumbbell", "accessory.gloves"], // productos útiles, "<grupo>.<artículo>"
   "cues": ["Press from mid-chest ...", "...", "..."],
+  "overview": "A close variation of the barbell bench press ...",
+  "instructions": ["Lift the dumbbells from the floor ...", "..."],
+  "tips": ["Stop just short of locking your elbows ...", "..."],
   "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }

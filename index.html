@@ -28,6 +28,11 @@
   .tag { font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
   .tag.lvl { color: var(--accent); border-color: currentColor; }
   ol { margin: 0; padding-inline-start: 18px; font-size: 13px; }
+  details { margin: 8px 0 4px; font-size: 12.5px; color: var(--muted); }
+  details summary { cursor: pointer; color: var(--accent); font-weight: 500; }
+  details p { margin: 6px 0; color: var(--fg); }
+  details h3 { margin: 8px 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  details ul, details ol { margin: 0; padding-inline-start: 18px; color: var(--fg); font-size: 12.5px; }
   code { font-size: 12px; color: var(--muted); }
   footer { max-width: 1200px; margin: 0 auto; padding: 24px 16px 40px; color: var(--muted); font-size: 13px; }
   a { color: var(--accent); }
@@ -96,6 +101,14 @@
             ${e.equipment.map((q) => `<span class="tag">${esc(equipment[q].label.en)}</span>`).join('')}
           </div>
           <ol>${t.cues.map((c) => `<li>${esc(c)}</li>`).join('')}</ol>
+          <details>
+            <summary>Overview, instructions &amp; tips</summary>
+            <p>${esc(e.overview)}</p>
+            <h3>Instructions</h3>
+            <ol>${e.instructions.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+            <h3>Tips</h3>
+            <ul>${e.tips.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+          </details>
           <code>${e.slug}</code>
         </div>
       </article>`;

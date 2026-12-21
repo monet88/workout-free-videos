@@ -118,6 +118,9 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist: bỏ qua nếu khớp đó đang đau
   "gear": ["equipment.dumbbell", "accessory.gloves"], // sản phẩm hữu ích, "<nhóm>.<món>"
   "cues": ["Press from mid-chest ...", "...", "..."],
+  "overview": "A close variation of the barbell bench press ...",
+  "instructions": ["Lift the dumbbells from the floor ...", "..."],
+  "tips": ["Stop just short of locking your elbows ...", "..."],
   "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }

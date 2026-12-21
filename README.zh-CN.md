@@ -118,6 +118,9 @@ index.html               可浏览的视频库页面，本地直接打开
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist：若该关节疼痛请跳过
   "gear": ["equipment.dumbbell", "accessory.gloves"], // 推荐装备，格式为 "<group>.<item>"
   "cues": ["Press from mid-chest ...", "...", "..."],
+  "overview": "A close variation of the barbell bench press ...",
+  "instructions": ["Lift the dumbbells from the floor ...", "..."],
+  "tips": ["Stop just short of locking your elbows ...", "..."],
   "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }

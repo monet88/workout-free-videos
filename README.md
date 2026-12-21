@@ -118,6 +118,9 @@ index.html               browsable gallery, open locally
   "jointStress": ["shoulder"],       // knee | lowBack | shoulder | wrist: skip if that joint hurts
   "gear": ["equipment.dumbbell", "accessory.gloves"], // helpful products, "<group>.<item>"
   "cues": ["Press from mid-chest ...", "...", "..."],
+  "overview": "A close variation of the barbell bench press ...",
+  "instructions": ["Lift the dumbbells from the floor ...", "..."],
+  "tips": ["Stop just short of locking your elbows ...", "..."],
   "translations": { "de": { "name": "...", "cues": ["..."] }, "es": {}, "fr": {}, "it": {}, "ja": {}, "ko": {}, "zh": {} },
   "video":  { "path": "media/video/dumbbell-bench-press.mp4", "bytes": 512345, "sha256": "...", "width": 1280, "height": 720, "durationSec": 7.5 }
 }

@@ -31,6 +31,9 @@ for (const e of exercises) {
   }
   if (!/^[a-z0-9-]+$/.test(e.slug)) fail(`${at} slug must be kebab-case`);
   if (!e.name || !Array.isArray(e.cues) || e.cues.length === 0) fail(`${at} needs name and cues`);
+  if (!e.overview || typeof e.overview !== 'string') fail(`${at} missing overview`);
+  if (!Array.isArray(e.instructions) || e.instructions.length === 0) fail(`${at} missing instructions`);
+  if (!Array.isArray(e.tips) || e.tips.length === 0) fail(`${at} missing tips`);
   for (const m of [e.primaryMuscle, ...e.secondaryMuscles]) if (!muscles[m]) fail(`${at} unknown muscle ${m}`);
   for (const q of e.equipment) if (!equipment[q]) fail(`${at} unknown equipment ${q}`);
   if (!LEVELS.includes(e.level)) fail(`${at} bad level ${e.level}`);
