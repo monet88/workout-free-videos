@@ -9747,6 +9747,112 @@
     }
   },
   {
+    "id": "g07",
+    "slug": "cable-glute-kickback",
+    "name": "Cable Glute Kickback",
+    "primaryMuscle": "glutes",
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "region": "lower",
+    "equipment": [
+      "cable"
+    ],
+    "level": "beginner",
+    "type": "isolation",
+    "jointStress": [],
+    "gear": [
+      "accessory.cable-attachment"
+    ],
+    "cues": [
+      "Attach an ankle strap to a low pulley, face the stack, and lean slightly forward with a flat back",
+      "Keep your core braced and drive the working heel smoothly backward and slightly upward",
+      "Squeeze the glute at peak extension without arching your lower back, then return under control"
+    ],
+    "overview": "The cable glute kickback is a beginner-friendly unilateral isolation strength exercise performed on a cable machine with an ankle strap to primarily target the glutes while secondarily engaging the hamstrings. Using a low pulley provides smooth, continuous tension throughout the entire hip-extension arc, making it effective for glute hypertrophy, activation, and correcting side-to-side imbalances. Maintaining a braced core and a stable torso ensures the movement stays isolated to the working hip.",
+    "instructions": [
+      "Attach an ankle strap to the lowest pulley setting on a cable machine and select a manageable weight.",
+      "Stand facing the cable stack, fasten the ankle strap securely around one ankle, and take a small step back to create light tension in the cable.",
+      "Hold onto the machine frame or upright support with both hands, lean your torso slightly forward with a flat back, and plant your supporting foot firmly with a soft bend in the standing knee.",
+      "Brace your core and keep your working leg straight (or with a slight, fixed bend at the knee) as you extend through the hip to drive your heel smoothly backward and slightly upward.",
+      "Pause briefly at peak hip extension and squeeze your glute firmly without letting your lower back arch.",
+      "Slowly guide your working leg back to the starting position under control against the cable resistance to complete one repetition.",
+      "Finish your target number of repetitions on one side, then switch the ankle strap to the opposite leg and repeat."
+    ],
+    "tips": [
+      "Keep your lower back completely still and your core braced so all motion comes strictly from the hip joint rather than hyperextending your lumbar spine.",
+      "Move with a slow, controlled tempo on both the kickback and the return phase instead of swinging the leg with momentum.",
+      "Stop extending once you feel a strong glute contraction at the top rather than forcing the leg higher at the expense of arching your back.",
+      "Keep your hips square to the cable stack throughout the set to maximize glute isolation."
+    ],
+    "translations": {
+      "de": {
+        "name": "Kabelzug-Glute-Kickback",
+        "cues": [
+          "Fußschlaufe am tiefen Kabelzug anlegen, zum Turm schauen und mit geradem Rücken leicht vorbeugen",
+          "Rumpf fest anspannen und die Ferse des Arbeitsbeins ruhig nach hinten oben drücken",
+          "Gesäß oben ohne Hohlkreuz anspannen und kontrolliert zurückführen"
+        ]
+      },
+      "es": {
+        "name": "Patada de glúteo en polea",
+        "cues": [
+          "Coloca una tobillera en la polea baja, mira hacia la máquina e inclínate ligeramente con espalda plana",
+          "Activa el core y empuja el talón de trabajo con suavidad hacia atrás y ligeramente arriba",
+          "Aprieta el glúteo en la extensión máxima sin arquear la zona lumbar y vuelve con control"
+        ]
+      },
+      "fr": {
+        "name": "Kickback fessier à la poulie",
+        "cues": [
+          "Fixez une sangle cheville à la poulie basse, face à la colonne, buste légèrement penché dos plat",
+          "Gainez le tronc et poussez le talon de la jambe de travail vers l'arrière et légèrement vers le haut",
+          "Contractez le fessier sans creuser les lombaires puis revenez sous contrôle"
+        ]
+      },
+      "it": {
+        "name": "Slancio glutei ai cavi",
+        "cues": [
+          "Aggancia una cavigliera al cavo basso, guarda la macchina e inclinati leggermente con schiena piatta",
+          "Attiva il core e spingi il tallone della gamba di lavoro indietro e leggermente verso l'alto",
+          "Contrai il gluteo al picco senza inarcare la zona lombare, poi torna con controllo"
+        ]
+      },
+      "ja": {
+        "name": "ケーブルグルートキックバック",
+        "cues": [
+          "ロープーリーにアンクルストラップをつけ、マシンに向かい背中を真っ直ぐにして軽く前傾する",
+          "体幹を固め、軸脚を安定させたままかかとを後方・やや上方へ滑らかに押し出す",
+          "腰を反らさずトップで臀部を締め、コントロールしながら戻す"
+        ]
+      },
+      "ko": {
+        "name": "케이블 글루트 킥백",
+        "cues": [
+          "로우 풀리에 발목 스트랩을 걸고 머신을 마주 본 채 등을 펴고 살짝 앞으로 숙인다",
+          "코어에 힘을 주고 운동하는 다리의 뒤꿈치를 뒤쪽 약간 위로 부드럽게 밀어 올린다",
+          "허리가 꺾이지 않게 정점에서 둔근을 조인 뒤 통제하며 되돌린다"
+        ]
+      },
+      "zh": {
+        "name": "绳索后踢腿",
+        "cues": [
+          "将脚踝绑带系于低位滑轮，面向器械站立并保持背部平直微微前倾",
+          "收紧核心，平稳将训练腿脚跟向后略微上方蹬出",
+          "顶端夹紧臀部且不反弓下背，再有控制地缓慢还原"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/cable-glute-kickback.mp4",
+      "bytes": 375376,
+      "sha256": "5f4f4a5dc5d43d609e26d8fde0920dcac55c4166819682e2e9effa82eaa07fe3",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 6.8
+    }
+  },
+  {
     "id": "q01",
     "slug": "barbell-back-squat",
     "name": "Barbell Back Squat",
@@ -11511,7 +11617,7 @@
   {
     "id": "h08",
     "slug": "dumbbell-stiff-leg-deadlift",
-    "name": "Dumbbell Romanian Deadlift",
+    "name": "Dumbbell Stiff-Leg Deadlift",
     "primaryMuscle": "hamstrings",
     "secondaryMuscles": [
       "glutes",
@@ -11550,7 +11656,7 @@
     ],
     "translations": {
       "de": {
-        "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+        "name": "Gestrecktes Kreuzheben mit Kurzhanteln",
         "cues": [
           "Schulterbreit stehen, Hanteln vor den Oberschenkeln, Brust stolz und Knie weich",
           "Hüfte nach hinten schieben und Hanteln eng an den Beinen absenken, bis die Rückseite dehnt",
@@ -11558,7 +11664,7 @@
         ]
       },
       "es": {
-        "name": "Peso muerto rumano con mancuernas",
+        "name": "Peso muerto piernas rígidas con mancuernas",
         "cues": [
           "Pies al ancho de hombros, mancuernas frente a los muslos, pecho alto y rodillas suaves",
           "Empuja las caderas atrás bajando las mancuernas pegadas a las piernas hasta estirar femorales",
@@ -11566,7 +11672,7 @@
         ]
       },
       "fr": {
-        "name": "Soulevé de terre roumain aux haltères",
+        "name": "Soulevé de terre jambes tendues aux haltères",
         "cues": [
           "Pieds largeur d'épaules, haltères devant les cuisses, poitrine haute et genoux souples",
           "Poussez les hanches en arrière en glissant les haltères le long des jambes jusqu'à l'étirement",
@@ -11574,7 +11680,7 @@
         ]
       },
       "it": {
-        "name": "Stacco rumeno con manubri",
+        "name": "Stacco a gambe tese con manubri",
         "cues": [
           "Piedi larghezza spalle, manubri davanti alle cosce, petto alto e ginocchia morbide",
           "Spingi i fianchi indietro facendo scorrere i manubri lungo le gambe fino allo stretch",
@@ -11582,7 +11688,7 @@
         ]
       },
       "ja": {
-        "name": "ダンベルルーマニアンデッドリフト",
+        "name": "ダンベルスティッフレッグデッドリフト",
         "cues": [
           "足を肩幅に開いて太ももの前でダンベルを持ち、胸を張って膝を軽く緩める",
           "ハムストリングスの伸びを感じるまでお尻を後ろへ引きながら脚に沿って下ろす",
@@ -11590,7 +11696,7 @@
         ]
       },
       "ko": {
-        "name": "덤벨 루마니안 데드리프트",
+        "name": "덤벨 스티프 레그 데드리프트",
         "cues": [
           "어깨너비로 서서 허벅지 앞에 덤벨을 들고 가슴을 세우며 무릎을 살짝 굽힌다",
           "햄스트링이 늘어날 때까지 엉덩이를 뒤로 빼며 덤벨을 다리를 따라 내린다",
@@ -11598,7 +11704,7 @@
         ]
       },
       "zh": {
-        "name": "哑铃罗马尼亚硬拉",
+        "name": "哑铃直腿硬拉",
         "cues": [
           "双脚与肩同宽站立，哑铃置于大腿前侧，挺胸且双膝微屈",
           "臀部向后推，哑铃紧贴双腿下放至腘绳肌产生明显拉伸感",
@@ -11613,6 +11719,114 @@
       "width": 1280,
       "height": 720,
       "durationSec": 8.3
+    }
+  },
+  {
+    "id": "h09",
+    "slug": "dumbbell-romanian-deadlift",
+    "name": "Dumbbell Romanian Deadlift",
+    "primaryMuscle": "hamstrings",
+    "secondaryMuscles": [
+      "glutes",
+      "lowerBack"
+    ],
+    "region": "lower",
+    "equipment": [
+      "dumbbell"
+    ],
+    "level": "beginner",
+    "type": "compound",
+    "jointStress": [
+      "lowBack"
+    ],
+    "gear": [
+      "equipment.dumbbell"
+    ],
+    "cues": [
+      "Stand hip-width holding dumbbells in front of your thighs with chest lifted and soft knees",
+      "Push your hips straight back and lower the dumbbells close along your legs until hamstrings stretch",
+      "Drive your hips forward to stand tall and squeeze your glutes without overarching"
+    ],
+    "overview": "The dumbbell Romanian deadlift (RDL) is a compound hip-hinge variation of the Romanian deadlift that primarily targets the hamstrings and glutes while recruiting the lower back, core, and upper back for stability. Using dumbbells allows a natural hand path along the legs and makes it easier to adjust the grip and depth to match your mobility. Because the hip hinge is a foundational lower-body pattern, this lift fits seamlessly into leg, posterior-chain, or full-body workouts to build strength and hypertrophy.",
+    "instructions": [
+      "Stand upright with your feet positioned hip-width apart, holding a dumbbell in each hand in front of your thighs with an overhand (palms facing your body) grip.",
+      "Brace your core, lift your chest, and pull your shoulder blades gently back and down to establish a neutral spine.",
+      "Maintain a soft, fixed bend in your knees and initiate the descent by pushing your hips straight backward as your torso hinges forward.",
+      "Guide the dumbbells close along the front of your thighs and shins until you feel a strong stretch in your hamstrings, typically just below knee level or around mid-shin depending on your mobility.",
+      "Drive evenly through your entire foot and push your hips forward to return to an upright standing lockout, squeezing your glutes at the top without hyperextending your lower back.",
+      "Repeat for your target number of repetitions under smooth, deliberate control."
+    ],
+    "tips": [
+      "Lower the dumbbells only as far as your hamstring mobility allows while keeping a neutral spine; stop the descent as soon as your hips cease moving backward or your lower back begins to round.",
+      "Keep the dumbbells grazing close to your legs throughout every repetition so the load stays centered over your mid-foot and does not pull on your lower back.",
+      "Maintain a consistent slight knee bend rather than squatting the weight down—this is a hip hinge, not a knee-dominant squat.",
+      "If grip fatigue limits heavier sets, use lifting straps so your hamstrings and glutes remain the primary focus."
+    ],
+    "translations": {
+      "de": {
+        "name": "Rumänisches Kreuzheben mit Kurzhanteln",
+        "cues": [
+          "Hüftbreit stehen, Kurzhanteln vor den Oberschenkeln halten, Brust stolz und Knie weich",
+          "Hüfte gerade nach hinten schieben und Hanteln eng an den Beinen absenken, bis die Rückseite dehnt",
+          "Hüfte nach vorn drücken, aufrecht stehen und Gesäß ohne Hohlkreuz anspannen"
+        ]
+      },
+      "es": {
+        "name": "Peso muerto rumano con mancuernas",
+        "cues": [
+          "Pies al ancho de caderas, mancuernas frente a los muslos, pecho alto y rodillas suaves",
+          "Empuja las caderas atrás bajando las mancuernas pegadas a las piernas hasta estirar los femorales",
+          "Lleva las caderas adelante para erguirte y aprieta los glúteos sin hiperextender la espalda"
+        ]
+      },
+      "fr": {
+        "name": "Soulevé de terre roumain aux haltères",
+        "cues": [
+          "Pieds largeur de hanches, haltères devant les cuisses, poitrine haute et genoux souples",
+          "Poussez les hanches droit en arrière en glissant les haltères le long des jambes jusqu'à l'étirement",
+          "Ramenez les hanches vers l'avant pour vous redresser en serrant les fessiers sans cambrer"
+        ]
+      },
+      "it": {
+        "name": "Stacco rumeno con manubri",
+        "cues": [
+          "Piedi larghezza fianchi, manubri davanti alle cosce, petto alto e ginocchia morbide",
+          "Spingi i fianchi indietro facendo scorrere i manubri lungo le gambe fino allo stretch",
+          "Spingi le anche avanti per tornare dritto contraendo i glutei senza inarcare la schiena"
+        ]
+      },
+      "ja": {
+        "name": "ダンベルルーマニアンデッドリフト",
+        "cues": [
+          "足を腰幅に開いて太ももの前でダンベルを持ち、胸を張って膝を軽く緩める",
+          "ハムストリングスの伸びを感じるまでお尻を真後ろへ引きながら脚に沿わせて下ろす",
+          "腰を反らさず股関節を前へ押し出して立ち上がり、臀部を締める"
+        ]
+      },
+      "ko": {
+        "name": "덤벨 루마니안 데드리프트",
+        "cues": [
+          "골반 너비로 서서 허벅지 앞에 덤벨을 들고 가슴을 세우며 무릎을 살짝 굽힌다",
+          "햄스트링이 늘어날 때까지 엉덩이를 뒤로 빼며 덤벨을 다리에 가깝게 내린다",
+          "허리를 과하게 꺾지 말고 엉덩이를 앞으로 밀어 일어서며 둔근을 조인다"
+        ]
+      },
+      "zh": {
+        "name": "哑铃罗马尼亚硬拉",
+        "cues": [
+          "双脚与髋同宽站立，哑铃置于大腿前侧，挺胸且双膝微屈",
+          "臀部笔直向后推，哑铃贴近双腿下放至腘绳肌充分拉伸",
+          "向前顶髋站直并夹紧臀部，避免下背部过度反弓"
+        ]
+      }
+    },
+    "video": {
+      "path": "media/video/dumbbell-romanian-deadlift.mp4",
+      "bytes": 432524,
+      "sha256": "b98fb5cffd6af912510759e65e478db1bfaab5e52f36adcf76f5a61127464c95",
+      "width": 1280,
+      "height": 720,
+      "durationSec": 9.3
     }
   },
   {

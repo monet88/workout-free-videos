@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**141 个免费的无缝循环健身动作视频，附带结构化数据，可直接用于任何健身 App。**
+**143 个免费的无缝循环健身动作视频，附带结构化数据，可直接用于任何健身 App。**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-143-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**在线演示**](https://galaxy-fitness.com/) ·
@@ -25,7 +25,7 @@
 
 ## ✨ 功能特性
 
-- **141 个动作**：涵盖力量、灵活性与恢复训练，覆盖 28 个肌群
+- **143 个动作**：涵盖力量、灵活性与恢复训练，覆盖 28 个肌群
 - **为 Web 优化的视频**：1280×720 H.264 MP4，3–13 秒无缝循环，无音轨，启用 `faststart`，边下载边播放
 - **结构化数据**：JSON + CSV，每个动作包含目标肌群、器械、难度、关节压力以及 3 条动作要点
 - **8 种语言**：动作名称和要点提供英语、德语、西班牙语、法语、意大利语、日语、韩语和简体中文版本（肌群与器械名称另有越南语）
@@ -42,8 +42,8 @@
 **通过 jsDelivr 直接引用**（免费 CDN，无需自行托管）。请固定版本标签，确保文件内容不会意外变化：
 
 ```
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/data/exercises.json
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-back-squat.mp4
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/data/exercises.json
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/media/video/barbell-back-squat.mp4
 ```
 
 **播放视频片段：**
@@ -58,7 +58,7 @@ https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell
 **查询数据（JavaScript）：**
 
 ```js
-const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/';
+const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/';
 const exercises = await fetch(base + 'data/exercises.json').then((r) => r.json());
 
 // 新手居家训练：哑铃、训练凳或无器械，且不给膝盖增加负担
@@ -129,7 +129,7 @@ index.html               可浏览的视频库页面，本地直接打开
 ## 🗂 动作列表
 
 <details>
-<summary><b>查看全部 141 个动作</b></summary>
+<summary><b>查看全部 143 个动作</b></summary>
 
 | Slug | 动作 | 肌群 | 器械 | 难度 | 时长 |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`bodyweight-glute-bridge`](media/video/bodyweight-glute-bridge.mp4) | 自重臀桥 | 臀肌 | 自重 | 初级 | 6.5s |
 | [`curtsy-lunge`](media/video/curtsy-lunge.mp4) | 屈膝礼箭步蹲 | 臀肌 | 自重 | 初级 | 5.7s |
 | [`glute-kick-back`](media/video/glute-kick-back.mp4) | 跪姿后踢腿 | 臀肌 | 自重 | 初级 | 4.5s |
+| [`cable-glute-kickback`](media/video/cable-glute-kickback.mp4) | 绳索后踢腿 | 臀肌 | 龙门架 | 初级 | 6.8s |
 | [`barbell-back-squat`](media/video/barbell-back-squat.mp4) | 杠铃颈后深蹲 | 股四头肌 | 杠铃 | 中级 | 8s |
 | [`leg-press`](media/video/leg-press.mp4) | 倒蹬机腿举 | 股四头肌 | 固定器械 | 初级 | 8s |
 | [`machine-hack-squat`](media/video/machine-hack-squat.mp4) | 哈克深蹲 | 股四头肌 | 固定器械 | 中级 | 8s |
@@ -240,7 +241,8 @@ index.html               可浏览的视频库页面，本地直接打开
 | [`deadlifts`](media/video/deadlifts.mp4) | 杠铃硬拉 | 腘绳肌 | 杠铃 | 中级 | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | 俯卧腿弯举 | 腘绳肌 | 固定器械 | 初级 | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | 臀腿挺身（GHR） | 腘绳肌 | 固定器械 | 中级 | 6.5s |
-| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | 哑铃罗马尼亚硬拉 | 腘绳肌 | 哑铃 | 初级 | 8.3s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | 哑铃直腿硬拉 | 腘绳肌 | 哑铃 | 初级 | 8.3s |
+| [`dumbbell-romanian-deadlift`](media/video/dumbbell-romanian-deadlift.mp4) | 哑铃罗马尼亚硬拉 | 腘绳肌 | 哑铃 | 初级 | 9.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | 坐姿髋内收机 | 内收肌 | 固定器械 | 初级 | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | 交替侧弓步上举 | 内收肌 | 自重 | 初级 | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | 深蹲开髋撑膝 | 内收肌 | 自重 | 初级 | 8s |

@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**構造化データ付きの、無料でループ再生できるジムエクササイズ動画 141 本。どんなフィットネスアプリにもそのまま組み込めます。**
+**構造化データ付きの、無料でループ再生できるジムエクササイズ動画 143 本。どんなフィットネスアプリにもそのまま組み込めます。**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-143-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**ライブデモ**](https://galaxy-fitness.com/) ·
@@ -25,7 +25,7 @@
 
 ## ✨ 特徴
 
-- **141 種目**: 筋力トレーニング、モビリティ、リカバリーを 28 の筋群にわたって収録
+- **143 種目**: 筋力トレーニング、モビリティ、リカバリーを 28 の筋群にわたって収録
 - **Web 向けに最適化した動画**: 1280×720 の H.264 MP4、3〜13 秒のシームレスループ、音声なし。`faststart` 対応なのでダウンロード中から再生が始まります
 - **構造化データ**: JSON + CSV で、各種目の筋群、器具、レベル、関節への負担、フォームのポイント 3 つを提供
 - **8 言語対応**: 種目名とフォームのポイントは英語、ドイツ語、スペイン語、フランス語、イタリア語、日本語、韓国語、中国語で収録(筋群と器具のラベルはベトナム語にも対応)
@@ -42,8 +42,8 @@
 **jsDelivr から直接リンク**(無料の CDN なのでホスティング不要)。ファイルが勝手に変わらないよう、バージョンタグを固定してください:
 
 ```
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/data/exercises.json
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-back-squat.mp4
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/data/exercises.json
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/media/video/barbell-back-squat.mp4
 ```
 
 **クリップを表示する:**
@@ -58,7 +58,7 @@ https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell
 **データを検索する(JavaScript):**
 
 ```js
-const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/';
+const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/';
 const exercises = await fetch(base + 'data/exercises.json').then((r) => r.json());
 
 // 初心者向け自宅トレーニング: ダンベル、ベンチまたは器具なし、膝に負担の大きい種目は除外
@@ -129,7 +129,7 @@ index.html               閲覧用ギャラリー、ローカルで開けます
 ## 🗂 エクササイズ一覧
 
 <details>
-<summary><b>全 141 種目を表示</b></summary>
+<summary><b>全 143 種目を表示</b></summary>
 
 | Slug | 種目 | 筋群 | 器具 | レベル | 長さ |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@ index.html               閲覧用ギャラリー、ローカルで開けます
 | [`bodyweight-glute-bridge`](media/video/bodyweight-glute-bridge.mp4) | グルートブリッジ | 臀筋 | 自重 | 初級 | 6.5s |
 | [`curtsy-lunge`](media/video/curtsy-lunge.mp4) | カーツィランジ | 臀筋 | 自重 | 初級 | 5.7s |
 | [`glute-kick-back`](media/video/glute-kick-back.mp4) | グルートキックバック | 臀筋 | 自重 | 初級 | 4.5s |
+| [`cable-glute-kickback`](media/video/cable-glute-kickback.mp4) | ケーブルグルートキックバック | 臀筋 | ケーブルマシン | 初級 | 6.8s |
 | [`barbell-back-squat`](media/video/barbell-back-squat.mp4) | バーベルバックスクワット | 大腿四頭筋 | バーベル | 中級 | 8s |
 | [`leg-press`](media/video/leg-press.mp4) | レッグプレス | 大腿四頭筋 | マシン | 初級 | 8s |
 | [`machine-hack-squat`](media/video/machine-hack-squat.mp4) | ハックスクワット | 大腿四頭筋 | マシン | 中級 | 8s |
@@ -240,7 +241,8 @@ index.html               閲覧用ギャラリー、ローカルで開けます
 | [`deadlifts`](media/video/deadlifts.mp4) | バーベルデッドリフト | ハムストリングス | バーベル | 中級 | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | ライイングレッグカール | ハムストリングス | マシン | 初級 | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | グルートハムレイズ | ハムストリングス | マシン | 中級 | 6.5s |
-| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | ダンベルルーマニアンデッドリフト | ハムストリングス | ダンベル | 初級 | 8.3s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | ダンベルスティッフレッグデッドリフト | ハムストリングス | ダンベル | 初級 | 8.3s |
+| [`dumbbell-romanian-deadlift`](media/video/dumbbell-romanian-deadlift.mp4) | ダンベルルーマニアンデッドリフト | ハムストリングス | ダンベル | 初級 | 9.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | ヒップアダクションマシン | 内転筋 | マシン | 初級 | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | オーバーヘッドリーチ付きラテラルランジ | 内転筋 | 自重 | 初級 | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | ディープスクワット・プライ | 内転筋 | 自重 | 初級 | 8s |

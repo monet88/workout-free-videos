@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**141 video bài tập gym lặp liền miễn phí, kèm dữ liệu có cấu trúc, dùng ngay cho mọi app thể hình.**
+**143 video bài tập gym lặp liền miễn phí, kèm dữ liệu có cấu trúc, dùng ngay cho mọi app thể hình.**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-143-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**Xem demo**](https://galaxy-fitness.com/) ·
@@ -25,7 +25,7 @@
 
 ## ✨ Tính năng
 
-- **141 bài tập**: sức mạnh, linh hoạt và phục hồi, bao phủ 28 nhóm cơ
+- **143 bài tập**: sức mạnh, linh hoạt và phục hồi, bao phủ 28 nhóm cơ
 - **Video tối ưu cho web**: MP4 H.264 1280×720, lặp liền 3–13 giây, không tiếng, `faststart` nên vừa tải vừa phát
 - **Dữ liệu có cấu trúc**: JSON + CSV gồm nhóm cơ, dụng cụ, cấp độ, khớp cần lưu ý và 3 gợi ý kỹ thuật cho mỗi bài
 - **8 ngôn ngữ**: tên bài và gợi ý kỹ thuật bằng tiếng Anh, Đức, Tây Ban Nha, Pháp, Ý, Nhật, Hàn, Trung (tên nhóm cơ và dụng cụ có thêm tiếng Việt)
@@ -42,8 +42,8 @@
 **Nhúng trực tiếp qua jsDelivr** (CDN miễn phí, không cần hosting). Hãy ghim theo tag phiên bản để file không bị đổi bất ngờ:
 
 ```
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/data/exercises.json
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-back-squat.mp4
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/data/exercises.json
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/media/video/barbell-back-squat.mp4
 ```
 
 **Hiển thị clip:**
@@ -58,7 +58,7 @@ https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell
 **Truy vấn dữ liệu (JavaScript):**
 
 ```js
-const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/';
+const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/';
 const exercises = await fetch(base + 'data/exercises.json').then((r) => r.json());
 
 // Bài tập tại nhà cho người mới: tạ đơn, ghế hoặc không dụng cụ, không nặng cho đầu gối
@@ -129,7 +129,7 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 ## 🗂 Danh sách bài tập
 
 <details>
-<summary><b>Xem đủ 141 bài tập</b></summary>
+<summary><b>Xem đủ 143 bài tập</b></summary>
 
 | Slug | Bài tập | Nhóm cơ | Dụng cụ | Cấp độ | Độ dài |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`bodyweight-glute-bridge`](media/video/bodyweight-glute-bridge.mp4) | Glute Bridge | Mông | Không dụng cụ | Cơ bản | 6.5s |
 | [`curtsy-lunge`](media/video/curtsy-lunge.mp4) | Curtsy Lunge | Mông | Không dụng cụ | Cơ bản | 5.7s |
 | [`glute-kick-back`](media/video/glute-kick-back.mp4) | Quadruped Glute Kickback | Mông | Không dụng cụ | Cơ bản | 4.5s |
+| [`cable-glute-kickback`](media/video/cable-glute-kickback.mp4) | Cable Glute Kickback | Mông | Máy cáp | Cơ bản | 6.8s |
 | [`barbell-back-squat`](media/video/barbell-back-squat.mp4) | Barbell Back Squat | Đùi trước | Tạ đòn & giá | Trung bình | 8s |
 | [`leg-press`](media/video/leg-press.mp4) | Leg Press | Đùi trước | Máy tập | Cơ bản | 8s |
 | [`machine-hack-squat`](media/video/machine-hack-squat.mp4) | Hack Squat | Đùi trước | Máy tập | Trung bình | 8s |
@@ -240,7 +241,8 @@ index.html               trang duyệt clip, mở trực tiếp trên máy
 | [`deadlifts`](media/video/deadlifts.mp4) | Barbell Deadlift | Đùi sau | Tạ đòn & giá | Trung bình | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | Lying Leg Curl | Đùi sau | Máy tập | Cơ bản | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | Glute-Ham Raise | Đùi sau | Máy tập | Trung bình | 6.5s |
-| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Dumbbell Romanian Deadlift | Đùi sau | Tạ đơn | Cơ bản | 8.3s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Dumbbell Stiff-Leg Deadlift | Đùi sau | Tạ đơn | Cơ bản | 8.3s |
+| [`dumbbell-romanian-deadlift`](media/video/dumbbell-romanian-deadlift.mp4) | Dumbbell Romanian Deadlift | Đùi sau | Tạ đơn | Cơ bản | 9.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | Hip Adduction Machine | Đùi trong | Máy tập | Cơ bản | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | Lateral Lunge with Reach | Đùi trong | Không dụng cụ | Cơ bản | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | Deep Squat Pry | Đùi trong | Không dụng cụ | Cơ bản | 8s |

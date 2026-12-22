@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**141 free, looping gym exercise videos with structured data — drop them into any fitness app.**
+**143 free, looping gym exercise videos with structured data — drop them into any fitness app.**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-143-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**Live demo**](https://galaxy-fitness.com/) ·
@@ -25,7 +25,7 @@
 
 ## ✨ Features
 
-- **141 exercises**: strength, mobility and recovery across 28 muscle groups
+- **143 exercises**: strength, mobility and recovery across 28 muscle groups
 - **Web-ready video**: 1280×720 H.264 MP4, 3–13 s seamless loops, no audio, `faststart` so playback starts while downloading
 - **Structured data**: JSON + CSV with muscles, equipment, level, joint stress and 3 form cues per exercise
 - **8 languages**: names and cues in English, German, Spanish, French, Italian, Japanese, Korean and Chinese (muscle and equipment labels also in Vietnamese)
@@ -42,8 +42,8 @@ These are the same clips used in the GymPlan workout planner, released for the c
 **Hot-link from jsDelivr** (free CDN, no hosting needed). Pin a version tag so files never change under you:
 
 ```
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/data/exercises.json
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-back-squat.mp4
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/data/exercises.json
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/media/video/barbell-back-squat.mp4
 ```
 
 **Show a clip:**
@@ -58,7 +58,7 @@ https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell
 **Query the data (JavaScript):**
 
 ```js
-const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/';
+const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/';
 const exercises = await fetch(base + 'data/exercises.json').then((r) => r.json());
 
 // Beginner home workout: dumbbells, bench or no equipment, nothing hard on the knees
@@ -129,7 +129,7 @@ index.html               browsable gallery, open locally
 ## 🗂 Exercise list
 
 <details>
-<summary><b>Show all 141 exercises</b></summary>
+<summary><b>Show all 143 exercises</b></summary>
 
 | Slug | Exercise | Muscle | Equipment | Level | Length |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@ index.html               browsable gallery, open locally
 | [`bodyweight-glute-bridge`](media/video/bodyweight-glute-bridge.mp4) | Glute Bridge | Glutes | bodyweight | beginner | 6.5s |
 | [`curtsy-lunge`](media/video/curtsy-lunge.mp4) | Curtsy Lunge | Glutes | bodyweight | beginner | 5.7s |
 | [`glute-kick-back`](media/video/glute-kick-back.mp4) | Quadruped Glute Kickback | Glutes | bodyweight | beginner | 4.5s |
+| [`cable-glute-kickback`](media/video/cable-glute-kickback.mp4) | Cable Glute Kickback | Glutes | cable | beginner | 6.8s |
 | [`barbell-back-squat`](media/video/barbell-back-squat.mp4) | Barbell Back Squat | Quads | barbell | intermediate | 8s |
 | [`leg-press`](media/video/leg-press.mp4) | Leg Press | Quads | machine | beginner | 8s |
 | [`machine-hack-squat`](media/video/machine-hack-squat.mp4) | Hack Squat | Quads | machine | intermediate | 8s |
@@ -240,7 +241,8 @@ index.html               browsable gallery, open locally
 | [`deadlifts`](media/video/deadlifts.mp4) | Barbell Deadlift | Hamstrings | barbell | intermediate | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | Lying Leg Curl | Hamstrings | machine | beginner | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | Glute-Ham Raise | Hamstrings | machine | intermediate | 6.5s |
-| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Dumbbell Romanian Deadlift | Hamstrings | dumbbell | beginner | 8.3s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Dumbbell Stiff-Leg Deadlift | Hamstrings | dumbbell | beginner | 8.3s |
+| [`dumbbell-romanian-deadlift`](media/video/dumbbell-romanian-deadlift.mp4) | Dumbbell Romanian Deadlift | Hamstrings | dumbbell | beginner | 9.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | Hip Adduction Machine | Adductors | machine | beginner | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | Lateral Lunge with Reach | Adductors | bodyweight | beginner | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | Deep Squat Pry | Adductors | bodyweight | beginner | 8s |

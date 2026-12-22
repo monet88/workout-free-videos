@@ -4,12 +4,12 @@
 
 # 🏋️ Workout Free Videos
 
-**141 videos gratuitos de ejercicios de gimnasio en bucle, con datos estructurados: intégralos en cualquier app de fitness.**
+**143 videos gratuitos de ejercicios de gimnasio en bucle, con datos estructurados: intégralos en cualquier app de fitness.**
 
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/github/v/tag/namnq/workout-free-videos?label=version)](https://github.com/namnq/workout-free-videos/tags)
 [![Validate](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml/badge.svg)](https://github.com/namnq/workout-free-videos/actions/workflows/validate-library.yml)
-![Exercises](https://img.shields.io/badge/exercises-141-orange.svg)
+![Exercises](https://img.shields.io/badge/exercises-143-orange.svg)
 ![Video](https://img.shields.io/badge/video-720p_MP4-red.svg)
 
 [**Demo en vivo**](https://galaxy-fitness.com/) ·
@@ -25,7 +25,7 @@
 
 ## ✨ Características
 
-- **141 ejercicios**: fuerza, movilidad y recuperación para 28 grupos musculares
+- **143 ejercicios**: fuerza, movilidad y recuperación para 28 grupos musculares
 - **Video listo para la web**: MP4 H.264 a 1280×720, bucles continuos de 3–13 s, sin audio y con `faststart`, así que la reproducción empieza mientras se descarga
 - **Datos estructurados**: JSON + CSV con músculos, equipamiento, nivel, articulaciones sensibles y 3 indicaciones técnicas por ejercicio
 - **8 idiomas**: nombres e indicaciones en inglés, alemán, español, francés, italiano, japonés, coreano y chino (las etiquetas de músculos y equipamiento también en vietnamita)
@@ -42,8 +42,8 @@ Son los mismos clips que usa el planificador de entrenamientos GymPlan, liberado
 **Enlaza directamente desde jsDelivr** (CDN gratuita, sin necesidad de hosting). Fija una etiqueta de versión para que los archivos nunca cambien sin que lo sepas:
 
 ```
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/data/exercises.json
-https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell-back-squat.mp4
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/data/exercises.json
+https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/media/video/barbell-back-squat.mp4
 ```
 
 **Muestra un clip:**
@@ -58,7 +58,7 @@ https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/media/video/barbell
 **Consulta los datos (JavaScript):**
 
 ```js
-const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.0.0/';
+const base = 'https://cdn.jsdelivr.net/gh/namnq/workout-free-videos@v2.2.0/';
 const exercises = await fetch(base + 'data/exercises.json').then((r) => r.json());
 
 // Rutina en casa para principiantes: mancuernas, banco o sin equipamiento, nada exigente para las rodillas
@@ -129,7 +129,7 @@ index.html               galería navegable, ábrela en local
 ## 🗂 Lista de ejercicios
 
 <details>
-<summary><b>Ver los 141 ejercicios</b></summary>
+<summary><b>Ver los 143 ejercicios</b></summary>
 
 | Slug | Ejercicio | Músculo | Equipamiento | Nivel | Duración |
 |---|---|---|---|---|---|
@@ -224,6 +224,7 @@ index.html               galería navegable, ábrela en local
 | [`bodyweight-glute-bridge`](media/video/bodyweight-glute-bridge.mp4) | Puente de glúteos | Glúteos | Peso corporal | Principiante | 6.5s |
 | [`curtsy-lunge`](media/video/curtsy-lunge.mp4) | Zancada cruzada | Glúteos | Peso corporal | Principiante | 5.7s |
 | [`glute-kick-back`](media/video/glute-kick-back.mp4) | Patada de glúteo en cuadrupedia | Glúteos | Peso corporal | Principiante | 4.5s |
+| [`cable-glute-kickback`](media/video/cable-glute-kickback.mp4) | Patada de glúteo en polea | Glúteos | Polea | Principiante | 6.8s |
 | [`barbell-back-squat`](media/video/barbell-back-squat.mp4) | Sentadilla trasera con barra | Cuádriceps | Barra y rack | Intermedio | 8s |
 | [`leg-press`](media/video/leg-press.mp4) | Prensa de piernas | Cuádriceps | Máquina | Principiante | 8s |
 | [`machine-hack-squat`](media/video/machine-hack-squat.mp4) | Sentadilla hack | Cuádriceps | Máquina | Intermedio | 8s |
@@ -240,7 +241,8 @@ index.html               galería navegable, ábrela en local
 | [`deadlifts`](media/video/deadlifts.mp4) | Peso muerto con barra | Isquiotibiales | Barra y rack | Intermedio | 10.2s |
 | [`leg-curl`](media/video/leg-curl.mp4) | Curl femoral tumbado | Isquiotibiales | Máquina | Principiante | 7.3s |
 | [`glute-ham-raise`](media/video/glute-ham-raise.mp4) | Elevación glúteo-femoral (GHR) | Isquiotibiales | Máquina | Intermedio | 6.5s |
-| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Peso muerto rumano con mancuernas | Isquiotibiales | Mancuernas | Principiante | 8.3s |
+| [`dumbbell-stiff-leg-deadlift`](media/video/dumbbell-stiff-leg-deadlift.mp4) | Peso muerto piernas rígidas con mancuernas | Isquiotibiales | Mancuernas | Principiante | 8.3s |
+| [`dumbbell-romanian-deadlift`](media/video/dumbbell-romanian-deadlift.mp4) | Peso muerto rumano con mancuernas | Isquiotibiales | Mancuernas | Principiante | 9.3s |
 | [`hip-adduction-machine`](media/video/hip-adduction-machine.mp4) | Máquina de aductores | Aductores | Máquina | Principiante | 8s |
 | [`alternating-lateral-lunge-with-overhead-reach`](media/video/alternating-lateral-lunge-with-overhead-reach.mp4) | Zancada lateral con alcance sobre la cabeza | Aductores | Peso corporal | Principiante | 8s |
 | [`deep-squat-prying`](media/video/deep-squat-prying.mp4) | Sentadilla profunda con apertura de rodillas | Aductores | Peso corporal | Principiante | 8s |
