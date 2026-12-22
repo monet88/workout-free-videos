@@ -290,9 +290,9 @@ sha256sum -c media/SHA256SUMS          # Linux
 
 ## 🌱 Próximamente más videos
 
-Esto es solo el comienzo. Si la biblioteca le resulta útil a la comunidad, seguiremos grabando y añadiendo más ejercicios.
+Esto es solo el comienzo. Si la biblioteca le resulta útil a la comunidad, seguiremos produciendo y añadiendo más ejercicios.
 
-¿Quieres que eso pase? ⭐ Dale una estrella al repo y [abre un issue](https://github.com/namnq/workout-free-videos/issues/new) con los ejercicios que te gustaría ver. Los más pedidos se graban primero.
+¿Quieres que eso pase? ⭐ Dale una estrella al repo y [abre un issue](https://github.com/namnq/workout-free-videos/issues/new) con los ejercicios que te gustaría ver. Los más pedidos se crean primero.
 
 ## 🤝 Cómo contribuir
 
@@ -302,15 +302,21 @@ Las correcciones de indicaciones y las nuevas traducciones son bienvenidas:
 2. Ejecuta `node scripts/validate-library.mjs`
 3. Abre un pull request
 
-Los ids y slugs son estables: no los renombres, añade entradas nuevas en su lugar. Las grabaciones nuevas deben ser obra tuya y publicarse bajo CC0 1.0.
+Los ids y slugs son estables: no los renombres, añade entradas nuevas en su lugar. El material nuevo debe ser obra original tuya (libre de derechos de terceros) y publicarse bajo CC0 1.0.
 
 ## ⚠️ Aviso
 
 Las indicaciones son recordatorios breves de entrenamiento, no consejo médico. Si tienes dolor o una lesión, consulta con un profesional cualificado. `jointStress` es una pista para filtrar, no un diagnóstico.
 
+## 🔍 Procedencia y aviso de derechos
+
+- **Videos sintéticos (generados con IA)**: Todos los clips de este repositorio se generan de forma sintética y se revisan manualmente para verificar la técnica. No aparecen personas reales ni identificables (no hay derechos de imagen ni cesiones de modelo) y no contienen logotipos ni marcas de agua de terceros.
+- **Alcance de CC0**: Bajo [CC0 1.0 Universal](LICENSE), el autor renuncia a todos los derechos que posee sobre los videos, datos y código en la máxima medida permitida por la ley, tal cual y sin garantías respecto a reclamaciones de terceros. Los usuarios comerciales deben evaluar la idoneidad según su jurisdicción.
+- **Solicitudes de retirada**: Si crees que algún clip o texto infringe involuntariamente derechos de terceros, [abre un issue](https://github.com/namnq/workout-free-videos/issues/new) y se revisará y retirará de inmediato.
+
 ## 📄 Licencia
 
-Todo el contenido de este repo (videos, datos y código) se publica bajo [CC0 1.0 Universal](LICENSE) y queda dedicado al dominio público.
+Todo el contenido de este repo (videos, datos y código) queda dedicado al dominio público bajo [CC0 1.0 Universal](LICENSE).
 Úsalo para lo que quieras, incluidas apps comerciales. Edítalo y redistribúyelo. No necesitas dar crédito ni pedir permiso.
 
 <div align="center">

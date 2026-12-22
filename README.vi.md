@@ -290,9 +290,9 @@ sha256sum -c media/SHA256SUMS          # Linux
 
 ## 🌱 Sắp có thêm video
 
-Đây mới chỉ là khởi đầu. Nếu thư viện được cộng đồng đón nhận, chúng mình sẽ tiếp tục quay và bổ sung thêm bài tập.
+Đây mới chỉ là khởi đầu. Nếu thư viện được cộng đồng đón nhận, chúng mình sẽ tiếp tục tạo và bổ sung thêm bài tập.
 
-Muốn có thêm video? ⭐ Star repo và [mở issue](https://github.com/namnq/workout-free-videos/issues/new) ghi tên bài tập bạn muốn có. Bài nào được yêu cầu nhiều nhất sẽ được quay trước.
+Muốn có thêm video? ⭐ Star repo và [mở issue](https://github.com/namnq/workout-free-videos/issues/new) ghi tên bài tập bạn muốn có. Bài nào được yêu cầu nhiều nhất sẽ được tạo trước.
 
 ## 🤝 Đóng góp
 
@@ -302,15 +302,21 @@ Rất hoan nghênh sửa gợi ý kỹ thuật và thêm bản dịch:
 2. Chạy `node scripts/validate-library.mjs`
 3. Mở pull request
 
-Id và slug là cố định: đừng đổi tên, hãy thêm bản ghi mới. Video mới phải do bạn tự quay và phát hành theo CC0 1.0.
+Id và slug là cố định: đừng đổi tên, hãy thêm bản ghi mới. Video mới phải là sản phẩm của chính bạn (không vướng quyền bên thứ ba) và phát hành theo CC0 1.0.
 
 ## ⚠️ Lưu ý an toàn
 
 Các gợi ý kỹ thuật chỉ là lời nhắc ngắn khi tập, không phải lời khuyên y tế. Người đang đau hoặc chấn thương nên hỏi ý kiến chuyên gia. `jointStress` là gợi ý để lọc bài, không phải chẩn đoán.
 
+## 🔍 Nguồn gốc & Lưu ý bản quyền
+
+- **Video tổng hợp (AI-generated)**: Toàn bộ clip trong repo được tạo tổng hợp bằng AI và kiểm duyệt thủ công từng bài để đảm bảo đúng kỹ thuật động tác. Không có người thật hay cá nhân nhận diện được xuất hiện trong video (không phát sinh quyền hình ảnh cá nhân / model release), và không chứa logo hay watermark của bên thứ ba.
+- **Phạm vi CC0**: Theo [CC0 1.0 Universal](LICENSE), tác giả từ bỏ toàn bộ quyền mà mình nắm giữ đối với video, dữ liệu và code trong phạm vi tối đa pháp luật cho phép, cung cấp nguyên trạng và không bảo đảm đối với khiếu nại từ bên thứ ba. Đơn vị sử dụng thương mại nên tự đánh giá mức độ phù hợp theo pháp luật địa phương.
+- **Yêu cầu gỡ bỏ (Takedown)**: Nếu bạn cho rằng bất kỳ video hoặc nội dung nào vô tình xâm phạm quyền của bên thứ ba, vui lòng [mở issue](https://github.com/namnq/workout-free-videos/issues/new) để chúng mình kiểm tra và gỡ bỏ kịp thời.
+
 ## 📄 Giấy phép
 
-Toàn bộ repo (video, dữ liệu và code) phát hành theo [CC0 1.0 Universal](LICENSE), tức là thuộc phạm vi công cộng (public domain).
+Toàn bộ repo (video, dữ liệu và code) được hiến tặng vào phạm vi công cộng (public domain) theo [CC0 1.0 Universal](LICENSE).
 Dùng cho mọi mục đích, kể cả app thương mại. Được chỉnh sửa và phân phối lại. Không cần ghi nguồn, không cần xin phép.
 
 <div align="center">

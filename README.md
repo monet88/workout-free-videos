@@ -290,9 +290,9 @@ sha256sum -c media/SHA256SUMS          # Linux
 
 ## 🌱 More videos coming
 
-This is just the start. If the library proves useful to the community, we'll keep filming and add more exercises.
+This is just the start. If the library proves useful to the community, we'll keep producing and adding more exercises.
 
-Want that to happen? ⭐ Star the repo and [open an issue](https://github.com/namnq/workout-free-videos/issues/new) naming the exercises you'd like next. The most requested ones get filmed first.
+Want that to happen? ⭐ Star the repo and [open an issue](https://github.com/namnq/workout-free-videos/issues/new) naming the exercises you'd like next. The most requested ones get created first.
 
 ## 🤝 Contributing
 
@@ -302,15 +302,21 @@ Fixes to cues and new translations are welcome:
 2. Run `node scripts/validate-library.mjs`
 3. Open a pull request
 
-Ids and slugs are stable: don't rename them, add new entries instead. New footage must be your own work and released under CC0 1.0.
+Ids and slugs are stable: don't rename them, add new entries instead. New media must be your own original work (free of third-party rights) and released under CC0 1.0.
 
 ## ⚠️ Disclaimer
 
 Cues are short coaching reminders, not medical advice. Anyone with pain or an injury should check with a qualified professional. `jointStress` is a hint for filtering, not a diagnosis.
 
+## 🔍 Provenance & Rights Notice
+
+- **Synthetic (AI-generated) media**: All exercise clips in this repository are synthetically generated and manually reviewed for movement accuracy. No real or identifiable people appear in the videos (no model releases or personal likeness rights involved), and clips contain no third-party logos or watermarks.
+- **CC0 scope**: Under [CC0 1.0 Universal](LICENSE), the author waives all rights they hold in the videos, structured data, and code to the fullest extent permitted by law, provided as-is without warranties regarding third-party rights. Commercial users should evaluate compliance under their own jurisdiction.
+- **Takedown requests**: If you believe any clip or text unintentionally infringes third-party rights, please [open an issue](https://github.com/namnq/workout-free-videos/issues/new) and it will be reviewed and removed promptly.
+
 ## 📄 License
 
-Everything in this repo (videos, data and code) is released under [CC0 1.0 Universal](LICENSE) and dedicated to the public domain.
+Everything in this repo (videos, data and code) is dedicated to the public domain under [CC0 1.0 Universal](LICENSE).
 Use it for anything, including commercial apps. Edit it, redistribute it. No credit or permission needed.
 
 <div align="center">
