@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gym Exercise Videos</title>
-<meta name="description" content="Free exercise videos and data: 143 gym exercises with 720p clips, form cues and translations.">
+<title>Video Bài Tập Gym</title>
+<meta name="description" content="143 video bài tập gym 720p miễn phí kèm hướng dẫn kỹ thuật và mẹo tập tiếng Việt.">
 <style>
   :root { --bg: #f7f7f5; --card: #fff; --fg: #1b1b1b; --muted: #6b6b6b; --line: #e3e3df; --accent: #e4572e; }
   @media (prefers-color-scheme: dark) {
@@ -40,17 +40,17 @@
 </head>
 <body>
 <header>
-  <h1>Gym Exercise Videos</h1>
-  <p>Free 720p exercise clips with form cues. Public domain (CC0), no credit needed.</p>
+  <h1>Video Bài Tập Gym</h1>
+  <p>143 clip bài tập 720p kèm lưu ý kỹ thuật, hướng dẫn và mẹo tập. Miễn phí (CC0).</p>
   <div class="filters">
-    <input id="q" type="search" placeholder="Search exercises" aria-label="Search">
-    <select id="muscle" aria-label="Muscle"><option value="">All muscles</option></select>
-    <select id="equip" aria-label="Equipment"><option value="">All equipment</option></select>
+    <input id="q" type="search" placeholder="Tìm bài tập..." aria-label="Search">
+    <select id="muscle" aria-label="Muscle"><option value="">Tất cả nhóm cơ</option></select>
+    <select id="equip" aria-label="Equipment"><option value="">Tất cả dụng cụ</option></select>
     <select id="level" aria-label="Level">
-      <option value="">All levels</option><option>beginner</option><option>intermediate</option><option>advanced</option>
+      <option value="">Tất cả cấp độ</option><option value="beginner">Cơ bản</option><option value="intermediate">Trung bình</option><option value="advanced">Nâng cao</option>
     </select>
     <select id="lang" aria-label="Language">
-      <option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option>
+      <option value="vi" selected>Tiếng Việt</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option>
       <option value="fr">Français</option><option value="it">Italiano</option><option value="ja">日本語</option>
       <option value="ko">한국어</option><option value="zh">简体中文</option>
     </select>
@@ -67,7 +67,12 @@
   const [exercises, muscles, equipment] = await Promise.all(
     ['exercises', 'muscles', 'equipment'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())));
 
-  const fill = (sel, map) => Object.entries(map).forEach(([k, v]) => sel.add(new Option(v.label.en, k)));
+  const fill = (sel, map, lang = 'vi') => {
+    const cur = sel.value;
+    while (sel.options.length > 1) sel.remove(1);
+    Object.entries(map).forEach(([k, v]) => sel.add(new Option(v.label[lang] || v.label.en, k)));
+    sel.value = cur;
+  };
   fill($('muscle'), muscles);
   fill($('equip'), equipment);
 
@@ -78,36 +83,46 @@
   }), { rootMargin: '200px' });
 
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const lvlVi = { beginner: 'Cơ bản', intermediate: 'Trung bình', advanced: 'Nâng cao' };
 
   function render() {
     const q = $('q').value.trim().toLowerCase();
     const lang = $('lang').value;
+    const isVi = lang === 'vi';
+    fill($('muscle'), muscles, lang);
+    fill($('equip'), equipment, lang);
     const list = exercises.filter((e) =>
       (!$('muscle').value || e.primaryMuscle === $('muscle').value || e.secondaryMuscles.includes($('muscle').value)) &&
       (!$('equip').value || e.equipment.includes($('equip').value)) &&
       (!$('level').value || e.level === $('level').value) &&
       (!q || e.name.toLowerCase().includes(q) || Object.values(e.translations).some((t) => t.name.toLowerCase().includes(q))));
     io.disconnect();
-    $('count').textContent = `${list.length} of ${exercises.length} exercises`;
+    $('count').textContent = isVi ? `${list.length} / ${exercises.length} bài tập` : `${list.length} of ${exercises.length} exercises`;
     $('grid').innerHTML = list.map((e) => {
-      const t = lang === 'en' ? e : e.translations[lang];
+      const t = lang === 'en' ? e : (e.translations[lang] || e);
+      const overview = t.overview || e.overview;
+      const instructions = t.instructions || e.instructions;
+      const tips = t.tips || e.tips;
+      const mLabel = muscles[e.primaryMuscle].label[lang] || muscles[e.primaryMuscle].label.en;
+      const eqLabel = (eq) => equipment[eq].label[lang] || equipment[eq].label.en;
+      const lvl = isVi ? (lvlVi[e.level] || e.level) : e.level;
       return `<article class="card">
         <video muted loop playsinline preload="none" data-src="${e.video.path}"></video>
         <div class="body">
           <h2>${esc(t.name)}</h2>
           <div class="tags">
-            <span class="tag lvl">${e.level}</span>
-            <span class="tag">${esc(muscles[e.primaryMuscle].label.en)}</span>
-            ${e.equipment.map((q) => `<span class="tag">${esc(equipment[q].label.en)}</span>`).join('')}
+            <span class="tag lvl">${esc(lvl)}</span>
+            <span class="tag">${esc(mLabel)}</span>
+            ${e.equipment.map((eq) => `<span class="tag">${esc(eqLabel(eq))}</span>`).join('')}
           </div>
           <ol>${t.cues.map((c) => `<li>${esc(c)}</li>`).join('')}</ol>
           <details>
-            <summary>Overview, instructions &amp; tips</summary>
-            <p>${esc(e.overview)}</p>
-            <h3>Instructions</h3>
-            <ol>${e.instructions.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
-            <h3>Tips</h3>
-            <ul>${e.tips.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+            <summary>${isVi ? 'Tổng quan, hướng dẫn &amp; mẹo' : 'Overview, instructions &amp; tips'}</summary>
+            <p>${esc(overview)}</p>
+            <h3>${isVi ? 'Hướng dẫn' : 'Instructions'}</h3>
+            <ol>${instructions.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+            <h3>${isVi ? 'Mẹo' : 'Tips'}</h3>
+            <ul>${tips.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
           </details>
           <code>${e.slug}</code>
         </div>
