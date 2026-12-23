@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GymPlan VN — Video Bài Tập, Lịch Tập & Log</title>
-<meta name="description" content="143 video bài tập gym 720p tiếng Việt, tạo lịch tập theo tuần và ghi log từng hiệp ngay trên điện thoại.">
+<title>GymPlan VN — Video Bài Tập, Lịch Tập &amp; Tiến Độ</title>
+<meta name="description" content="143 video bài tập gym 720p tiếng Việt, lịch tập thông minh theo tuần, ghi log từng hiệp và theo dõi tiến độ.">
 <meta name="theme-color" content="#0e0f11">
 <style>
   :root {
@@ -18,41 +18,43 @@
   button { cursor: pointer; }
 
   /* Top Nav */
-  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(14,15,17,.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-  .topbar-in { max-width: 1200px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(14,15,17,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .topbar-in { max-width: 1100px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
   .brand { font-weight: 800; font-size: 17px; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; margin-right: auto; }
   .brand-dot { width: 10px; height: 10px; border-radius: 99px; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
-  .tabs { display: flex; gap: 6px; background: var(--surface); padding: 4px; border-radius: 10px; border: 1px solid var(--line); }
+  .tabs { display: flex; gap: 4px; background: var(--surface); padding: 4px; border-radius: 10px; border: 1px solid var(--line); }
   .tab { border: 0; background: transparent; color: var(--muted); padding: 6px 12px; border-radius: 7px; font-weight: 600; font-size: 13.5px; }
   .tab.active { background: var(--accent); color: #fff; }
   .lang-sel { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: 6px 10px; font-size: 13px; }
 
-  .wrap { max-width: 1200px; margin: 0 auto; padding: 16px; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 14px 16px 84px; }
   .hidden { display: none !important; }
 
-  /* Filters */
+  /* Buttons */
+  .btn { border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 7px 11px; border-radius: 10px; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--accent); }
+  .btn-accent { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-sm { padding: 5px 9px; font-size: 12px; border-radius: 8px; }
+  .btn-ok { background: var(--ok-soft); border-color: rgba(52,211,153,.4); color: var(--ok); }
+  .btn-cta { width: 100%; padding: 13px 16px; font-size: 15px; font-weight: 700; border-radius: 12px; background: var(--accent); border: 0; color: #fff; display: flex; align-items: center; justify-content: center; gap: 8px; }
+
+  /* Filters & Exercises Grid */
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
   .filters input, .filters select { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font-size: 14px; }
   .filters input { flex: 1 1 210px; }
   .filters input:focus, .filters select:focus { outline: none; border-color: var(--accent); }
   .meta-row { display: flex; justify-content: space-between; align-items: center; margin: 4px 0 14px; color: var(--muted); font-size: 13px; }
-
-  /* Exercise Grid & Cards */
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
   video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
   .body { padding: 14px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-  .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
   .body h2 { font-size: 16.5px; margin: 0; line-height: 1.3; }
   .tags { display: flex; flex-wrap: wrap; gap: 5px; }
   .tag { font-size: 11.5px; padding: 2px 8px; border-radius: 99px; background: var(--surface); border: 1px solid var(--line); color: var(--muted); }
   .tag.lvl { color: var(--accent); border-color: rgba(255,107,61,.4); background: var(--accent-soft); }
-
-  /* Numbered Steps */
   .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; }
   .steps li { display: flex; gap: 9px; align-items: flex-start; }
   .num { flex: 0 0 21px; height: 21px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 11.5px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; }
-
   details { border-top: 1px solid var(--line); padding-top: 9px; font-size: 13px; color: var(--muted); }
   details summary { cursor: pointer; color: var(--accent); font-weight: 600; list-style: none; display: flex; align-items: center; gap: 6px; }
   details summary::before { content: "▸"; font-size: 11px; transition: transform .15s; }
@@ -60,64 +62,101 @@
   details p { margin: 8px 0; color: var(--fg); line-height: 1.5; }
   details h3 { margin: 10px 0 6px; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
   details ul { margin: 0; padding-inline-start: 18px; color: var(--fg); display: flex; flex-direction: column; gap: 4px; }
-
-  .btn { border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 7px 11px; border-radius: 9px; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
-  .btn:hover { border-color: var(--accent); }
-  .btn-accent { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .btn-sm { padding: 5px 9px; font-size: 12px; border-radius: 8px; }
-  .btn-ok { background: var(--ok-soft); border-color: rgba(52,211,153,.4); color: var(--ok); }
   .card-actions { margin-top: auto; padding-top: 6px; display: flex; gap: 8px; align-items: center; justify-content: space-between; }
   code.slug { font-size: 11.5px; color: var(--muted); }
 
-  /* Planner & Logger */
-  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin-bottom: 14px; }
-  .panel h2 { margin: 0 0 8px; font-size: 16px; }
-  .gen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 10px; }
-  .gen-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
-  .gen-grid select { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: 8px 10px; font-size: 13.5px; color: var(--fg); }
+  /* Planner Subtabs & Header (GymPlan style) */
+  .subtabs { display: flex; gap: 18px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+  .subtab { background: transparent; border: 0; border-bottom: 2px solid transparent; padding: 8px 2px; font-size: 14px; font-weight: 600; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; }
+  .subtab.active { color: var(--fg); border-bottom-color: var(--accent); }
 
-  .day-strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 12px; }
-  .day-btn { flex: 0 0 auto; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 13px; font-weight: 600; display: flex; flex-direction: column; align-items: center; min-width: 58px; }
-  .day-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--fg); }
-  .day-btn small { font-size: 11px; font-weight: 500; opacity: .8; }
+  .plan-hdr { margin-bottom: 14px; }
+  .plan-kicker { font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
+  .plan-h1 { font-size: 24px; font-weight: 800; margin: 0 0 4px; letter-spacing: -.02em; line-height: 1.2; }
+  .plan-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 10px; }
+  .plan-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
 
-  .stats-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; font-size: 13.5px; }
-  .plan-list { display: flex; flex-direction: column; gap: 12px; }
-  .plan-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
-  .plan-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
-  .plan-title { font-size: 16px; font-weight: 700; margin: 0 0 3px; }
-  .plan-sub { font-size: 12.5px; color: var(--muted); }
+  /* 7-day strip (GymPlan white active card) */
+  .day-strip { display: grid; grid-template-columns: repeat(7, minmax(64px, 1fr)); gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 10px; }
+  .day-card { padding: 9px 6px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); text-align: left; display: flex; flex-direction: column; gap: 3px; min-width: 64px; }
+  .day-card .d-lbl { font-size: 11px; opacity: .75; }
+  .day-card .d-split { font-size: 13px; font-weight: 700; color: var(--fg); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .day-card.rest .d-split { color: var(--muted); font-weight: 500; }
+  .day-card.active { background: #fff; border-color: #fff; color: #0e0f11; }
+  .day-card.active .d-lbl { color: #555; opacity: 1; }
+  .day-card.active .d-split { color: #0e0f11; }
+
+  .day-head { margin: 12px 0; }
+  .day-title-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .day-title { font-size: 22px; font-weight: 800; margin: 0; }
+  .day-meta { font-size: 12.5px; color: var(--muted); }
+
+  .sec-lbl { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; margin: 16px 0 8px; }
+
+  /* Warmup compact row */
+  .warmup-list { display: flex; flex-direction: column; gap: 8px; }
+  .warmup-row { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; text-align: left; width: 100%; }
+  .warmup-thumb { width: 56px; height: 36px; border-radius: 7px; object-fit: cover; background: #000; flex: 0 0 56px; }
+  .warmup-name { flex: 1; font-size: 14px; font-weight: 600; }
+  .warmup-rx { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+
+  /* Main Exercise cards */
+  .main-list { display: flex; flex-direction: column; gap: 12px; }
+  .ex-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .ex-media { position: relative; }
+  .ex-badge { position: absolute; top: 10px; left: 10px; width: 26px; height: 26px; border-radius: 8px; background: rgba(14,15,17,.85); border: 1px solid var(--line); color: #fff; font-weight: 800; font-size: 13px; display: flex; align-items: center; justify-content: center; z-index: 2; }
+  .ex-body { padding: 12px 14px 14px; }
+  .ex-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+  .ex-name { font-size: 16.5px; font-weight: 700; margin: 0 0 2px; }
+  .ex-rx { font-size: 12.5px; color: var(--muted); }
 
   .sets-table { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
-  .set-row { display: grid; grid-template-columns: 36px 1fr 1fr 78px 32px; gap: 6px; align-items: center; }
-  .set-row input { width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 8px; text-align: center; font-size: 14px; }
+  .set-row { display: grid; grid-template-columns: 32px 1fr 1fr 74px 28px; gap: 6px; align-items: center; }
+  .set-row input { width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 6px; text-align: center; font-size: 14px; }
   .set-row.done input { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.06); }
   .set-idx { font-size: 12px; color: var(--muted); text-align: center; font-weight: 700; }
   .set-hdr { font-size: 11px; color: var(--muted); text-align: center; text-transform: uppercase; letter-spacing: .04em; }
 
-  /* Modal */
+  /* Wizard / Edit Answers Panel */
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin-bottom: 14px; }
+  .gen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; margin-top: 10px; }
+  .gen-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+  .gen-grid select { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: 8px 10px; font-size: 13.5px; color: var(--fg); }
+
+  /* Progress Tab */
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 14px; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .kpi-val { font-size: 22px; font-weight: 800; color: var(--fg); }
+  .kpi-lbl { font-size: 12px; color: var(--muted); }
+
+  /* Sticky Rest Timer (compact single-row mobile) */
+  .rest-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 25; background: rgba(22,24,28,.96); backdrop-filter: blur(12px); border-top: 1px solid var(--line); padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); }
+  .rest-in { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .rest-bar.running { border-top-color: var(--accent); }
+  .rest-time { font-size: 19px; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 54px; }
+  .rest-bar.running .rest-time { color: var(--accent); }
+  .rest-ctrls { display: flex; gap: 4px; align-items: center; flex-wrap: nowrap; overflow-x: auto; }
+  .rest-ctrls .btn-sm { padding: 5px 7px; font-size: 11.5px; white-space: nowrap; }
+
+  /* Modal & Toast */
   .modal-bg { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.78); display: flex; align-items: center; justify-content: center; padding: 14px; }
   .modal { background: var(--card); border: 1px solid var(--line); border-radius: 16px; width: 100%; max-width: 540px; max-height: 90vh; overflow-y: auto; }
-  .modal-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--card); }
+  .modal-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--card); z-index: 2; }
   .modal-bar h3 { margin: 0; font-size: 16px; }
-  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #242830; border: 1px solid var(--accent); color: #fff; padding: 8px 14px; border-radius: 99px; font-size: 13px; z-index: 60; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
-  .rest-bar { position: sticky; bottom: 12px; z-index: 25; background: rgba(28,31,37,.95); backdrop-filter: blur(10px); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; box-shadow: 0 10px 28px rgba(0,0,0,.45); }
-  .rest-bar.running { border-color: var(--accent); }
-  .rest-time { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 68px; color: var(--fg); }
-  .rest-bar.running .rest-time { color: var(--accent); }
-  .rest-ctrls { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
-  footer { max-width: 1200px; margin: 0 auto; padding: 24px 16px 40px; color: var(--muted); font-size: 13px; }
-  footer a { color: var(--accent); }
+  .toast { position: fixed; bottom: 64px; left: 50%; transform: translateX(-50%); background: #242830; border: 1px solid var(--accent); color: #fff; padding: 8px 14px; border-radius: 99px; font-size: 13px; z-index: 60; box-shadow: 0 8px 24px rgba(0,0,0,.5); white-space: nowrap; }
+  .day-pick-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin: 12px 0; }
+  .day-pick-btn { padding: 10px 4px; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-weight: 700; font-size: 12.5px; }
+  .day-pick-btn.on { background: var(--accent); border-color: var(--accent); color: #fff; }
 </style>
 </head>
 <body>
 
 <header class="topbar">
   <div class="topbar-in">
-    <div class="brand"><span class="brand-dot"></span>GymPlan VN</div>
+    <div class="brand"><span class="brand-dot"></span>GYMPLAN VN</div>
     <nav class="tabs" aria-label="Điều hướng">
       <button class="tab active" data-tab="exercises">Bài tập</button>
-      <button class="tab" data-tab="planner">Lịch tập &amp; Log</button>
+      <button class="tab" data-tab="planner">Lịch tập</button>
     </nav>
     <select id="lang" class="lang-sel" aria-label="Ngôn ngữ">
       <option value="vi" selected>Tiếng Việt</option>
@@ -154,77 +193,120 @@
     <div class="grid" id="grid"></div>
   </section>
 
-  <!-- TAB 2: PLANNER & LOG -->
+  <!-- TAB 2: PLANNER & PROGRESS -->
   <section id="view-planner" class="hidden">
-    <div class="panel">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-        <h2 style="margin:0">Tạo lịch tập tuần tự động</h2>
+    <div class="subtabs">
+      <button class="subtab active" data-sub="schedule">📅 Lịch tập</button>
+      <button class="subtab" data-sub="progress">📈 Tiến độ</button>
+    </div>
+
+    <div id="sub-schedule">
+      <div class="plan-hdr">
+        <div class="plan-kicker" id="plan-kicker">Tăng cơ · Mới bắt đầu</div>
+        <h1 class="plan-h1" id="plan-title">Lịch tập tuần của bạn</h1>
+        <p class="plan-sub" id="plan-sub">Đã tối ưu số hiệp cho mục tiêu và trình độ của bạn.</p>
+        <div class="plan-bar">
+          <span>Đã lưu trên thiết bị này</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn btn-sm" id="btn-edit-answers">✎ Sửa câu trả lời</button>
+            <button class="btn btn-sm" id="btn-export">Sao lưu</button>
+            <button class="btn btn-sm" id="btn-import">Nhập JSON</button>
+            <input type="file" id="file-import" accept="application/json" class="hidden">
+          </div>
+        </div>
+      </div>
+
+      <!-- Wizard Panel (toggleable) -->
+      <div class="panel hidden" id="wizard-panel">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <strong style="font-size:15px">Thiết lập lịch tập</strong>
+          <button class="btn btn-sm" id="btn-close-wiz">Đóng</button>
+        </div>
+        <div class="gen-grid">
+          <label>Mục tiêu
+            <select id="gen-goal">
+              <option value="muscle">Tăng cơ</option>
+              <option value="strength">Tăng sức mạnh</option>
+              <option value="fatloss">Giảm mỡ / Bền bỉ</option>
+            </select>
+          </label>
+          <label>Trình độ
+            <select id="gen-level">
+              <option value="beginner">Mới bắt đầu</option>
+              <option value="intermediate">Trung bình</option>
+              <option value="advanced">Nâng cao</option>
+            </select>
+          </label>
+          <label>Dụng cụ
+            <select id="gen-equip">
+              <option value="gym">Đầy đủ phòng gym</option>
+              <option value="home_db">Tạ đơn tại nhà</option>
+              <option value="bodyweight">Trọng lượng cơ thể</option>
+            </select>
+          </label>
+          <label>Số buổi / tuần
+            <select id="gen-days">
+              <option value="3">3 buổi</option>
+              <option value="4">4 buổi</option>
+              <option value="5" selected>5 buổi</option>
+              <option value="6">6 buổi</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn-accent" id="btn-gen" style="width:100%;margin-top:10px">Tạo lại lịch tuần</button>
+      </div>
+
+      <div class="day-strip" id="day-strip"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px">
+        <button class="btn btn-sm" id="btn-days-cfg">📅 Ngày tập</button>
         <div style="display:flex;gap:6px">
-          <button class="btn btn-sm" id="btn-export">Sao lưu JSON</button>
-          <button class="btn btn-sm" id="btn-import">Khôi phục</button>
-          <input type="file" id="file-import" accept="application/json" class="hidden">
+          <button class="btn btn-sm" id="btn-add-from-lib">+ Thêm bài</button>
+          <button class="btn btn-sm" id="btn-clear-day">Đặt ngày nghỉ</button>
         </div>
       </div>
-      <div class="gen-grid">
-        <label>Mục tiêu
-          <select id="gen-goal">
-            <option value="muscle">Tăng cơ (Hypertrophy)</option>
-            <option value="strength">Tăng sức mạnh</option>
-            <option value="fatloss">Giảm mỡ / Bền bỉ</option>
-          </select>
-        </label>
-        <label>Dụng cụ có sẵn
-          <select id="gen-equip">
-            <option value="gym">Đầy đủ phòng gym</option>
-            <option value="home_db">Tạ đơn tại nhà</option>
-            <option value="bodyweight">Chỉ dùng trọng lượng cơ thể</option>
-          </select>
-        </label>
-        <label>Số buổi / tuần
-          <select id="gen-days">
-            <option value="3">3 buổi (Full Body)</option>
-            <option value="4" selected>4 buổi (Upper / Lower)</option>
-            <option value="5">5 buổi (Push / Pull / Legs + Upper/Lower)</option>
-            <option value="6">6 buổi (Push / Pull / Legs x2)</option>
-          </select>
-        </label>
-        <div style="display:flex;align-items:flex-end">
-          <button class="btn btn-accent" id="btn-gen" style="width:100%">Tạo lịch tuần</button>
+
+      <div class="day-head">
+        <div class="day-title-row">
+          <h2 class="day-title" id="day-title"></h2>
+          <span class="day-meta" id="day-meta"></span>
         </div>
+        <button class="btn-cta" id="btn-start-workout">▶ Bắt đầu tập</button>
       </div>
+
+      <div id="workout-body"></div>
     </div>
 
-    <div class="day-strip" id="day-strip"></div>
-
-    <div class="stats-bar">
-      <div id="day-summary">Chọn ngày để xem bài tập và ghi log hiệp tập.</div>
-      <div style="display:flex;gap:6px">
-        <button class="btn btn-sm" id="btn-add-from-lib">+ Thêm bài tập</button>
-        <button class="btn btn-sm" id="btn-clear-day">Xóa ngày này</button>
-      </div>
-    </div>
-
-    <div class="plan-list" id="plan-list"></div>
-
-    <div class="rest-bar" id="rest-bar">
-      <div style="display:flex;align-items:center;gap:10px">
-        <span style="font-size:12px;color:var(--muted);font-weight:600">NGHỈ GIỮA HIỆP</span>
-        <span class="rest-time" id="rest-time">01:30</span>
-      </div>
-      <div class="rest-ctrls">
-        <button class="btn btn-sm" data-preset="60">60s</button>
-        <button class="btn btn-sm btn-accent" data-preset="90">90s</button>
-        <button class="btn btn-sm" data-preset="120">120s</button>
-        <button class="btn btn-sm" id="rest-minus">-15s</button>
-        <button class="btn btn-sm" id="rest-plus">+15s</button>
-        <button class="btn btn-sm btn-ok" id="rest-toggle">▶ Chạy</button>
-        <button class="btn btn-sm" id="rest-reset">↺</button>
-      </div>
+    <!-- PROGRESS SUBTAB -->
+    <div id="sub-progress" class="hidden">
+      <div class="kpi-grid" id="kpi-grid"></div>
+      <div class="sec-lbl">Kỷ lục cá nhân (PR)</div>
+      <div id="pr-list" class="main-list"></div>
+      <div class="sec-lbl">Lịch sử buổi tập gần đây</div>
+      <div id="hist-list" class="main-list"></div>
     </div>
   </section>
 </main>
 
-<!-- EXERCISE DETAIL MODAL -->
+<!-- STICKY REST TIMER (shown in Lịch tập) -->
+<div class="rest-bar hidden" id="rest-bar">
+  <div class="rest-in">
+    <div style="display:flex;align-items:center;gap:8px">
+      <span style="font-size:11px;color:var(--muted);font-weight:700">NGHỈ</span>
+      <span class="rest-time" id="rest-time">01:30</span>
+    </div>
+    <div class="rest-ctrls">
+      <button class="btn btn-sm" data-preset="60">60s</button>
+      <button class="btn btn-sm btn-accent" data-preset="90">90s</button>
+      <button class="btn btn-sm" data-preset="120">120s</button>
+      <button class="btn btn-sm" id="rest-minus">-15</button>
+      <button class="btn btn-sm" id="rest-plus">+15</button>
+      <button class="btn btn-sm btn-ok" id="rest-toggle">▶</button>
+      <button class="btn btn-sm" id="rest-reset">↺</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL (Video/Guide OR Training Days Picker) -->
 <div id="modal-bg" class="modal-bg hidden" role="dialog" aria-modal="true">
   <div class="modal">
     <div class="modal-bar">
@@ -235,25 +317,33 @@
   </div>
 </div>
 
-<footer>
-  Dữ liệu bài tập: <a href="data/exercises.json">exercises.json</a> · Giấy phép <a href="LICENSE">CC0 1.0</a> · Lịch tập &amp; log lưu trực tiếp trên thiết bị (localStorage).
-</footer>
-
 <script type="module">
   const $ = (id) => document.getElementById(id);
   const DAYS = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'CN'];
-  const STORE_PLAN = 'gp_vn_plan_v1';
+  const STORE_PLAN = 'gp_vn_plan_v2';
   const STORE_LOG = 'gp_vn_logs_v1';
-  const lvlVi = { beginner: 'Cơ bản', intermediate: 'Trung bình', advanced: 'Nâng cao' };
+  const lvlVi = { beginner: 'Mới bắt đầu', intermediate: 'Trung bình', advanced: 'Nâng cao' };
+  const goalVi = { muscle: 'Tăng cơ', strength: 'Tăng sức mạnh', fatloss: 'Giảm mỡ' };
 
   const [exercises, muscles, equipment] = await Promise.all(
     ['exercises', 'muscles', 'equipment'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())));
   const exBySlug = Object.fromEntries(exercises.map((e) => [e.slug, e]));
+  const exById = Object.fromEntries(exercises.map((e) => [e.id, e]));
+
+  const defaultPlan = () => ({
+    goal: 'muscle', level: 'beginner', equip: 'gym', daysCount: 5,
+    title: 'Lịch 5 buổi đẩy, kéo, chân + trên / dưới',
+    activeDays: [true, true, true, false, true, true, false],
+    splits: ['Đẩy', 'Kéo', 'Chân', 'Nghỉ', 'Thân trên B', 'Thân dưới', 'Nghỉ'],
+    days: { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] }
+  });
 
   let state = {
     tab: 'exercises',
-    day: (new Date().getDay() + 6) % 7, // 0=Mon..6=Sun
-    plan: JSON.parse(localStorage.getItem(STORE_PLAN) || '{"0":[],"1":[],"2":[],"3":[],"4":[],"5":[],"6":[]}'),
+    sub: 'schedule',
+    day: (new Date().getDay() + 6) % 7,
+    workoutMode: false,
+    plan: JSON.parse(localStorage.getItem(STORE_PLAN) || 'null') || defaultPlan(),
     logs: JSON.parse(localStorage.getItem(STORE_LOG) || '{}')
   };
 
@@ -261,11 +351,11 @@
   const savePlan = () => localStorage.setItem(STORE_PLAN, JSON.stringify(state.plan));
   const saveLogs = () => localStorage.setItem(STORE_LOG, JSON.stringify(state.logs));
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const isWarmup = (e) => e.type === 'mobility' || e.type === 'recovery';
 
   function toast(msg) {
     const el = document.createElement('div');
-    el.className = 'toast';
-    el.textContent = msg;
+    el.className = 'toast'; el.textContent = msg;
     document.body.appendChild(el);
     setTimeout(() => el.remove(), 2000);
   }
@@ -285,8 +375,7 @@
   function tEx(e, lang) {
     const t = lang === 'en' ? e : (e.translations[lang] || e);
     return {
-      name: t.name,
-      cues: t.cues,
+      name: t.name, cues: t.cues,
       overview: t.overview || e.overview,
       instructions: t.instructions || e.instructions,
       tips: t.tips || e.tips,
@@ -301,24 +390,72 @@
   }
 
   function addToDay(slug, dayIdx = state.day) {
-    const list = state.plan[dayIdx] || (state.plan[dayIdx] = []);
+    const list = state.plan.days[dayIdx] || (state.plan.days[dayIdx] = []);
     if (!list.includes(slug)) {
       list.push(slug);
+      if (state.plan.splits[dayIdx] === 'Nghỉ') state.plan.splits[dayIdx] = 'Tùy chọn';
       savePlan();
       toast(`Đã thêm vào ${DAYS[dayIdx]}`);
-    } else {
-      toast(`Bài này đã có trong ${DAYS[dayIdx]}`);
-    }
+    } else toast(`Bài này đã có trong ${DAYS[dayIdx]}`);
     if (state.tab === 'planner') renderPlanner();
   }
 
+  // Generate balanced plan
+  function generatePlan(keepCustomDays = false) {
+    const goal = $('gen-goal').value, level = $('gen-level').value, eqMode = $('gen-equip').value;
+    const daysCount = parseInt($('gen-days').value, 10);
+    const allow = (e) => eqMode === 'gym' ? true : eqMode === 'bodyweight' ? e.equipment.every((q) => q === 'bodyweight') : e.equipment.every((q) => q === 'dumbbell' || q === 'bodyweight' || q === 'bench');
+    const pool = exercises.filter(allow);
+    const pick = (mArr, n, warmup = false) => {
+      const cand = pool.filter((e) => (warmup ? isWarmup(e) : !isWarmup(e)) && mArr.includes(e.primaryMuscle));
+      cand.sort((a, b) => (a.type === 'compound' ? -1 : 1) - (b.type === 'compound' ? -1 : 1));
+      return cand.slice(0, n).map((c) => c.slug);
+    };
+
+    const wu = (m) => pick(m, 2, true);
+    const push = () => [...wu(['shoulders', 'chest']), ...pick(['chest'], 2), ...pick(['shoulders'], 2), ...pick(['triceps'], 1)];
+    const pull = () => [...wu(['upper-back', 'lats']), ...pick(['lats', 'upper-back'], 2), ...pick(['biceps'], 2), ...pick(['abs'], 1)];
+    const legs = () => [...wu(['hips', 'hamstrings', 'glutes']), ...pick(['quads'], 2), ...pick(['hamstrings', 'glutes'], 2), ...pick(['calves'], 1)];
+    const upper = () => [...wu(['shoulders', 'upper-back']), ...pick(['chest'], 2), ...pick(['lats', 'upper-back'], 2), ...pick(['shoulders'], 1), ...pick(['biceps', 'triceps'], 1)];
+    const lower = () => [...wu(['hips', 'glutes']), ...pick(['quads'], 2), ...pick(['hamstrings'], 1), ...pick(['glutes'], 1), ...pick(['abs'], 1)];
+    const full = () => [...wu(['hips', 'shoulders']), ...pick(['chest'], 1), ...pick(['lats', 'upper-back'], 1), ...pick(['quads'], 1), ...pick(['hamstrings', 'glutes'], 1), ...pick(['shoulders'], 1)];
+
+    const presets = {
+      3: { title: 'Lịch 3 buổi toàn thân (Full Body)', slots: [['Toàn thân A', full()], ['Toàn thân B', full()], ['Toàn thân C', full()]], defDays: [0, 2, 4] },
+      4: { title: 'Lịch 4 buổi trên / dưới (Upper / Lower)', slots: [['Thân trên A', upper()], ['Thân dưới A', lower()], ['Thân trên B', upper()], ['Thân dưới B', lower()]], defDays: [0, 1, 3, 4] },
+      5: { title: 'Lịch 5 buổi đẩy, kéo, chân + trên / dưới', slots: [['Đẩy', push()], ['Kéo', pull()], ['Chân', legs()], ['Thân trên', upper()], ['Thân dưới', lower()]], defDays: [0, 1, 2, 4, 5] },
+      6: { title: 'Lịch 6 buổi đẩy, kéo, chân x2', slots: [['Đẩy A', push()], ['Kéo A', pull()], ['Chân A', legs()], ['Đẩy B', push()], ['Kéo B', pull()], ['Chân B', legs()]], defDays: [0, 1, 2, 3, 4, 5] }
+    };
+
+    const p = presets[daysCount];
+    let activeIndices = keepCustomDays
+      ? state.plan.activeDays.map((v, i) => v ? i : -1).filter((i) => i >= 0)
+      : p.defDays;
+    if (!activeIndices.length) activeIndices = p.defDays;
+
+    const nextDays = { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
+    const nextSplits = Array(7).fill('Nghỉ');
+    const nextActive = Array(7).fill(false);
+    activeIndices.forEach((dIdx, k) => {
+      const slot = p.slots[k % p.slots.length];
+      nextActive[dIdx] = true;
+      nextSplits[dIdx] = slot[0];
+      nextDays[dIdx] = slot[1];
+    });
+
+    state.plan = { goal, level, equip: eqMode, daysCount: activeIndices.length, title: p.title, activeDays: nextActive, splits: nextSplits, days: nextDays };
+    savePlan();
+    renderPlanner();
+    toast(`Đã tạo ${p.title}`);
+  }
+
+  // First-time seed
+  if (Object.values(state.plan.days).every((a) => !a.length)) generatePlan(false);
+
   function renderExercises() {
-    const q = $('q').value.trim().toLowerCase();
-    const lang = $('lang').value;
-    const isVi = lang === 'vi';
+    const q = $('q').value.trim().toLowerCase(), lang = $('lang').value, isVi = lang === 'vi';
     fill($('muscle'), muscles, lang);
     fill($('equip'), equipment, lang);
-
     const list = exercises.filter((e) =>
       (!$('muscle').value || e.primaryMuscle === $('muscle').value || e.secondaryMuscles.includes($('muscle').value)) &&
       (!$('equip').value || e.equipment.includes($('equip').value)) &&
@@ -334,14 +471,8 @@
       return `<article class="card">
         <video muted loop playsinline preload="none" data-src="${e.video.path}"></video>
         <div class="body">
-          <div class="card-head">
-            <h2>${esc(x.name)}</h2>
-          </div>
-          <div class="tags">
-            <span class="tag lvl">${esc(x.lvl)}</span>
-            <span class="tag">${esc(x.muscle)}</span>
-            ${x.equip.map((q) => `<span class="tag">${esc(q)}</span>`).join('')}
-          </div>
+          <h2>${esc(x.name)}</h2>
+          <div class="tags"><span class="tag lvl">${esc(x.lvl)}</span><span class="tag">${esc(x.muscle)}</span>${x.equip.map((q) => `<span class="tag">${esc(q)}</span>`).join('')}</div>
           ${renderSteps(x.cues)}
           <details>
             <summary>${isVi ? 'Cách thực hiện, mẹo &amp; tổng quan' : 'Instructions, tips &amp; overview'}</summary>
@@ -362,8 +493,7 @@
   }
 
   function getLastSet(slug) {
-    const dates = Object.keys(state.logs).sort().reverse();
-    for (const d of dates) {
+    for (const d of Object.keys(state.logs).sort().reverse()) {
       const sets = state.logs[d]?.[slug];
       if (sets?.length) return sets[sets.length - 1];
     }
@@ -397,103 +527,131 @@
 
   function renderPlanner() {
     const lang = $('lang').value;
+    const totalWeekly = Object.values(state.plan.days).reduce((a, b) => a + b.length, 0);
+    $('plan-kicker').textContent = `${goalVi[state.plan.goal] || 'Tăng cơ'} · ${lvlVi[state.plan.level] || 'Mới bắt đầu'}`;
+    $('plan-title').textContent = state.plan.title;
+    $('plan-sub').textContent = `${totalWeekly} bài mỗi tuần · Mỗi buổi tối ưu hoàn thành trước 60 phút.`;
+
     $('day-strip').innerHTML = DAYS.map((d, i) => {
-      const cnt = (state.plan[i] || []).length;
-      return `<button class="day-btn ${i === state.day ? 'active' : ''}" data-day="${i}"><span>${d}</span><small>${cnt} bài</small></button>`;
+      const split = state.plan.splits[i] || ((state.plan.days[i] || []).length ? 'Tập' : 'Nghỉ');
+      const isRest = !(state.plan.days[i] || []).length;
+      return `<button class="day-card ${i === state.day ? 'active' : ''} ${isRest ? 'rest' : ''}" data-day="${i}">
+        <span class="d-lbl">${d}</span>
+        <span class="d-split">${esc(split)}</span>
+      </button>`;
     }).join('');
 
-    const slugs = state.plan[state.day] || [];
-    const dk = todayKey();
-    let doneEx = 0, doneSets = 0;
-    slugs.forEach((s) => {
-      const sets = state.logs[dk]?.[s] || [];
-      const dCount = sets.filter((x) => x.done).length;
-      if (dCount > 0) doneEx++;
-      doneSets += dCount;
-    });
-    $('day-summary').innerHTML = `<strong>${DAYS[state.day]}</strong> (${dk}): ${slugs.length} bài · Hoàn thành <strong>${doneEx}/${slugs.length}</strong> bài (${doneSets} hiệp)`;
+    const slugs = state.plan.days[state.day] || [];
+    const exList = slugs.map((s) => exBySlug[s]).filter(Boolean);
+    const warmups = exList.filter(isWarmup);
+    const mains = exList.filter((e) => !isWarmup(e));
+    const muscleSet = [...new Set(mains.map((e) => muscles[e.primaryMuscle].label[lang] || muscles[e.primaryMuscle].label.en))];
+    const estMin = exList.length ? Math.max(15, warmups.length * 3 + mains.length * 7) : 0;
 
-    if (!slugs.length) {
-      $('plan-list').innerHTML = `<div class="panel" style="text-align:center;color:var(--muted)">Chưa có bài tập cho ${DAYS[state.day]}. Bấm <strong>Tạo lịch tuần</strong> ở trên hoặc <strong>+ Thêm bài tập</strong> từ thư viện.</div>`;
+    $('day-title').textContent = state.plan.splits[state.day] || DAYS[state.day];
+    $('day-meta').textContent = exList.length ? `⏱ Khoảng ${estMin} phút · ${muscleSet.join(', ')}` : 'Ngày nghỉ phục hồi';
+    $('btn-start-workout').classList.toggle('hidden', !exList.length);
+    $('btn-start-workout').textContent = state.workoutMode ? '✓ Đang trong buổi tập (Thu gọn)' : '▶ Bắt đầu tập';
+
+    io.disconnect();
+    if (!exList.length) {
+      $('workout-body').innerHTML = `<div class="panel" style="text-align:center;color:var(--muted)">Hôm nay là ngày nghỉ. Bấm <strong>+ Thêm bài</strong> nếu muốn tập thêm, hoặc chọn ngày khác.</div>`;
       return;
     }
 
-    $('plan-list').innerHTML = slugs.map((slug) => {
-      const e = exBySlug[slug];
-      if (!e) return '';
-      const x = tEx(e, lang);
-      const sets = getDaySets(slug);
-      const pr = getPR(slug);
-      return `<div class="plan-item" data-slug="${slug}">
-        <div class="plan-top">
-          <div>
-            <div class="plan-title">${esc(x.name)}</div>
-            <div class="plan-sub">${esc(x.muscle)} · ${esc(x.lvl)}${pr ? ` · PR: <strong>${pr} kg</strong>` : ''}</div>
+    let html = '';
+    if (warmups.length) {
+      html += `<div class="sec-lbl">KHỞI ĐỘNG</div><div class="warmup-list">` +
+        warmups.map((e) => {
+          const x = tEx(e, lang);
+          return `<button class="warmup-row" data-modal="${e.slug}">
+            <video class="warmup-thumb" src="${e.video.path}" muted playsinline preload="metadata"></video>
+            <span class="warmup-name">${esc(x.name)}</span>
+            <span class="warmup-rx">2 × 45 s ›</span>
+          </button>`;
+        }).join('') + `</div>`;
+    }
+
+    html += `<div class="sec-lbl">BÀI TẬP CHÍNH</div><div class="main-list">` +
+      mains.map((e, idx) => {
+        const x = tEx(e, lang);
+        const sets = getDaySets(e.slug);
+        const pr = getPR(e.slug);
+        const doneCount = sets.filter((s) => s.done).length;
+        const rxText = state.plan.goal === 'strength' ? '4 × 5–6 · Nghỉ 120s' : state.plan.goal === 'fatloss' ? '3 × 12–15 · Nghỉ 60s' : '3 × 8–12 · Nghỉ 90s';
+        return `<article class="ex-card" data-slug="${e.slug}">
+          <div class="ex-media">
+            <span class="ex-badge">${idx + 1}</span>
+            <video muted loop playsinline preload="none" data-src="${e.video.path}"></video>
           </div>
-          <div style="display:flex;gap:6px">
-            <button class="btn btn-sm" data-modal="${slug}">Video</button>
-            <button class="btn btn-sm" data-rm="${slug}">Xóa</button>
+          <div class="ex-body">
+            <div class="ex-top">
+              <div>
+                <h3 class="ex-name">${esc(x.name)}</h3>
+                <div class="ex-rx">${rxText}${pr ? ` · PR: <strong>${pr} kg</strong>` : ''} · Đã xong ${doneCount}/${sets.length}</div>
+              </div>
+              <div style="display:flex;gap:5px">
+                <button class="btn btn-sm" data-modal="${e.slug}">Hướng dẫn</button>
+                <button class="btn btn-sm" data-rm="${e.slug}">×</button>
+              </div>
+            </div>
+            ${state.workoutMode ? `
+              <div class="sets-table">
+                <div class="set-row set-hdr"><span>Hiệp</span><span>Kg</span><span>Rep</span><span>Xong</span><span></span></div>
+                ${sets.map((s, sIdx) => `
+                  <div class="set-row ${s.done ? 'done' : ''}" data-idx="${sIdx}">
+                    <span class="set-idx">${sIdx + 1}</span>
+                    <input type="number" step="0.5" min="0" placeholder="0" value="${esc(s.kg)}" data-field="kg">
+                    <input type="number" min="1" placeholder="10" value="${esc(s.reps)}" data-field="reps">
+                    <button class="btn btn-sm ${s.done ? 'btn-ok' : ''}" data-toggle="${sIdx}">${s.done ? '✓ Xong' : 'Chưa'}</button>
+                    <button class="btn btn-sm" data-delset="${sIdx}">×</button>
+                  </div>`).join('')}
+              </div>
+              <button class="btn btn-sm" style="margin-top:8px" data-addset="${e.slug}">+ Thêm hiệp</button>
+            ` : `<button class="btn btn-sm" style="width:100%" data-open-log="1">Ghi log hiệp tập (${doneCount}/${sets.length})</button>`}
           </div>
-        </div>
-        <div class="sets-table">
-          <div class="set-row set-hdr"><span>Hiệp</span><span>Kg</span><span>Rep</span><span>Xong</span><span></span></div>
-          ${sets.map((s, idx) => `
-            <div class="set-row ${s.done ? 'done' : ''}" data-idx="${idx}">
-              <span class="set-idx">${idx + 1}</span>
-              <input type="number" step="0.5" min="0" placeholder="0" value="${esc(s.kg)}" data-field="kg">
-              <input type="number" min="1" placeholder="10" value="${esc(s.reps)}" data-field="reps">
-              <button class="btn btn-sm ${s.done ? 'btn-ok' : ''}" data-toggle="${idx}">${s.done ? '✓ Xong' : 'Chưa'}</button>
-              <button class="btn btn-sm" data-delset="${idx}" title="Xóa hiệp">×</button>
-            </div>`).join('')}
-        </div>
-        <button class="btn btn-sm" style="margin-top:8px" data-addset="${slug}">+ Thêm hiệp</button>
-      </div>`;
-    }).join('');
+        </article>`;
+      }).join('') + `</div>`;
+
+    $('workout-body').innerHTML = html;
+    $('workout-body').querySelectorAll('video[data-src]').forEach((v) => io.observe(v));
   }
 
-  function generatePlan() {
-    const goal = $('gen-goal').value;
-    const eqMode = $('gen-equip').value;
-    const daysCount = parseInt($('gen-days').value, 10);
-
-    const allowEquip = (e) => {
-      if (eqMode === 'gym') return true;
-      if (eqMode === 'bodyweight') return e.equipment.every((q) => q === 'bodyweight');
-      return e.equipment.every((q) => q === 'dumbbell' || q === 'bodyweight' || q === 'bench');
-    };
-    const pool = exercises.filter(allowEquip);
-    const pick = (musclesArr, n) => {
-      const cand = pool.filter((e) => musclesArr.includes(e.primaryMuscle));
-      cand.sort((a, b) => (a.type === 'compound' ? -1 : 1) - (b.type === 'compound' ? -1 : 1));
-      const out = [];
-      for (const c of cand) {
-        if (out.length >= n) break;
-        if (!out.includes(c.slug)) out.push(c.slug);
-      }
-      return out;
-    };
-
-    const push = () => [...pick(['chest'], 2), ...pick(['shoulders'], 2), ...pick(['triceps'], 1)];
-    const pull = () => [...pick(['lats', 'upper-back', 'middle-back'], 2), ...pick(['biceps'], 2), ...pick(['abs'], 1)];
-    const legs = () => [...pick(['quads'], 2), ...pick(['hamstrings', 'glutes'], 2), ...pick(['calves'], 1)];
-    const upper = () => [...pick(['chest'], 2), ...pick(['lats', 'upper-back'], 2), ...pick(['shoulders'], 1), ...pick(['biceps', 'triceps'], 1)];
-    const lower = () => [...pick(['quads'], 2), ...pick(['hamstrings'], 1), ...pick(['glutes'], 1), ...pick(['abs'], 1)];
-    const full = () => [...pick(['chest'], 1), ...pick(['lats', 'upper-back'], 1), ...pick(['quads'], 1), ...pick(['hamstrings', 'glutes'], 1), ...pick(['shoulders'], 1), ...pick(['abs'], 1)];
-
-    const templates = {
-      3: { 0: full(), 2: full(), 4: full() },
-      4: { 0: upper(), 1: lower(), 3: upper(), 4: lower() },
-      5: { 0: push(), 1: pull(), 2: legs(), 4: upper(), 5: lower() },
-      6: { 0: push(), 1: pull(), 2: legs(), 3: push(), 4: pull(), 5: legs() }
-    };
-    const next = { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
-    Object.entries(templates[daysCount]).forEach(([d, list]) => {
-      next[d] = goal === 'fatloss' ? list.slice(0, 6) : list.slice(0, 5);
+  function renderProgress() {
+    const dates = Object.keys(state.logs).sort().reverse();
+    let totalSessions = 0, totalSets = 0, totalVol = 0;
+    const prs = {};
+    dates.forEach((d) => {
+      let dayDone = 0;
+      Object.entries(state.logs[d]).forEach(([slug, sets]) => {
+        sets.forEach((s) => {
+          if (s.done) {
+            dayDone++; totalSets++;
+            const w = parseFloat(s.kg) || 0, r = parseInt(s.reps, 10) || 0;
+            totalVol += w * r;
+            if (w > (prs[slug] || 0)) prs[slug] = w;
+          }
+        });
+      });
+      if (dayDone > 0) totalSessions++;
     });
-    state.plan = next;
-    savePlan();
-    renderPlanner();
-    toast(`Đã tạo lịch ${daysCount} buổi/tuần`);
+
+    $('kpi-grid').innerHTML = `
+      <div class="kpi"><div class="kpi-val">${totalSessions}</div><div class="kpi-lbl">Buổi đã tập</div></div>
+      <div class="kpi"><div class="kpi-val">${totalSets}</div><div class="kpi-lbl">Hiệp hoàn thành</div></div>
+      <div class="kpi"><div class="kpi-val">${Math.round(totalVol).toLocaleString()} kg</div><div class="kpi-lbl">Tổng khối lượng</div></div>`;
+
+    const lang = $('lang').value;
+    const prEntries = Object.entries(prs).sort((a, b) => b[1] - a[1]);
+    $('pr-list').innerHTML = prEntries.length
+      ? prEntries.map(([slug, w]) => `<div class="panel" style="margin:0;display:flex;justify-content:space-between"><span>${esc(exBySlug[slug] ? tEx(exBySlug[slug], lang).name : slug)}</span><strong>${w} kg</strong></div>`).join('')
+      : `<div class="panel" style="color:var(--muted)">Chưa có kỷ lục nào. Hãy tick <strong>✓ Xong</strong> ở tab Lịch tập để ghi nhận.</div>`;
+
+    $('hist-list').innerHTML = dates.slice(0, 10).map((d) => {
+      const done = Object.values(state.logs[d]).flat().filter((s) => s.done).length;
+      if (!done) return '';
+      return `<div class="panel" style="margin:0;display:flex;justify-content:space-between"><span>${d}</span><span>${done} hiệp hoàn thành</span></div>`;
+    }).filter(Boolean).join('') || `<div class="panel" style="color:var(--muted)">Chưa có lịch sử tập.</div>`;
   }
 
   function openModal(slug) {
@@ -513,21 +671,91 @@
     $('modal-bg').classList.remove('hidden');
   }
 
+  function openDaysPicker() {
+    $('m-title').textContent = 'Chọn ngày tập trong tuần';
+    const renderPick = () => {
+      $('m-body').innerHTML = `
+        <p style="margin:0;font-size:13.5px;color:var(--muted)">Chạm để bật/tắt ngày tập, sau đó bấm Áp dụng để tự chia lại lịch.</p>
+        <div class="day-pick-grid">${DAYS.map((d, i) => `<button class="day-pick-btn ${state.plan.activeDays[i] ? 'on' : ''}" data-dp="${i}">${d}</button>`).join('')}</div>
+        <button class="btn btn-accent" id="dp-apply" style="width:100%">Áp dụng ngày tập</button>`;
+    };
+    renderPick();
+    $('m-body').onclick = (ev) => {
+      const b = ev.target.closest('[data-dp]');
+      if (b) {
+        const i = parseInt(b.dataset.dp, 10);
+        state.plan.activeDays[i] = !state.plan.activeDays[i];
+        renderPick();
+      } else if (ev.target.id === 'dp-apply') {
+        const cnt = state.plan.activeDays.filter(Boolean).length;
+        if (cnt >= 3 && cnt <= 6) $('gen-days').value = String(cnt);
+        generatePlan(true);
+        $('modal-bg').classList.add('hidden');
+      }
+    };
+    $('modal-bg').classList.remove('hidden');
+  }
+
+  // Import JSON (supports both native backup and GymPlan exported base64 format)
+  function importAnyJson(data) {
+    if (data.app === 'gymplan' && data.plan) {
+      const decoded = JSON.parse(atob(data.plan));
+      const a = decoded.a || {};
+      const x = decoded.x || [];
+      const nextDays = { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
+      const nextSplits = Array(7).fill('Nghỉ');
+      const nextActive = Array(7).fill(false);
+      const splitNames = ['Đẩy', 'Kéo', 'Chân', 'Thân trên', 'Thân dưới', 'Bổ trợ'];
+      const slotMap = x.length === 5 ? [0, 1, 2, 4, 5] : x.map((_, idx) => idx % 7);
+      x.forEach((ids, k) => {
+        const dIdx = slotMap[k];
+        nextActive[dIdx] = true;
+        nextSplits[dIdx] = splitNames[k] || `Buổi ${k + 1}`;
+        nextDays[dIdx] = ids.map((id) => exById[id]?.slug).filter(Boolean);
+      });
+      state.plan = {
+        goal: a.g || 'muscle',
+        level: a.l === 2 ? 'intermediate' : a.l === 3 ? 'advanced' : 'beginner',
+        equip: 'gym',
+        daysCount: x.length,
+        title: `Lịch ${x.length} buổi nhập từ GymPlan`,
+        activeDays: nextActive,
+        splits: nextSplits,
+        days: nextDays
+      };
+      savePlan(); renderPlanner();
+      return toast('Đã nhập lịch từ GymPlan sang tiếng Việt!');
+    }
+    if (data.plan) { state.plan = data.plan; savePlan(); }
+    if (data.logs) { state.logs = data.logs; saveLogs(); }
+    renderPlanner();
+    toast('Đã khôi phục dữ liệu');
+  }
+
   function switchTab(tab) {
     state.tab = tab;
     document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
     $('view-exercises').classList.toggle('hidden', tab !== 'exercises');
     $('view-planner').classList.toggle('hidden', tab !== 'planner');
+    $('rest-bar').classList.toggle('hidden', tab !== 'planner' || state.sub !== 'schedule');
     if (tab === 'exercises') renderExercises();
-    else renderPlanner();
+    else if (state.sub === 'schedule') renderPlanner();
+    else renderProgress();
+  }
+
+  function switchSub(sub) {
+    state.sub = sub;
+    document.querySelectorAll('.subtab').forEach((b) => b.classList.toggle('active', b.dataset.sub === sub));
+    $('sub-schedule').classList.toggle('hidden', sub !== 'schedule');
+    $('sub-progress').classList.toggle('hidden', sub !== 'progress');
+    $('rest-bar').classList.toggle('hidden', state.tab !== 'planner' || sub !== 'schedule');
+    if (sub === 'schedule') renderPlanner(); else renderProgress();
   }
 
   // Events
   document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.tab)));
-  ['q', 'muscle', 'equip', 'level', 'lang'].forEach((id) => $(id).addEventListener('input', () => {
-    if (state.tab === 'exercises') renderExercises();
-    else renderPlanner();
-  }));
+  document.querySelectorAll('.subtab').forEach((b) => b.addEventListener('click', () => switchSub(b.dataset.sub)));
+  ['q', 'muscle', 'equip', 'level', 'lang'].forEach((id) => $(id).addEventListener('input', () => state.tab === 'exercises' ? renderExercises() : renderPlanner()));
 
   $('grid').addEventListener('click', (ev) => {
     const btn = ev.target.closest('[data-add]');
@@ -539,14 +767,15 @@
     if (b) { state.day = parseInt(b.dataset.day, 10); renderPlanner(); }
   });
 
-  $('plan-list').addEventListener('click', (ev) => {
-    const item = ev.target.closest('.plan-item');
-    if (!item) return;
-    const slug = item.dataset.slug;
-    const dk = todayKey();
-    if (ev.target.closest('[data-modal]')) return openModal(slug);
+  $('workout-body').addEventListener('click', (ev) => {
+    const modalBtn = ev.target.closest('[data-modal]');
+    if (modalBtn) { $('m-body').onclick = null; return openModal(modalBtn.dataset.modal); }
+    if (ev.target.closest('[data-open-log]')) { state.workoutMode = true; renderPlanner(); return; }
+    const card = ev.target.closest('.ex-card');
+    if (!card) return;
+    const slug = card.dataset.slug;
     if (ev.target.closest('[data-rm]')) {
-      state.plan[state.day] = state.plan[state.day].filter((s) => s !== slug);
+      state.plan.days[state.day] = state.plan.days[state.day].filter((s) => s !== slug);
       savePlan(); renderPlanner(); return;
     }
     if (ev.target.closest('[data-addset]')) {
@@ -557,59 +786,46 @@
     }
     const tog = ev.target.closest('[data-toggle]');
     if (tog) {
-      const idx = parseInt(tog.dataset.toggle, 10);
-      const sets = getDaySets(slug);
+      const sets = getDaySets(slug), idx = parseInt(tog.dataset.toggle, 10);
       sets[idx].done = !sets[idx].done;
       saveLogs(); renderPlanner();
       if (sets[idx].done) startRest(restPreset);
       return;
     }
     const del = ev.target.closest('[data-delset]');
-    if (del) {
-      const idx = parseInt(del.dataset.delset, 10);
-      getDaySets(slug).splice(idx, 1);
-      saveLogs(); renderPlanner();
-    }
+    if (del) { getDaySets(slug).splice(parseInt(del.dataset.delset, 10), 1); saveLogs(); renderPlanner(); }
   });
 
-  $('plan-list').addEventListener('input', (ev) => {
+  $('workout-body').addEventListener('input', (ev) => {
     const field = ev.target.dataset.field;
     if (!field) return;
-    const slug = ev.target.closest('.plan-item').dataset.slug;
+    const slug = ev.target.closest('.ex-card').dataset.slug;
     const idx = parseInt(ev.target.closest('.set-row').dataset.idx, 10);
     getDaySets(slug)[idx][field] = ev.target.value;
     saveLogs();
   });
 
-  $('btn-gen').addEventListener('click', generatePlan);
+  $('btn-edit-answers').addEventListener('click', () => $('wizard-panel').classList.toggle('hidden'));
+  $('btn-close-wiz').addEventListener('click', () => $('wizard-panel').classList.add('hidden'));
+  $('btn-gen').addEventListener('click', () => { generatePlan(false); $('wizard-panel').classList.add('hidden'); });
+  $('btn-days-cfg').addEventListener('click', openDaysPicker);
   $('btn-add-from-lib').addEventListener('click', () => switchTab('exercises'));
-  $('btn-clear-day').addEventListener('click', () => {
-    state.plan[state.day] = [];
-    savePlan(); renderPlanner();
-  });
+  $('btn-clear-day').addEventListener('click', () => { state.plan.days[state.day] = []; state.plan.splits[state.day] = 'Nghỉ'; savePlan(); renderPlanner(); });
+  $('btn-start-workout').addEventListener('click', () => { state.workoutMode = !state.workoutMode; renderPlanner(); });
   $('m-close').addEventListener('click', () => $('modal-bg').classList.add('hidden'));
   $('modal-bg').addEventListener('click', (ev) => { if (ev.target === $('modal-bg')) $('modal-bg').classList.add('hidden'); });
 
   $('btn-export').addEventListener('click', () => {
     const blob = new Blob([JSON.stringify({ plan: state.plan, logs: state.logs }, null, 2)], { type: 'application/json' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = `gymplan-backup-${todayKey()}.json`;
-    a.click();
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `gymplan-vn-${todayKey()}.json`; a.click();
   });
   $('btn-import').addEventListener('click', () => $('file-import').click());
   $('file-import').addEventListener('change', async (ev) => {
-    const file = ev.target.files[0];
-    if (!file) return;
-    try {
-      const data = JSON.parse(await file.text());
-      if (data.plan) state.plan = data.plan;
-      if (data.logs) state.logs = data.logs;
-      savePlan(); saveLogs(); renderPlanner();
-      toast('Đã khôi phục dữ liệu');
-    } catch { toast('File JSON không hợp lệ'); }
+    const f = ev.target.files[0]; if (!f) return;
+    try { importAnyJson(JSON.parse(await f.text())); } catch { toast('File JSON không hợp lệ'); }
   });
 
+  // Rest timer
   let restPreset = 90, restLeft = 90, restTimer = null;
   const fmtTime = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
   function beep() {
@@ -625,19 +841,15 @@
   function drawRest() {
     $('rest-time').textContent = fmtTime(restLeft);
     $('rest-bar').classList.toggle('running', !!restTimer);
-    $('rest-toggle').textContent = restTimer ? '⏸ Tạm dừng' : '▶ Chạy';
+    $('rest-toggle').textContent = restTimer ? '⏸' : '▶';
   }
   function stopRest() { clearInterval(restTimer); restTimer = null; drawRest(); }
   function startRest(sec = restLeft) {
-    stopRest();
-    restLeft = Math.max(1, sec);
+    stopRest(); restLeft = Math.max(1, sec);
     restTimer = setInterval(() => {
       restLeft--;
-      if (restLeft <= 0) {
-        restLeft = 0; stopRest(); beep();
-        toast('Hết giờ nghỉ! Vào hiệp tiếp theo');
-        restLeft = restPreset; drawRest();
-      } else drawRest();
+      if (restLeft <= 0) { restLeft = 0; stopRest(); beep(); toast('Hết giờ nghỉ! Vào hiệp tiếp theo'); restLeft = restPreset; drawRest(); }
+      else drawRest();
     }, 1000);
     drawRest();
   }
