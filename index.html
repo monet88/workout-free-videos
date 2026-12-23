@@ -2,137 +2,592 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Video Bài Tập Gym</title>
-<meta name="description" content="143 video bài tập gym 720p miễn phí kèm hướng dẫn kỹ thuật và mẹo tập tiếng Việt.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GymPlan VN — Video Bài Tập, Lịch Tập & Log</title>
+<meta name="description" content="143 video bài tập gym 720p tiếng Việt, tạo lịch tập theo tuần và ghi log từng hiệp ngay trên điện thoại.">
+<meta name="theme-color" content="#0e0f11">
 <style>
-  :root { --bg: #f7f7f5; --card: #fff; --fg: #1b1b1b; --muted: #6b6b6b; --line: #e3e3df; --accent: #e4572e; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #121212; --card: #1d1d1d; --fg: #eee; --muted: #9a9a9a; --line: #2c2c2c; --accent: #ff7a50; }
+  :root {
+    --bg: #0e0f11; --surface: #16181c; --card: #1c1f25; --fg: #f2f4f7;
+    --muted: #9aa0aa; --line: #282c34; --accent: #ff6b3d; --accent-soft: rgba(255,107,61,.14);
+    --ok: #34d399; --ok-soft: rgba(52,211,153,.14); --radius: 14px;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
-  header, main { max-width: 1200px; margin: 0 auto; padding: 16px; }
-  h1 { margin: 8px 0 4px; font-size: 26px; }
-  header p { margin: 0 0 16px; color: var(--muted); }
-  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-  select, input { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--fg); font: inherit; }
-  input { flex: 1 1 200px; }
-  .count { color: var(--muted); margin: 12px 0 0; font-size: 13px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, sans-serif; -webkit-tap-highlight-color: transparent; }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+
+  /* Top Nav */
+  .topbar { position: sticky; top: 0; z-index: 30; background: rgba(14,15,17,.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .topbar-in { max-width: 1200px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .brand { font-weight: 800; font-size: 17px; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; margin-right: auto; }
+  .brand-dot { width: 10px; height: 10px; border-radius: 99px; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+  .tabs { display: flex; gap: 6px; background: var(--surface); padding: 4px; border-radius: 10px; border: 1px solid var(--line); }
+  .tab { border: 0; background: transparent; color: var(--muted); padding: 6px 12px; border-radius: 7px; font-weight: 600; font-size: 13.5px; }
+  .tab.active { background: var(--accent); color: #fff; }
+  .lang-sel { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: 6px 10px; font-size: 13px; }
+
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 16px; }
+  .hidden { display: none !important; }
+
+  /* Filters */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .filters input, .filters select { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; font-size: 14px; }
+  .filters input { flex: 1 1 210px; }
+  .filters input:focus, .filters select:focus { outline: none; border-color: var(--accent); }
+  .meta-row { display: flex; justify-content: space-between; align-items: center; margin: 4px 0 14px; color: var(--muted); font-size: 13px; }
+
+  /* Exercise Grid & Cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
   video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
-  .body { padding: 12px 14px 14px; }
-  .body h2 { font-size: 16px; margin: 0 0 6px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
-  .tag { font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
-  .tag.lvl { color: var(--accent); border-color: currentColor; }
-  ol { margin: 0; padding-inline-start: 18px; font-size: 13px; }
-  details { margin: 8px 0 4px; font-size: 12.5px; color: var(--muted); }
-  details summary { cursor: pointer; color: var(--accent); font-weight: 500; }
-  details p { margin: 6px 0; color: var(--fg); }
-  details h3 { margin: 8px 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
-  details ul, details ol { margin: 0; padding-inline-start: 18px; color: var(--fg); font-size: 12.5px; }
-  code { font-size: 12px; color: var(--muted); }
+  .body { padding: 14px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .body h2 { font-size: 16.5px; margin: 0; line-height: 1.3; }
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag { font-size: 11.5px; padding: 2px 8px; border-radius: 99px; background: var(--surface); border: 1px solid var(--line); color: var(--muted); }
+  .tag.lvl { color: var(--accent); border-color: rgba(255,107,61,.4); background: var(--accent-soft); }
+
+  /* Numbered Steps */
+  .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; }
+  .steps li { display: flex; gap: 9px; align-items: flex-start; }
+  .num { flex: 0 0 21px; height: 21px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 11.5px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+  details { border-top: 1px solid var(--line); padding-top: 9px; font-size: 13px; color: var(--muted); }
+  details summary { cursor: pointer; color: var(--accent); font-weight: 600; list-style: none; display: flex; align-items: center; gap: 6px; }
+  details summary::before { content: "▸"; font-size: 11px; transition: transform .15s; }
+  details[open] summary::before { transform: rotate(90deg); }
+  details p { margin: 8px 0; color: var(--fg); line-height: 1.5; }
+  details h3 { margin: 10px 0 6px; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  details ul { margin: 0; padding-inline-start: 18px; color: var(--fg); display: flex; flex-direction: column; gap: 4px; }
+
+  .btn { border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 7px 11px; border-radius: 9px; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--accent); }
+  .btn-accent { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-sm { padding: 5px 9px; font-size: 12px; border-radius: 8px; }
+  .btn-ok { background: var(--ok-soft); border-color: rgba(52,211,153,.4); color: var(--ok); }
+  .card-actions { margin-top: auto; padding-top: 6px; display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+  code.slug { font-size: 11.5px; color: var(--muted); }
+
+  /* Planner & Logger */
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; margin-bottom: 14px; }
+  .panel h2 { margin: 0 0 8px; font-size: 16px; }
+  .gen-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 10px; }
+  .gen-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+  .gen-grid select { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: 8px 10px; font-size: 13.5px; color: var(--fg); }
+
+  .day-strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 12px; }
+  .day-btn { flex: 0 0 auto; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 13px; font-weight: 600; display: flex; flex-direction: column; align-items: center; min-width: 58px; }
+  .day-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--fg); }
+  .day-btn small { font-size: 11px; font-weight: 500; opacity: .8; }
+
+  .stats-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; font-size: 13.5px; }
+  .plan-list { display: flex; flex-direction: column; gap: 12px; }
+  .plan-item { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+  .plan-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+  .plan-title { font-size: 16px; font-weight: 700; margin: 0 0 3px; }
+  .plan-sub { font-size: 12.5px; color: var(--muted); }
+
+  .sets-table { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .set-row { display: grid; grid-template-columns: 36px 1fr 1fr 78px 32px; gap: 6px; align-items: center; }
+  .set-row input { width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 8px; text-align: center; font-size: 14px; }
+  .set-row.done input { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.06); }
+  .set-idx { font-size: 12px; color: var(--muted); text-align: center; font-weight: 700; }
+  .set-hdr { font-size: 11px; color: var(--muted); text-align: center; text-transform: uppercase; letter-spacing: .04em; }
+
+  /* Modal */
+  .modal-bg { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.78); display: flex; align-items: center; justify-content: center; padding: 14px; }
+  .modal { background: var(--card); border: 1px solid var(--line); border-radius: 16px; width: 100%; max-width: 540px; max-height: 90vh; overflow-y: auto; }
+  .modal-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--card); }
+  .modal-bar h3 { margin: 0; font-size: 16px; }
+  .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #242830; border: 1px solid var(--accent); color: #fff; padding: 8px 14px; border-radius: 99px; font-size: 13px; z-index: 60; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
   footer { max-width: 1200px; margin: 0 auto; padding: 24px 16px 40px; color: var(--muted); font-size: 13px; }
-  a { color: var(--accent); }
+  footer a { color: var(--accent); }
 </style>
 </head>
 <body>
-<header>
-  <h1>Video Bài Tập Gym</h1>
-  <p>143 clip bài tập 720p kèm lưu ý kỹ thuật, hướng dẫn và mẹo tập. Miễn phí (CC0).</p>
-  <div class="filters">
-    <input id="q" type="search" placeholder="Tìm bài tập..." aria-label="Search">
-    <select id="muscle" aria-label="Muscle"><option value="">Tất cả nhóm cơ</option></select>
-    <select id="equip" aria-label="Equipment"><option value="">Tất cả dụng cụ</option></select>
-    <select id="level" aria-label="Level">
-      <option value="">Tất cả cấp độ</option><option value="beginner">Cơ bản</option><option value="intermediate">Trung bình</option><option value="advanced">Nâng cao</option>
-    </select>
-    <select id="lang" aria-label="Language">
-      <option value="vi" selected>Tiếng Việt</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option>
-      <option value="fr">Français</option><option value="it">Italiano</option><option value="ja">日本語</option>
-      <option value="ko">한국어</option><option value="zh">简体中文</option>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand"><span class="brand-dot"></span>GymPlan VN</div>
+    <nav class="tabs" aria-label="Điều hướng">
+      <button class="tab active" data-tab="exercises">Bài tập</button>
+      <button class="tab" data-tab="planner">Lịch tập &amp; Log</button>
+    </nav>
+    <select id="lang" class="lang-sel" aria-label="Ngôn ngữ">
+      <option value="vi" selected>Tiếng Việt</option>
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="ja">日本語</option>
+      <option value="ko">한국어</option>
+      <option value="zh">简体中文</option>
     </select>
   </div>
-  <p class="count" id="count"></p>
 </header>
-<main class="grid" id="grid"></main>
+
+<main class="wrap">
+  <!-- TAB 1: EXERCISES -->
+  <section id="view-exercises">
+    <div class="filters">
+      <input id="q" type="search" placeholder="Tìm bài tập (tiếng Việt hoặc tiếng Anh)..." aria-label="Tìm bài tập">
+      <select id="muscle" aria-label="Nhóm cơ"><option value="">Tất cả nhóm cơ</option></select>
+      <select id="equip" aria-label="Dụng cụ"><option value="">Tất cả dụng cụ</option></select>
+      <select id="level" aria-label="Cấp độ">
+        <option value="">Tất cả cấp độ</option>
+        <option value="beginner">Cơ bản</option>
+        <option value="intermediate">Trung bình</option>
+        <option value="advanced">Nâng cao</option>
+      </select>
+    </div>
+    <div class="meta-row">
+      <span id="count"></span>
+      <span id="active-day-hint"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- TAB 2: PLANNER & LOG -->
+  <section id="view-planner" class="hidden">
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+        <h2 style="margin:0">Tạo lịch tập tuần tự động</h2>
+        <div style="display:flex;gap:6px">
+          <button class="btn btn-sm" id="btn-export">Sao lưu JSON</button>
+          <button class="btn btn-sm" id="btn-import">Khôi phục</button>
+          <input type="file" id="file-import" accept="application/json" class="hidden">
+        </div>
+      </div>
+      <div class="gen-grid">
+        <label>Mục tiêu
+          <select id="gen-goal">
+            <option value="muscle">Tăng cơ (Hypertrophy)</option>
+            <option value="strength">Tăng sức mạnh</option>
+            <option value="fatloss">Giảm mỡ / Bền bỉ</option>
+          </select>
+        </label>
+        <label>Dụng cụ có sẵn
+          <select id="gen-equip">
+            <option value="gym">Đầy đủ phòng gym</option>
+            <option value="home_db">Tạ đơn tại nhà</option>
+            <option value="bodyweight">Chỉ dùng trọng lượng cơ thể</option>
+          </select>
+        </label>
+        <label>Số buổi / tuần
+          <select id="gen-days">
+            <option value="3">3 buổi (Full Body)</option>
+            <option value="4" selected>4 buổi (Upper / Lower)</option>
+            <option value="5">5 buổi (Push / Pull / Legs + Upper/Lower)</option>
+            <option value="6">6 buổi (Push / Pull / Legs x2)</option>
+          </select>
+        </label>
+        <div style="display:flex;align-items:flex-end">
+          <button class="btn btn-accent" id="btn-gen" style="width:100%">Tạo lịch tuần</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-strip" id="day-strip"></div>
+
+    <div class="stats-bar">
+      <div id="day-summary">Chọn ngày để xem bài tập và ghi log hiệp tập.</div>
+      <div style="display:flex;gap:6px">
+        <button class="btn btn-sm" id="btn-add-from-lib">+ Thêm bài tập</button>
+        <button class="btn btn-sm" id="btn-clear-day">Xóa ngày này</button>
+      </div>
+    </div>
+
+    <div class="plan-list" id="plan-list"></div>
+  </section>
+</main>
+
+<!-- EXERCISE DETAIL MODAL -->
+<div id="modal-bg" class="modal-bg hidden" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-bar">
+      <h3 id="m-title"></h3>
+      <button class="btn btn-sm" id="m-close">Đóng</button>
+    </div>
+    <div id="m-body" class="body"></div>
+  </div>
+</div>
+
 <footer>
-  Data: <a href="data/exercises.json">exercises.json</a> · <a href="data/exercises.csv">exercises.csv</a> ·
-  License: <a href="LICENSE">CC0 1.0</a>
+  Dữ liệu bài tập: <a href="data/exercises.json">exercises.json</a> · Giấy phép <a href="LICENSE">CC0 1.0</a> · Lịch tập &amp; log lưu trực tiếp trên thiết bị (localStorage).
 </footer>
+
 <script type="module">
   const $ = (id) => document.getElementById(id);
+  const DAYS = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'CN'];
+  const STORE_PLAN = 'gp_vn_plan_v1';
+  const STORE_LOG = 'gp_vn_logs_v1';
+  const lvlVi = { beginner: 'Cơ bản', intermediate: 'Trung bình', advanced: 'Nâng cao' };
+
   const [exercises, muscles, equipment] = await Promise.all(
     ['exercises', 'muscles', 'equipment'].map((f) => fetch(`data/${f}.json`).then((r) => r.json())));
+  const exBySlug = Object.fromEntries(exercises.map((e) => [e.slug, e]));
 
-  const fill = (sel, map, lang = 'vi') => {
+  let state = {
+    tab: 'exercises',
+    day: (new Date().getDay() + 6) % 7, // 0=Mon..6=Sun
+    plan: JSON.parse(localStorage.getItem(STORE_PLAN) || '{"0":[],"1":[],"2":[],"3":[],"4":[],"5":[],"6":[]}'),
+    logs: JSON.parse(localStorage.getItem(STORE_LOG) || '{}')
+  };
+
+  const todayKey = () => new Date().toISOString().slice(0, 10);
+  const savePlan = () => localStorage.setItem(STORE_PLAN, JSON.stringify(state.plan));
+  const saveLogs = () => localStorage.setItem(STORE_LOG, JSON.stringify(state.logs));
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  function toast(msg) {
+    const el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 2000);
+  }
+
+  function fill(sel, map, lang) {
     const cur = sel.value;
     while (sel.options.length > 1) sel.remove(1);
     Object.entries(map).forEach(([k, v]) => sel.add(new Option(v.label[lang] || v.label.en, k)));
     sel.value = cur;
-  };
-  fill($('muscle'), muscles);
-  fill($('equip'), equipment);
+  }
 
-  // Play clips only while visible, to save bandwidth.
   const io = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
     if (isIntersecting) { if (!target.src) target.src = target.dataset.src; target.play().catch(() => {}); }
     else target.pause();
   }), { rootMargin: '200px' });
 
-  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const lvlVi = { beginner: 'Cơ bản', intermediate: 'Trung bình', advanced: 'Nâng cao' };
+  function tEx(e, lang) {
+    const t = lang === 'en' ? e : (e.translations[lang] || e);
+    return {
+      name: t.name,
+      cues: t.cues,
+      overview: t.overview || e.overview,
+      instructions: t.instructions || e.instructions,
+      tips: t.tips || e.tips,
+      muscle: muscles[e.primaryMuscle].label[lang] || muscles[e.primaryMuscle].label.en,
+      equip: e.equipment.map((q) => equipment[q].label[lang] || equipment[q].label.en),
+      lvl: lang === 'vi' ? (lvlVi[e.level] || e.level) : e.level
+    };
+  }
 
-  function render() {
+  function renderSteps(items) {
+    return `<ol class="steps">${items.map((c, i) => `<li><span class="num">${i + 1}</span><span>${esc(c)}</span></li>`).join('')}</ol>`;
+  }
+
+  function addToDay(slug, dayIdx = state.day) {
+    const list = state.plan[dayIdx] || (state.plan[dayIdx] = []);
+    if (!list.includes(slug)) {
+      list.push(slug);
+      savePlan();
+      toast(`Đã thêm vào ${DAYS[dayIdx]}`);
+    } else {
+      toast(`Bài này đã có trong ${DAYS[dayIdx]}`);
+    }
+    if (state.tab === 'planner') renderPlanner();
+  }
+
+  function renderExercises() {
     const q = $('q').value.trim().toLowerCase();
     const lang = $('lang').value;
     const isVi = lang === 'vi';
     fill($('muscle'), muscles, lang);
     fill($('equip'), equipment, lang);
+
     const list = exercises.filter((e) =>
       (!$('muscle').value || e.primaryMuscle === $('muscle').value || e.secondaryMuscles.includes($('muscle').value)) &&
       (!$('equip').value || e.equipment.includes($('equip').value)) &&
       (!$('level').value || e.level === $('level').value) &&
       (!q || e.name.toLowerCase().includes(q) || Object.values(e.translations).some((t) => t.name.toLowerCase().includes(q))));
+
     io.disconnect();
     $('count').textContent = isVi ? `${list.length} / ${exercises.length} bài tập` : `${list.length} of ${exercises.length} exercises`;
+    $('active-day-hint').textContent = `Đang chọn: ${DAYS[state.day]}`;
+
     $('grid').innerHTML = list.map((e) => {
-      const t = lang === 'en' ? e : (e.translations[lang] || e);
-      const overview = t.overview || e.overview;
-      const instructions = t.instructions || e.instructions;
-      const tips = t.tips || e.tips;
-      const mLabel = muscles[e.primaryMuscle].label[lang] || muscles[e.primaryMuscle].label.en;
-      const eqLabel = (eq) => equipment[eq].label[lang] || equipment[eq].label.en;
-      const lvl = isVi ? (lvlVi[e.level] || e.level) : e.level;
+      const x = tEx(e, lang);
       return `<article class="card">
         <video muted loop playsinline preload="none" data-src="${e.video.path}"></video>
         <div class="body">
-          <h2>${esc(t.name)}</h2>
-          <div class="tags">
-            <span class="tag lvl">${esc(lvl)}</span>
-            <span class="tag">${esc(mLabel)}</span>
-            ${e.equipment.map((eq) => `<span class="tag">${esc(eqLabel(eq))}</span>`).join('')}
+          <div class="card-head">
+            <h2>${esc(x.name)}</h2>
           </div>
-          <ol>${t.cues.map((c) => `<li>${esc(c)}</li>`).join('')}</ol>
+          <div class="tags">
+            <span class="tag lvl">${esc(x.lvl)}</span>
+            <span class="tag">${esc(x.muscle)}</span>
+            ${x.equip.map((q) => `<span class="tag">${esc(q)}</span>`).join('')}
+          </div>
+          ${renderSteps(x.cues)}
           <details>
-            <summary>${isVi ? 'Tổng quan, hướng dẫn &amp; mẹo' : 'Overview, instructions &amp; tips'}</summary>
-            <p>${esc(overview)}</p>
-            <h3>${isVi ? 'Hướng dẫn' : 'Instructions'}</h3>
-            <ol>${instructions.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+            <summary>${isVi ? 'Cách thực hiện, mẹo &amp; tổng quan' : 'Instructions, tips &amp; overview'}</summary>
+            <p>${esc(x.overview)}</p>
+            <h3>${isVi ? 'Cách thực hiện' : 'Instructions'}</h3>
+            ${renderSteps(x.instructions)}
             <h3>${isVi ? 'Mẹo' : 'Tips'}</h3>
-            <ul>${tips.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+            <ul>${x.tips.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
           </details>
-          <code>${e.slug}</code>
+          <div class="card-actions">
+            <code class="slug">${e.slug}</code>
+            <button class="btn btn-sm btn-accent" data-add="${e.slug}">+ Vào ${DAYS[state.day]}</button>
+          </div>
         </div>
       </article>`;
     }).join('');
     $('grid').querySelectorAll('video').forEach((v) => io.observe(v));
   }
 
-  ['q', 'muscle', 'equip', 'level', 'lang'].forEach((id) => $(id).addEventListener('input', render));
-  render();
+  function getLastSet(slug) {
+    const dates = Object.keys(state.logs).sort().reverse();
+    for (const d of dates) {
+      const sets = state.logs[d]?.[slug];
+      if (sets?.length) return sets[sets.length - 1];
+    }
+    return { kg: '', reps: 10 };
+  }
+
+  function getPR(slug) {
+    let best = 0;
+    for (const d of Object.values(state.logs)) {
+      for (const s of (d[slug] || [])) {
+        const w = parseFloat(s.kg);
+        if (s.done && !isNaN(w) && w > best) best = w;
+      }
+    }
+    return best;
+  }
+
+  function getDaySets(slug) {
+    const dk = todayKey();
+    if (!state.logs[dk]) state.logs[dk] = {};
+    if (!state.logs[dk][slug]) {
+      const last = getLastSet(slug);
+      state.logs[dk][slug] = [
+        { kg: last.kg, reps: last.reps, done: false },
+        { kg: last.kg, reps: last.reps, done: false },
+        { kg: last.kg, reps: last.reps, done: false }
+      ];
+    }
+    return state.logs[dk][slug];
+  }
+
+  function renderPlanner() {
+    const lang = $('lang').value;
+    $('day-strip').innerHTML = DAYS.map((d, i) => {
+      const cnt = (state.plan[i] || []).length;
+      return `<button class="day-btn ${i === state.day ? 'active' : ''}" data-day="${i}"><span>${d}</span><small>${cnt} bài</small></button>`;
+    }).join('');
+
+    const slugs = state.plan[state.day] || [];
+    const dk = todayKey();
+    let doneEx = 0, doneSets = 0;
+    slugs.forEach((s) => {
+      const sets = state.logs[dk]?.[s] || [];
+      const dCount = sets.filter((x) => x.done).length;
+      if (dCount > 0) doneEx++;
+      doneSets += dCount;
+    });
+    $('day-summary').innerHTML = `<strong>${DAYS[state.day]}</strong> (${dk}): ${slugs.length} bài · Hoàn thành <strong>${doneEx}/${slugs.length}</strong> bài (${doneSets} hiệp)`;
+
+    if (!slugs.length) {
+      $('plan-list').innerHTML = `<div class="panel" style="text-align:center;color:var(--muted)">Chưa có bài tập cho ${DAYS[state.day]}. Bấm <strong>Tạo lịch tuần</strong> ở trên hoặc <strong>+ Thêm bài tập</strong> từ thư viện.</div>`;
+      return;
+    }
+
+    $('plan-list').innerHTML = slugs.map((slug) => {
+      const e = exBySlug[slug];
+      if (!e) return '';
+      const x = tEx(e, lang);
+      const sets = getDaySets(slug);
+      const pr = getPR(slug);
+      return `<div class="plan-item" data-slug="${slug}">
+        <div class="plan-top">
+          <div>
+            <div class="plan-title">${esc(x.name)}</div>
+            <div class="plan-sub">${esc(x.muscle)} · ${esc(x.lvl)}${pr ? ` · PR: <strong>${pr} kg</strong>` : ''}</div>
+          </div>
+          <div style="display:flex;gap:6px">
+            <button class="btn btn-sm" data-modal="${slug}">Video</button>
+            <button class="btn btn-sm" data-rm="${slug}">Xóa</button>
+          </div>
+        </div>
+        <div class="sets-table">
+          <div class="set-row set-hdr"><span>Hiệp</span><span>Kg</span><span>Rep</span><span>Xong</span><span></span></div>
+          ${sets.map((s, idx) => `
+            <div class="set-row ${s.done ? 'done' : ''}" data-idx="${idx}">
+              <span class="set-idx">${idx + 1}</span>
+              <input type="number" step="0.5" min="0" placeholder="0" value="${esc(s.kg)}" data-field="kg">
+              <input type="number" min="1" placeholder="10" value="${esc(s.reps)}" data-field="reps">
+              <button class="btn btn-sm ${s.done ? 'btn-ok' : ''}" data-toggle="${idx}">${s.done ? '✓ Xong' : 'Chưa'}</button>
+              <button class="btn btn-sm" data-delset="${idx}" title="Xóa hiệp">×</button>
+            </div>`).join('')}
+        </div>
+        <button class="btn btn-sm" style="margin-top:8px" data-addset="${slug}">+ Thêm hiệp</button>
+      </div>`;
+    }).join('');
+  }
+
+  function generatePlan() {
+    const goal = $('gen-goal').value;
+    const eqMode = $('gen-equip').value;
+    const daysCount = parseInt($('gen-days').value, 10);
+
+    const allowEquip = (e) => {
+      if (eqMode === 'gym') return true;
+      if (eqMode === 'bodyweight') return e.equipment.every((q) => q === 'bodyweight');
+      return e.equipment.every((q) => q === 'dumbbell' || q === 'bodyweight' || q === 'bench');
+    };
+    const pool = exercises.filter(allowEquip);
+    const pick = (musclesArr, n) => {
+      const cand = pool.filter((e) => musclesArr.includes(e.primaryMuscle));
+      cand.sort((a, b) => (a.type === 'compound' ? -1 : 1) - (b.type === 'compound' ? -1 : 1));
+      const out = [];
+      for (const c of cand) {
+        if (out.length >= n) break;
+        if (!out.includes(c.slug)) out.push(c.slug);
+      }
+      return out;
+    };
+
+    const push = () => [...pick(['chest'], 2), ...pick(['shoulders'], 2), ...pick(['triceps'], 1)];
+    const pull = () => [...pick(['lats', 'upper-back', 'middle-back'], 2), ...pick(['biceps'], 2), ...pick(['abs'], 1)];
+    const legs = () => [...pick(['quads'], 2), ...pick(['hamstrings', 'glutes'], 2), ...pick(['calves'], 1)];
+    const upper = () => [...pick(['chest'], 2), ...pick(['lats', 'upper-back'], 2), ...pick(['shoulders'], 1), ...pick(['biceps', 'triceps'], 1)];
+    const lower = () => [...pick(['quads'], 2), ...pick(['hamstrings'], 1), ...pick(['glutes'], 1), ...pick(['abs'], 1)];
+    const full = () => [...pick(['chest'], 1), ...pick(['lats', 'upper-back'], 1), ...pick(['quads'], 1), ...pick(['hamstrings', 'glutes'], 1), ...pick(['shoulders'], 1), ...pick(['abs'], 1)];
+
+    const templates = {
+      3: { 0: full(), 2: full(), 4: full() },
+      4: { 0: upper(), 1: lower(), 3: upper(), 4: lower() },
+      5: { 0: push(), 1: pull(), 2: legs(), 4: upper(), 5: lower() },
+      6: { 0: push(), 1: pull(), 2: legs(), 3: push(), 4: pull(), 5: legs() }
+    };
+    const next = { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] };
+    Object.entries(templates[daysCount]).forEach(([d, list]) => {
+      next[d] = goal === 'fatloss' ? list.slice(0, 6) : list.slice(0, 5);
+    });
+    state.plan = next;
+    savePlan();
+    renderPlanner();
+    toast(`Đã tạo lịch ${daysCount} buổi/tuần`);
+  }
+
+  function openModal(slug) {
+    const e = exBySlug[slug];
+    if (!e) return;
+    const x = tEx(e, $('lang').value);
+    $('m-title').textContent = x.name;
+    $('m-body').innerHTML = `
+      <video src="${e.video.path}" autoplay muted loop playsinline controls style="border-radius:10px"></video>
+      <div class="tags"><span class="tag lvl">${esc(x.lvl)}</span><span class="tag">${esc(x.muscle)}</span></div>
+      ${renderSteps(x.cues)}
+      <p style="margin:6px 0;font-size:13.5px">${esc(x.overview)}</p>
+      <h4 style="margin:6px 0 4px;font-size:12px;color:var(--muted);text-transform:uppercase">Cách thực hiện</h4>
+      ${renderSteps(x.instructions)}
+      <h4 style="margin:6px 0 4px;font-size:12px;color:var(--muted);text-transform:uppercase">Mẹo</h4>
+      <ul style="margin:0;padding-inline-start:18px;font-size:13px">${x.tips.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
+    $('modal-bg').classList.remove('hidden');
+  }
+
+  function switchTab(tab) {
+    state.tab = tab;
+    document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === tab));
+    $('view-exercises').classList.toggle('hidden', tab !== 'exercises');
+    $('view-planner').classList.toggle('hidden', tab !== 'planner');
+    if (tab === 'exercises') renderExercises();
+    else renderPlanner();
+  }
+
+  // Events
+  document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+  ['q', 'muscle', 'equip', 'level', 'lang'].forEach((id) => $(id).addEventListener('input', () => {
+    if (state.tab === 'exercises') renderExercises();
+    else renderPlanner();
+  }));
+
+  $('grid').addEventListener('click', (ev) => {
+    const btn = ev.target.closest('[data-add]');
+    if (btn) addToDay(btn.dataset.add);
+  });
+
+  $('day-strip').addEventListener('click', (ev) => {
+    const b = ev.target.closest('[data-day]');
+    if (b) { state.day = parseInt(b.dataset.day, 10); renderPlanner(); }
+  });
+
+  $('plan-list').addEventListener('click', (ev) => {
+    const item = ev.target.closest('.plan-item');
+    if (!item) return;
+    const slug = item.dataset.slug;
+    const dk = todayKey();
+    if (ev.target.closest('[data-modal]')) return openModal(slug);
+    if (ev.target.closest('[data-rm]')) {
+      state.plan[state.day] = state.plan[state.day].filter((s) => s !== slug);
+      savePlan(); renderPlanner(); return;
+    }
+    if (ev.target.closest('[data-addset]')) {
+      const sets = getDaySets(slug);
+      const last = sets[sets.length - 1] || { kg: '', reps: 10 };
+      sets.push({ kg: last.kg, reps: last.reps, done: false });
+      saveLogs(); renderPlanner(); return;
+    }
+    const tog = ev.target.closest('[data-toggle]');
+    if (tog) {
+      const idx = parseInt(tog.dataset.toggle, 10);
+      const sets = getDaySets(slug);
+      sets[idx].done = !sets[idx].done;
+      saveLogs(); renderPlanner(); return;
+    }
+    const del = ev.target.closest('[data-delset]');
+    if (del) {
+      const idx = parseInt(del.dataset.delset, 10);
+      getDaySets(slug).splice(idx, 1);
+      saveLogs(); renderPlanner();
+    }
+  });
+
+  $('plan-list').addEventListener('input', (ev) => {
+    const field = ev.target.dataset.field;
+    if (!field) return;
+    const slug = ev.target.closest('.plan-item').dataset.slug;
+    const idx = parseInt(ev.target.closest('.set-row').dataset.idx, 10);
+    getDaySets(slug)[idx][field] = ev.target.value;
+    saveLogs();
+  });
+
+  $('btn-gen').addEventListener('click', generatePlan);
+  $('btn-add-from-lib').addEventListener('click', () => switchTab('exercises'));
+  $('btn-clear-day').addEventListener('click', () => {
+    state.plan[state.day] = [];
+    savePlan(); renderPlanner();
+  });
+  $('m-close').addEventListener('click', () => $('modal-bg').classList.add('hidden'));
+  $('modal-bg').addEventListener('click', (ev) => { if (ev.target === $('modal-bg')) $('modal-bg').classList.add('hidden'); });
+
+  $('btn-export').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify({ plan: state.plan, logs: state.logs }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `gymplan-backup-${todayKey()}.json`;
+    a.click();
+  });
+  $('btn-import').addEventListener('click', () => $('file-import').click());
+  $('file-import').addEventListener('change', async (ev) => {
+    const file = ev.target.files[0];
+    if (!file) return;
+    try {
+      const data = JSON.parse(await file.text());
+      if (data.plan) state.plan = data.plan;
+      if (data.logs) state.logs = data.logs;
+      savePlan(); saveLogs(); renderPlanner();
+      toast('Đã khôi phục dữ liệu');
+    } catch { toast('File JSON không hợp lệ'); }
+  });
+
+  renderExercises();
 </script>
 </body>
 </html>
